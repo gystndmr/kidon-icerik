@@ -3,6 +3,7 @@
 1	1 + 7 kaç eder?
 1	1 + 9 kaç eder?
 1	1 deste 10 tanedir. 1 deste ve 3 tane kalem toplam kaç kalem eder?
+1	1 deste kalem ve 6 tane kalem daha var. toplam kaç kalem eder?
 1	1 onluk 6 birlik kaç eder?
 1	1 onluk ve 6 birlikten oluşan sayı kaçtır?
 1	1 onluk ve 9 birlik hangi sayıyı oluşturur?
@@ -243,10 +244,12 @@
 1	99 ◯ 46 boş yuvarlağa hangi işaret gelmeli?
 1	9️⃣ i̇ngilizcede hangisi?
 1	acil bir durumda hangi numarayı aramalıyız?
+1	acil bir durumda yardım istemek için hangi numarayı ararız?
 1	acil bir durumda yardım için hangi numarayı ararız?
 1	ada, 10 lira ile 2 liralık bir çıkartma aldı. kaç lira para üstü almalı?
 1	aile bireyini i̇ngilizcesiyle eşleştir.
 1	aile kimlerden oluşur?
+1	aklımdan bir sayı tuttum. 10'dan büyük, 12'den küçük. tuttuğum sayı kaç?
 1	akrabalarımızı eşleştir.
 1	akrep 3'te, yelkovan 12'de. saat kaç?
 1	akşam karanlığında yürürken sürücülerin bizi görmesi için ne giymeliyiz?
@@ -268,6 +271,7 @@
 1	annemizin erkek kardeşine ne deriz?
 1	arabada yolculuk yaparken ne yapmalıyız?
 1	arabada yolculuk yaparken çocuklar nerede ve nasıl oturmalıdır?
+1	arabaya binince ilk ne yapmalıyız?
 1	arabayla yolculuk yaparken küçük çocuklar nerede oturmalıdır?
 1	aracı yaptığı işle eşleştir.
 1	arkadaşımızın eşyasını kullanmak istersek ne yapmalıyız?
@@ -338,10 +342,12 @@
 1	bilmece: kuyruğum var ama hayvan değilim, ipimle gökyüzünde süzülürüm. ben neyim?
 1	bilmece: kışın gelirim, beyaz örtü sererim, güneş çıkınca eririm. ben neyim?
 1	bilmece: sabah erkenden öterim, herkesi uyandırırım. ben kimim?
+1	bilmece: sırtında dikenleri var, yavaş yavaş yürür, tehlikede top gibi olur. nedir?
 1	bilmece: uzun kulaklarım var, havuç yemeyi severim, zıplayarak giderim. ben kimim?
 1	bilmece: yağmurda açılırım, güneşte kapanırım, sapımdan tutarsın. ben neyim?
 1	bilmece: yüzüm var ama gözüm yok, iki kolum döner durur, sana zamanı söylerim. ben neyim?
 1	bilmece: çiçekten çiçeğe konarım, tatlı bal yaparım. ben kimim?
+1	bir avuç fındık aldın. avucunda yaklaşık kaç fındık olabilir?
 1	bir avuçta yaklaşık 10 fasulye var. 2 avuç fasulye yaklaşık kaç tanedir?
 1	bir destede 10 çubuk var. masada 2 deste ve 3 tane tek çubuk var. masada kaç çubuk var?
 1	bir elma ağacındaki değişimleri oluş sırasına göre diz.
@@ -411,6 +417,7 @@
 1	boş kutuya hangi sayı gelmeli: ? + 5 = 17
 1	boş kutuya hangi sayı gelmeli: ? + 8 = 20
 1	boş plastik şişeyi hangi kutuya atmalıyız?
+1	boşluğa hangi harf gelir? “ar_” (bal yapan böcek)
 1	bu sayıları büyükten küçüğe doğru diz.
 1	bugün pazartesi. yarın hangi gün olacak?
 1	buzu güneşin altında bırakırsak ne olur?
@@ -422,6 +429,7 @@
 1	can montunu giymeden soğukta dışarı çıktı. ne olabilir?
 1	can'ın 13 bilyesi, ali'nin 17 bilyesi var. hangisi doğrudur?
 1	can'ın 9 bilyesi vardı. 3 bilyesini kaybetti. kaç bilyesi kaldı?
+1	can'ın 9 bilyesi, defne'nin 12 bilyesi var. kimin bilyesi daha az?
 1	can, ece'den uzun. ece de ali'den uzun. en kısa kim?
 1	canlıların ortak özelliği hangisidir?
 1	cumhuriyet bayramı'nı hangi gün kutlarız?
@@ -444,9 +452,12 @@
 1	dinle: bahçemizde bir elma ağacı var. sonbaharda elmaları hep birlikte topladık. elmaları ne zaman topladık?
 1	dinle: emir'in kedisi ağaca tırmandı ama inemedi. emir hemen babasından yardım istedi. emir kimden yardım istedi?
 1	dinle: sokağımızdaki fırında hasan amca her sabah erkenden ekmek pişirir. sıcak ekmeklerin kokusu bütün sokağa yayılır. hasan amca ekmekleri ne zaman pişirir?
+1	dinle: “selin pencereye kuş yemliği astı. sabah serçeler geldi.” yemliğe hangi kuşlar geldi?
+1	dinle: “sonbaharda yapraklar sararır ve yere düşer.” yapraklar ne zaman sararır?
 1	dinle: “zeynep pazar günü babaannesine gitti. ona kendi yaptığı bir kart verdi. babaannesi kartı görünce çok sevindi.” babaanne neden sevindi?
 1	dişimiz ağrıdığında hangi meslekten birine gideriz?
 1	dişlerimizi günde en az kaç kez fırçalamalıyız?
+1	dişlerimizi sağlıklı tutmak için ne yapmalıyız?
 1	dişlerimizin çürümesine en çok hangisi yol açar?
 1	duru, 10 lira ile 6 liralık bir çıkartma aldı. kaç lira para üstü almalı?
 1	duru, 20 lira ile 18 liralık bir simit aldı. kaç lira para üstü almalı?
@@ -471,6 +482,7 @@
 1	elif'in 4 balonu vardı. annesi 3 balon daha aldı. elif'in kaç balonu oldu?
 1	elif'in 9 kalemi, can'ın 6 kalemi var. kimin kalemi daha az?
 1	elif, can'dan kısa. can da mert'ten kısa. en uzun kim?
+1	ellerimizi yıkarken yaptıklarımızı sıraya koy.
 1	elma, armut, kiraz… bu grubun adı nedir?
 1	emir'in cebinde 5 tl ve 10 tl var. emir'in toplam kaç tl'si var?
 1	etkinliği genellikle yapıldığı zamanla eşleştir.
@@ -554,6 +566,7 @@
 1	hangisi 10 tl eder?
 1	hangisi 3 hecelidir?
 1	hangisi anlamlı bir cümledir?
+1	hangisi bedenimizin güçlenmesine yardım eder?
 1	hangisi bilimsel bir merak sorusudur?
 1	hangisi bir canlıdır?
 1	hangisi bir doğal afettir?
@@ -589,6 +602,7 @@
 1	hangisini kimseyle paylaşmayız?
 1	hangisinin hiç köşesi yoktur: kare, üçgen, dikdörtgen, daire?
 1	hapşırırken ağzımızı ve burnumuzu neyle kapatırız?
+1	harfleri düzenle: l - e - m - a. hangi meyve çıkar?
 1	harfleri karışmış bir renk: r - i - s - a. bu hangi renk?
 1	harfleri karıştırılmış kelime: l - a - m - e. hangi meyve?
 1	harfleri karıştırılmış kelime: p - o - t. hangi oyuncak?
@@ -657,6 +671,7 @@
 1	kişi adı ve soyadı nasıl yazılır?
 1	kişiyi, atatürk'le olan akrabalığıyla eşleştir.
 1	koştuktan sonra kalbimiz nasıl atar?
+1	koşu yarışında elif'in önünde 3 çocuk var. elif kaçıncı sırada koşuyor?
 1	koşuda ece birinci, can ikinci, ali üçüncü oldu. i̇kinci kim oldu?
 1	kumbarada 1 tane 10 tl ve 1 tane 5 tl var. kumbarada toplam kaç tl var?
 1	kuyrukta 6 çocuk var. zeynep baştan dördüncü sırada. zeynep'in arkasında kaç çocuk var?
@@ -682,6 +697,7 @@
 1	meyveleri küçükten büyüğe sırala.
 1	meyveyi i̇ngilizcesiyle eşleştir.
 1	mustafa'ya “kemal” adını kim verdi?
+1	mutfakta ocakta yemek pişiyor. ne yapmalıyız?
 1	muz genellikle hangi renktir? (i̇ngilizce)
 1	mıknatısı masadaki eşyalara yaklaştırdık. hangisi mıknatısa yapışır?
 1	nesneleri kısadan uzuna doğru sırala.
@@ -728,6 +744,7 @@
 1	oku: “kerem önce elini yıkadı. sonra sofraya oturdu. en son yemeğini yedi.” kerem'in yaptıklarını metindeki sıraya koy.
 1	oku: “kuşlar ağaçta yuva yaptı. yuvada üç küçük yavru vardı. anne kuş yavrulara yem getirdi.” yavrulara kim yem getirdi?
 1	oku: “mehmet kış tatilinde kardan adam yaptı. kardan adama havuçtan bir burun taktı.” kardan adamın burnu neyden yapıldı?
+1	oku: “mert bahçede bir kirpi gördü. kirpi yaprakların altına saklandı.” kirpi nereye saklandı?
 1	oku: “mert her sabah yatağını topluyor. okuldan gelince çantasını hazırlıyor. akşam da balığına yem veriyor. annesi mert ile gurur duyuyor.” annesi neden gurur duyuyor?
 1	oku: “mert her sabah yatağını topluyor. okuldan gelince çantasını hazırlıyor. akşam da balığına yem veriyor. annesi mert ile gurur duyuyor.” mert balığına ne zaman yem veriyor?
 1	oku: “mert her sabah yatağını topluyor. okuldan gelince çantasını hazırlıyor. akşam da balığına yem veriyor. annesi mert ile gurur duyuyor.” mert her sabah ne yapıyor?
@@ -751,12 +768,14 @@
 1	okulda kendimizi hasta hissedersek ilk kime haber veririz?
 1	okulda merdivenlerden nasıl inmeliyiz?
 1	okulda yangın alarmı çaldı. ne yapmalıyız?
+1	okulda yangın tatbikatı yapılıyor ve alarm çalıyor. sınıftan nasıl çıkmalıyız?
 1	okulda yemek yediğimiz yere ne denir?
 1	okulumuzu yöneten kişiye ne denir?
 1	okulun koridorunda nasıl yürürüz?
 1	olayları oluş sırasına göre diz.
 1	olayı sonucuyla eşleştir.
 1	onar onar ileri sayıyoruz: 40, 50, 60… sıradaki sayı kaç?
+1	onar onar sayıyoruz: 10, 20, 30, … sırada hangi sayı var?
 1	onar onar sayıyoruz: 10, 20, 30… sıradaki sayı kaç?
 1	onar sayıyoruz: 10, 20, 30, … sırada hangi sayı var?
 1	otobüste 18 yolcu vardı. durakta 6 yolcu indi. otobüste kaç yolcu kaldı?
@@ -787,6 +806,7 @@
 1	saymadan tahmin et: 🍓🍓🍓🍓🍓🍓🍓🍓🍓 tabakta yaklaşık kaç çilek var?
 1	sayı doğrusunda 10'dan başla, 4 adım geri git. hangi sayıdasın?
 1	sayı doğrusunda 4'ten başla, 3 adım ileri git. hangi sayıdasın?
+1	sayıları 20'den geriye doğru, büyükten küçüğe sırala.
 1	sayıları büyükten küçüğe doğru sırala.
 1	sayıları büyükten küçüğe sırala.
 1	sayıları en küçükten en büyüğe doğru diz: 16, 9, 20, 11
@@ -795,6 +815,7 @@
 1	sayıları küçükten büyüğe sırala.
 1	sayıyı i̇ngilizcesiyle eşleştir.
 1	sağlıklı büyümek için gece nasıl uyumalıyız?
+1	sağlıklı büyümek için geceleri nasıl uyumalıyız?
 1	sağlıklı büyümek için hangisi gereklidir?
 1	sağlıklı büyümek için hangisini yapmalıyız?
 1	sepette 11 portakal ve 11 mandalina var. hangisi doğrudur?
@@ -824,11 +845,13 @@
 1	sınıfın kapısı hangi şekle benzer?
 1	sınıfın uzunluğunu ölçmek için hangisi daha uygundur?
 1	sınıfın yerinde buruşuk bir kâğıt gördün. ne yaparsın?
+1	sırada ne var? 🔴🔵🔵🔴🔵🔵🔴 …
 1	sıranın uzunluğunu ölçmek için hangisini kullanabiliriz?
 1	sırtta taşınırım, içimde defterler ve kitaplar olur. ben neyim?
 1	tabakta 12 kurabiye vardı. çocuklar 5 tanesini yedi. tabakta kaç kurabiye kaldı?
 1	tablet ya da bilgisayarı nasıl kullanmalıyız?
 1	tanımadığın biri kapıyı çalarsa ne yapmalısın?
+1	tanımadığın biri sana yaklaşıp “seni eve bırakayım.” derse ne yaparsın?
 1	tanımadığın biri sana şeker uzatıp “benimle gel.” derse ne yaparsın?
 1	tanımadığın biri sana şeker verip “benimle gel” dedi. ne yaparsın?
 1	taşıtları küçükten büyüğe sırala.
@@ -843,6 +866,7 @@
 1	tohum ekme adımlarını oluş sırasına göre diz.
 1	topu masanın üstünden alıp sandalyenin altına koyduk. top şimdi nerede?
 1	trafik ışığı hangi renkteyken yayalar karşıya geçer?
+1	trafik ışığındaki rengi anlamıyla eşleştir.
 1	trafik ışığının rengini anlamıyla eşleştir.
 1	törende konuşma yapan öğretmenimizi nasıl dinleriz?
 1	türk bayrağı hangi renklerden oluşur?
@@ -856,6 +880,7 @@
 1	yavru hayvanları anneleriyle eşleştir.
 1	yaya geçidinden karşıya geçmeden önce kaldırımın kenarında durduk. yolu nasıl kontrol ederiz?
 1	yaya ışığında hangi renk yanınca karşıya geçeriz?
+1	yayalar yolda nerede yürümelidir?
 1	yağmur yağarken gökyüzünde genellikle ne görürüz?
 1	yağmur yağıyor. dışarı çıkarken yanına ne alırsın?
 1	yağmurda ıslanmamak için ne kullanırız?
@@ -904,6 +929,7 @@
 1	örüntüde ? yerine hangi sayı gelmeli? 97, 87, 77, 67, ?
 1	örüntüde sıradaki hangisi? ⭐ ⭐ 🌙 ⭐ ⭐ 🌙 ⭐ ?
 1	örüntüde sıradaki hangisi? 🐱 🐶 🐭 🐱 🐶 🐭 🐱 ?
+1	örüntüyü devam ettir: 18, 16, 14, 12, …
 1	örüntüyü tamamla: 2, 4, 6, 8, ?
 1	örüntüyü tamamla: 2, 4, 6, 8, … sırada hangi sayı var?
 1	örüntüyü tamamla: 20, 15, 10, ?
@@ -962,6 +988,7 @@
 1	“ayşe okula gitti.” cümlesinde kaç kelime vardır?
 1	“açık” kelimesinin zıt anlamlısı hangisi?
 1	“açık” kelimesinin zıt anlamlısı hangisidir?
+1	“ağaç” kelimesi hangi sesle başlar?
 1	“ağaç” kelimesini hecelerine ayırırsak kaç hece buluruz?
 1	“baba” i̇ngilizcede hangisi?
 1	“bahçede çiçekler açtı” cümlesinin sonuna hangi işaret gelir?
@@ -1054,8 +1081,10 @@
 1	“kavun” i̇ngilizcede hangisi?
 1	“kayık” kelimesi kaç hecelidir?
 1	“ka” hecesine hangi hece eklenirse “kalem” kelimesi oluşur?
+1	“kedi süt içti” cümlesinin sonuna hangi işaret konur?
 1	“kelebekler ne yer” cümlesinin sonuna hangi işaret gelir?
 1	“kelebek” i̇ngilizcede hangisi?
+1	“kelebek” kelimesi kaç hecelidir?
 1	“kelebek” kelimesi nasıl hecelenir?
 1	“kestane” kelimesi kaç hecelidir?
 1	“keçi” kelimesi kaç hecelidir?
@@ -1178,6 +1207,7 @@
 1	✋ i̇ngilizcede hangisi?
 1	🍈 i̇ngilizcede hangisi?
 1	🍓 i̇ngilizcede hangisi?
+1	🍓🍓🍓🍓🍓🍓🍓🍓 kaç çilek var?
 1	🎈 i̇ngilizcede hangisi?
 1	🏠 ev çiziminde çatı genellikle hangi şekille çizilir?
 1	🏫 i̇ngilizcede hangisi?
@@ -1209,6 +1239,7 @@
 2	11 + 20 kaç eder?
 2	11 + 74 = ?
 2	112'yi aradığımızda neyi mutlaka söylemeliyiz?
+2	112'yi aradığında görevliye ilk olarak ne söylemelisin?
 2	112'yi aradığında ne yapmalısın?
 2	12 elma 3 tabağa eşit olarak paylaştırılıyor. her tabakta kaç elma olur?
 2	15 ceviz 5 çocuğa eşit olarak paylaştırılıyor. her çocuk kaç ceviz alır?
@@ -1220,6 +1251,7 @@
 2	19 mayıs 1919'da atatürk hangi şehre çıktı?
 2	19 mayıs 1919'da samsun'a çıkan mustafa kemal yola hangi şehirden çıkmıştı?
 2	2 bütün elmanın her birini iki eş parçaya böldük. kaç yarım elma oldu?
+2	2 hafta kaç gündür?
 2	2 × 1 = ?
 2	2 × 10 kaç eder?
 2	2 × 2 = ?
@@ -1412,6 +1444,7 @@
 2	akrep 12 ile 1 arasında, yelkovan 6'yı gösteriyor. saat kaç?
 2	akrep 12'yi, yelkovan 12'yi gösteriyor. saat kaç?
 2	akrep 3 ile 4 arasında, yelkovan 6'yı gösteriyor. saat kaç?
+2	akrep 3 ile 4'ün tam ortasında, yelkovan 6'yı gösteriyor. saat kaçtır?
 2	akrep 3'ü, yelkovan 12'yi gösteriyor. saat kaçtır?
 2	akrep 4 ile 5 arasında, yelkovan 6'yı gösteriyor. saat kaç?
 2	akrep 4'ü, yelkovan 12'yi gösteriyor. saat kaç?
@@ -1432,6 +1465,7 @@
 2	aracı onu kullanan meslekle eşleştir.
 2	arda, 46 liralık bir defter ve 12 liralık bir kalem aldı. toplam kaç lira ödedi?
 2	arkadaşın gitar çalarken hata yaptı. ne dersin?
+2	arkadaşın oyun hesabının şifresini senden istiyor. en doğru davranış hangisidir?
 2	arkadaşın oyunda kaybettiği için üzüldü. ne yaparsın?
 2	arkadaşın seni üzdü. duygunu en iyi hangi cümle anlatır?
 2	arkadaşın senin fikrine katılmadı. ne dersin?
@@ -1464,6 +1498,7 @@
 2	ay için hangisi doğrudur?
 2	aydınlanma araçlarını eskiden yeniye doğru sırala.
 2	ayları sıraya koy.
+2	ayşe kumbarasında 2 tane 10 tl ve 1 tane 5 tl buldu. ayşe'nin toplam kaç tl'si var?
 2	ayşe uzun boylu. “is she tall?” sorusunun cevabı hangisidir?
 2	ayşe'nin 54 çıkartması var. can'ın ayşe'den 18 eksik çıkartması var. can'ın kaç çıkartması var?
 2	ayşe, mert'ten büyüktür. mert, zeynep'ten büyüktür. en küçük kim?
@@ -1485,6 +1520,7 @@
 2	beşer sayıyoruz: 35, 40, 45, … sırada hangi sayı var?
 2	bilim insanları hakkında bilgi toplamak için hangisi uygun bir kaynaktır?
 2	bilim insanları yeni bilgilere nasıl ulaşır?
+2	bilmece: akşam olunca gelir, sabah olunca gider. gökyüzünde parlar, bazen yarım, bazen tam görünür. nedir?
 2	bilmece: ağzının içinde sıra sıra dizilmişler, beyaz beyaz parlarlar. yemekleri çiğnerler. nedir?
 2	bilmece: banyodan çıkınca bana sarılırsın. ben ıslanırım, sen kurursun. nedir?
 2	bilmece: dağlardan iner, hep akar ama hiç yorulmaz, sonunda denize kavuşur. nedir?
@@ -1547,6 +1583,7 @@
 2	bir oyunda ekrana “ödül kazandın! şifreni yaz.” yazısı çıktı. ne yapmalısın?
 2	bir pastayı 4 eş parçaya böldük. her bir parçaya ne denir?
 2	bir pizza 4 eş parçaya bölündü. bir parçaya ne denir?
+2	bir pizza 4 eş parçaya bölündü. ece pizzanın 3 çeyreğini yedi. geriye kaç çeyrek pizza kaldı?
 2	bir saatte akrep 3'ü, yelkovan 12'yi gösteriyor. saat kaçtır?
 2	bir sayıdan 25 çıkarınca 38 kalıyor. bu sayı kaçtır?
 2	bir sürahi 6 bardak su alıyor. 2 sürahi kaç bardak su alır?
@@ -1590,6 +1627,7 @@
 2	bugün cuma. i̇ki gün sonra hangi gün olacak?
 2	bugün pazartesi. 2 gün sonra hangi gün olur?
 2	bugün salı. 2 gün sonra hangi gün olur?
+2	bugün salı. 3 gün sonra hangi gün olur?
 2	bugün salı. üç gün sonra hangi gün olur?
 2	bugün çarşamba. 3 gün önce hangi gündü?
 2	bugün çarşamba. yarın hangi gün olacak?
@@ -1645,6 +1683,8 @@
 2	dişlerimizi ne zaman fırçalamalıyız?
 2	dolabın içinde uzun süre kalan bir saksı bitkisinin yaprakları neden sararır?
 2	dondurma külahı hangi geometrik cisme benzer?
+2	doğadaki kuşlarla ilgili cümlelerden hangisinin sonuna soru işareti (?) konmalıdır?
+2	doğayla ilgili bu dört kelimeyi (bulut, yağmur, deniz, çiçek) alfabetik sıraya koy.
 2	duru 10, ada 81 deniz kabuğu topladı. i̇kisi birlikte kaç deniz kabuğu topladı?
 2	duru 95 sayfa, öykü 16 sayfa kitap okudu. duru, öykü'den kaç sayfa fazla okudu?
 2	duyguları eşleştir.
@@ -1671,8 +1711,10 @@
 2	elif'in kumbarasında 3 tane 10 tl ve 1 tane 5 tl var. elif'in toplam kaç tl'si var?
 2	elif'in okuldan sonraki planını uygun sıraya koy.
 2	elif, can ve defne yarıştı. can birinci olmadı. defne can'dan sonra geldi. kim birinci oldu?
+2	elinde yalnızca 5 tl'lik madenî paralar var. 20 tl ödemek için kaç tane vermelisin?
 2	ellerimizi ne zaman yıkamalıyız?
 2	emir 100 sayfalık kitabının dün 35, bugün 28 sayfasını okudu. bitirmesi için kaç sayfası kaldı?
+2	emir 50 tl ile 35 tl'lik bir kitap aldı. kaç tl para üstü alır?
 2	emir, 100 lira ile 8 liralık bir çıkartma ve 36 liralık bir dondurma aldı. kaç lira para üstü almalı?
 2	eski bir kavanozu kalemlik olarak kullanmak neye örnektir?
 2	eskiden insanlar uzaktakilere mektup yazardı. bugün daha hızlı haber vermek için ne kullanırız?
@@ -1773,6 +1815,7 @@
 2	hangisi 36 sayısının çözümlenmiş hâlidir?
 2	hangisi anlamlı ve kurallı bir cümledir?
 2	hangisi bir kitabı tanıtan uygun bir cümledir?
+2	hangisi bir sebzedir?
 2	hangisi bir sınıf eşyasıdır?
 2	hangisi bir çocuk hakkıdır?
 2	hangisi bir ırmağın özel adıdır?
@@ -1943,6 +1986,7 @@
 2	mustafa kemal atatürk nerede doğdu?
 2	mustafa'ya “kemal” adını kim verdi?
 2	nesneyi benzediği geometrik cisimle eşleştir.
+2	neyi hangi birimle ölçeriz? eşleştir.
 2	nil, 20 lira ile 17 liralık bir simit aldı. kaç lira para üstü almalı?
 2	nobel kimya ödülü'nü kazanan türk bilim insanı kimdir?
 2	oku: arda'nın dedesi bahçede domates yetiştiriyor. arda her akşam fidelere su veriyor. yaz gelince kırmızı domatesleri birlikte topluyorlar. arda her akşam ne yapıyor?
@@ -1983,6 +2027,7 @@
 2	oku: “emir çok güzel resim yapar. bir gün okulda resim yarışması düzenlendi. emir denizi ve martıları çizdi. resmi birinci seçildi. emir çok sevindi ama arkadaşlarını da tebrik etti.” emir yarışmada ne çizdi?
 2	oku: “emir çok güzel resim yapar. bir gün okulda resim yarışması düzenlendi. emir denizi ve martıları çizdi. resmi birinci seçildi. emir çok sevindi ama arkadaşlarını da tebrik etti.” emir'in arkadaşlarını tebrik etmesinden ne anlarız?
 2	oku: “emir çok güzel resim yapar. bir gün okulda resim yarışması düzenlendi. emir denizi ve martıları çizdi. resmi birinci seçildi. emir çok sevindi ama arkadaşlarını da tebrik etti.” emir'in resmi kaçıncı seçildi?
+2	oku: “gökyüzünü kara bulutlar kapladı. rüzgâr esmeye başladı. zeynep pencereden bakıp şemsiyesini çantasına koydu.” zeynep neden şemsiye aldı?
 2	oku: “her çocuğun okula gitme hakkı vardır. çocuklar okulda okumayı, yazmayı ve yeni şeyler öğrenir. ayrıca her çocuğun oyun oynama ve dinlenme hakkı vardır. haklarımız kadar sorumluluklarımız da vardır.” metinde hangi haktan söz edilmiştir?
 2	oku: “her çocuğun okula gitme hakkı vardır. çocuklar okulda okumayı, yazmayı ve yeni şeyler öğrenir. ayrıca her çocuğun oyun oynama ve dinlenme hakkı vardır. haklarımız kadar sorumluluklarımız da vardır.” metne göre çocuklar okulda neler öğrenir?
 2	oku: “her çocuğun okula gitme hakkı vardır. çocuklar okulda okumayı, yazmayı ve yeni şeyler öğrenir. ayrıca her çocuğun oyun oynama ve dinlenme hakkı vardır. haklarımız kadar sorumluluklarımız da vardır.” metnin ana fikri nedir?
@@ -1994,6 +2039,7 @@
 2	oku: “i'm zeynep. i like milk and cheese. i don't like fish. for breakfast i eat eggs.” zeynep hangilerini sever?
 2	oku: “i'm zeynep. i like milk and cheese. i don't like fish. for breakfast i eat eggs.” zeynep kahvaltıda ne yer?
 2	oku: “i'm zeynep. i like milk and cheese. i don't like fish. for breakfast i eat eggs.” zeynep neyi sevmez?
+2	oku: “i̇lkbaharda tohumlar toprağın altında uyanır. önce minik filizler çıkar. sonra filizler büyüyüp bitki olur.” bu metne en uygun başlık hangisidir?
 2	oku: “kerem'in kalemleri hep masadan düşüyordu. kerem bir fikir buldu. boş bir karton kutuyu boyadı ve içine bölmeler yaptı. artık kalemleri kutuda düzenli duruyor.” kerem kalemlik yapmak için neyi kullandı?
 2	oku: “kerem'in kalemleri hep masadan düşüyordu. kerem bir fikir buldu. boş bir karton kutuyu boyadı ve içine bölmeler yaptı. artık kalemleri kutuda düzenli duruyor.” kerem'in hangi davranışını örnek alabiliriz?
 2	oku: “kerem'in kalemleri hep masadan düşüyordu. kerem bir fikir buldu. boş bir karton kutuyu boyadı ve içine bölmeler yaptı. artık kalemleri kutuda düzenli duruyor.” kerem'in sorunu neydi?
@@ -2002,6 +2048,7 @@
 2	oku: “kitaplar bizi farklı yerlere götürür. bir masal okurken ormanda geziniriz. bir bilim kitabıyla denizlerin derinliklerine ineriz. kitap okuyan çocuk her gün yeni bir şey öğrenir.” metne göre bilim kitabıyla nereye ineriz?
 2	oku: “kitaplar bizi farklı yerlere götürür. bir masal okurken ormanda geziniriz. bir bilim kitabıyla denizlerin derinliklerine ineriz. kitap okuyan çocuk her gün yeni bir şey öğrenir.” metnin ana fikri nedir?
 2	oku: “kitaplar bizi farklı yerlere götürür. bir masal okurken ormanda geziniriz. bir bilim kitabıyla denizlerin derinliklerine ineriz. kitap okuyan çocuk her gün yeni bir şey öğrenir.” “kitaplar bizi farklı yerlere götürür.” cümlesiyle ne anlatılmak isteniyor?
+2	oku: “kış gelince sincap, sonbaharda topladığı cevizleri ağaç kovuğundan çıkardı. karnını doyurdu ve sıcacık yuvasında uyudu.” sincap cevizleri nerede saklamıştı?
 2	oku: “look! this is my ruler. it's yellow. i have twelve crayons.” kaç tane pastel boya (crayon) var?
 2	oku: “mert'in sınıfı cumhuriyet bayramı için bir gösteri hazırlıyor. mert davul çalacak, defne şiir okuyacak, can ise bayrak taşıyacak. hepsi her gün prova yapıyor.” gösteride şiiri kim okuyacak?
 2	oku: “mustafa kemal küçükken okumayı çok severdi. okulda en çok matematik dersinde başarılıydı. matematik öğretmeni ona “kemal” adını verdi. kemal, “olgun, mükemmel” anlamına gelir.” bu metne en uygun başlık hangisidir?
@@ -2036,6 +2083,7 @@
 2	oku: “zeynep bitkileri sulamayı unutuyordu. plastik bir şişenin kapağına küçük delikler açtı. şişeyi suyla doldurup ters çevirdi ve toprağa yerleştirdi. su damla damla toprağa aktı. böylece bitkiler günlerce susuz kalmadı.” zeynep şişenin neresine delik açtı?
 2	oku: “zeynep bitkileri sulamayı unutuyordu. plastik bir şişenin kapağına küçük delikler açtı. şişeyi suyla doldurup ters çevirdi ve toprağa yerleştirdi. su damla damla toprağa aktı. böylece bitkiler günlerce susuz kalmadı.” zeynep'in buluşu hangi sorunu çözdü?
 2	okuduğun kitabı arkadaşlarına anlatırken neye dikkat edersin?
+2	okul servisinde yolculuk ederken nasıl davranmalıyız?
 2	okul çantamızı ne zaman hazırlamak daha iyidir?
 2	okula giden a yolu 120 adım, b yolu 95 adım. okula daha kısa yoldan gitmek isteyen hangisini seçmeli?
 2	okuldaki yerleri türkçeleriyle eşleştir.
@@ -2046,10 +2094,12 @@
 2	oylamada her öğrenci kaç oy kullanır?
 2	oyun hesabının şifresiyle ilgili hangisi doğrudur?
 2	oyun oynarken seni üzen bir mesaj aldın. ne yaparsın?
+2	oyun oynarken tanımadığın biri sana mesaj atıp ev adresini soruyor. ne yaparsın?
 2	oyun zarı hangi geometrik cisme benzer?
 2	oyuncakları eşleştir.
 2	oyunda kurallara uymayan bir arkadaşa ne söylersin?
 2	parkta oynadıktan sonra ne yaparız?
+2	parkta yaşlı bir teyze düşüp kalkamıyor. i̇lk ne yapmalısın?
 2	peri bacalarıyla ünlü doğal güzelliğimiz hangisidir?
 2	planlı olmanın bize ne faydası vardır?
 2	rakamları birbirinden farklı en büyük iki basamaklı sayı kaçtır?
@@ -2070,6 +2120,7 @@
 2	saat 4 buçuk. yarım saat sonra saat kaç olur?
 2	saat 8 buçuk. 1 saat sonra saat kaç olur?
 2	saat tam 8. akrep 8'i gösteriyor. yelkovan hangi sayıyı gösterir?
+2	sabah okula giderken hangisi güne sağlıklı başlamamızı sağlar?
 2	sabah okula hazırlanırken yapılanları sıraya koy.
 2	sabah yüzümüzü doğan güneş'e dönersek arkamız hangi yönde kalır?
 2	satır sonuna sığmayan “öğretmen” kelimesi nasıl doğru bölünür?
@@ -2083,6 +2134,7 @@
 2	sağlam bir kule yapmak için en alta hangisini koymalıyız?
 2	sağlıklı beslenmek için hangisini daha sık tüketmeliyiz?
 2	sağlıklı büyümek için gece nasıl uyumalıyız?
+2	sekizgen şeklindeki kırmızı “dur” levhasını gören sürücü ne yapmalıdır?
 2	selin, 100 lira ile 28 liralık bir kalem aldı. kaç lira para üstü almalı?
 2	selin, 50 lira ile 6 liralık bir çıkartma aldı. kaç lira para üstü almalı?
 2	sen ve arkadaşın aynı oyuncakla oynamak istiyorsunuz. ne yapmak en doğrusudur?
@@ -2104,10 +2156,13 @@
 2	sınıfta en sevilen meyveler sayıldı: elma 8, muz 5, çilek 11. elmayı seven öğrenci sayısı muzu sevenden kaç fazladır?
 2	sınıfta en sevilen meyveler sayıldı: elma 8, muz 5, çilek 11. en çok hangi meyve sevilmiş?
 2	sınıfta hava durumunu sunarken nasıl konuşursun?
+2	sınıftaki eşyaların i̇ngilizce adlarını türkçeleriyle eşleştir: ruler, eraser, bag.
 2	sınıftaki yazı tahtasının uzunluğu yaklaşık ne kadardır?
 2	sınıftaki yazı tahtasının uzunluğunu ölçmek için hangi birimi kullanırız?
 2	sınıfı teneffüslerde havalandırmak neden önemlidir?
+2	sınıfındaki kapının boyu yaklaşık ne kadardır?
 2	tabak ve vazoların üzerine yapılan renkli süslemelere ne denir?
+2	tablette uzun süre oyun oynayan ali'ye hangi öneri en uygundur?
 2	tarihî bir yeri gezerken nasıl davranmalıyız?
 2	tarlada buğday yetiştiren kişiye ne denir?
 2	taşıtları icat edilme sırasına göre eskiden yeniye sırala.
@@ -2133,6 +2188,7 @@
 2	vücut bölümlerini eşleştir.
 2	what colour is the grass? (çimenler ne renktir?)
 2	what colour is the sky on a sunny day? (güneşli bir günde gökyüzü ne renktir?)
+2	yarım ekmek kaç çeyrek ekmeğe eşittir?
 2	yarışmayı kaybeden arkadaşına ne dersin?
 2	yaya geçidi levhası neyi gösterir?
 2	yayalar için kırmızı ışık yanıyorsa ne yapmalıyız?
@@ -2191,11 +2247,13 @@
 2	öykü 99 sayfa, leyla 87 sayfa kitap okudu. öykü, leyla'dan kaç sayfa fazla okudu?
 2	öykü'nün 100 lirası vardı. 96 liralık bir kitap aldı. kaç lirası kaldı?
 2	öğretmen dışarı çıkmana izin veriyor. “can i go outside?” sorusuna öğretmenin cevabı hangisidir?
+2	öğretmen “sit down, please.” dedi. ne yapmalısın?
 2	öğretmeninden dışarı çıkmak için i̇ngilizce nasıl izin istersin?
 2	öğretmenine anlamadığın bir konuyu nasıl sorarsın?
 2	öğretmenler günü her yıl hangi tarihte kutlanır?
 2	ünlü dünya haritasını çizen türk denizci kimdir?
 2	ünlü türk mimarı kimdir?
+2	üzerinde yürüyen insan resmi olan mavi levha ne anlatır?
 2	üzerinde “dur” yazan kırmızı levhayı gören sürücü ne yapmalıdır?
 2	üç arkadaş boylarını karşılaştırdı. elif en kısa değil. zeynep, elif'ten uzun. can ise elif'ten kısa. en uzun kim?
 2	üç kutu var: kırmızı, mavi, yeşil. top kırmızı kutuda değil. mavi kutuda da değil. top hangi kutuda?
@@ -2305,6 +2363,7 @@
 2	“horoz” kelimesi kaç hecelidir?
 2	“how are you?” sorusuna hangisi uygun cevaptır?
 2	“how many pencils?” sorusunun türkçesi hangisidir?
+2	“how many pencils?” ✏️✏️✏️✏️✏️ doğru cevap hangisi?
 2	“how old are you?” sorusuna hangisi uygun cevaptır?
 2	“hızlı” kelimesinin eş anlamlısı hangisi?
 2	“i ___ got two ears.” boşluğa ne gelir?
@@ -2366,6 +2425,7 @@
 2	“moon” ne demek?
 2	“mother” ne demektir?
 2	“mucit kerem yeni bir oyuncak yaptı.” cümlesinde hangi kelimeler büyük harfle başlamalıdır?
+2	“my book is green.” kitabın rengi nedir?
 2	“my mother ___ got blue eyes.” boşluğa ne gelir?
 2	“ne kadar güzel bir resim” cümlesinin sonuna hangi işaret gelir?
 2	“neşe” kelimesinin eş anlamlısı hangisi?
@@ -2375,6 +2435,7 @@
 2	“okul” kelimesinin eş anlamlısı hangisi?
 2	“okuma” kelimesi kaç hecelidir?
 2	“open the door!” denince ne yaparsın?
+2	“orman çok sessizdi.” cümlesindeki “sessiz” kelimesinin eş anlamlısı hangisidir?
 2	“ormanın içinden bir ırmak akıyordu.” cümlesindeki “ırmak” kelimesinin eş anlamlısı hangisidir?
 2	“otobüs” i̇ngilizcede hangisi?
 2	“parlak” kelimesinin zıt anlamlısı hangisi?
@@ -2741,6 +2802,7 @@
 3	3 × 10 = ?
 3	3 × 4 kaç eder?
 3	3/5 kesrinde payda kaçtır?
+3	3/8 kesrinde payda hangi sayıdır ve ne anlatır?
 3	30 balon, 6 arkadaş arasında eşit olarak paylaştırılıyor. her biri kaç balon alır?
 3	30 içinde kaç tane 3 vardır?
 3	30 içinde kaç tane 5 vardır?
@@ -2927,6 +2989,7 @@
 3	ali, ece ve su koşu yarışı yaptı. ece birinci olmadı. su, ece'den sonra geldi. yarışı kim kazandı?
 3	ali: "this is my father's father." ali kimi tanıtıyor?
 3	alışveriş arabasını önümüze doğru sürmek hangi kuvvete örnektir?
+3	alışveriş merkezinde ailenden ayrı düştün. en doğru davranış hangisidir?
 3	alışverişte plastik poşet yerine bez çanta kullanmak neden önemlidir?
 3	analog bir saatte yelkovan 6'yı gösteriyor, akrep ise 7 ile 8'in tam ortasında duruyor. saat kaçtır?
 3	ankara hangi tarihte başkent ilan edilmiştir?
@@ -3003,6 +3066,7 @@
 3	bilmece: yazın gölgemde dinlenirsin, sonbaharda yapraklarımı dökerim. gövdem odundur, köklerim topraktadır. ben neyim?
 3	bilmece: yazın yeşil giyinir, sonbaharda sarıya boyanır, kışın yapraksız kalır. bu nedir?
 3	bilmece: yedi renkten oluşur, yağmurdan sonra güneş açınca gökte belirir. bu nedir?
+3	bilmece: yerin altında derin bir yer; içinden kömür, demir çıkar. i̇şçiler kask takıp oraya iner. neresidir?
 3	binaların girişindeki rampalar kimlerin işini kolaylaştırır?
 3	binaların zemin ve duvarlarında süs taşı olarak kullanılan kayaç hangisidir?
 3	bir ailenin elektrik faturası aydan aya artıyor. hangi önlem faturayı en çok azaltabilir?
@@ -3038,16 +3102,20 @@
 3	bir fosilin oluşma aşamalarını sıraya koy.
 3	bir göldeki balıkların azalması o göldeki diğer canlıları nasıl etkileyebilir?
 3	bir ip 5 metredir. bu ipten 2 metre 40 santimetre kesildi. geriye kaç santimetre ip kaldı?
+3	bir kapının yüksekliği 2 metre 15 santimetredir. kapının yüksekliği kaç santimetredir?
 3	bir karenin kaç köşesi vardır?
 3	bir karenin kaç simetri doğrusu vardır?
 3	bir karpuz 3 kilogram 250 gramdır. bu karpuz kaç gramdır?
 3	bir kavanozda 10'arlı 6 deste boncuk ve birkaç boncuk daha var. boncuk sayısı en yakın hangisidir?
+3	bir kayaç parçasının üzerinde deniz kabuğu şeklinde bir iz bulundu. bu iz için hangisi söylenebilir?
 3	bir kayaçta deniz kabuğu fosili bulundu. buradan hangi çıkarım yapılabilir?
 3	bir kek 6 eş dilime bölündü. zeynep 1 dilim, emir 2 dilim yedi. i̇kisi birlikte kekin kaçta kaçını yedi?
 3	bir kenarı 9 cm olan karenin çevre uzunluğu kaç cm'dir?
 3	bir kesrin payı ile paydası eşitse bu kesir neyi gösterir?
 3	bir kitapçıda 125 hikâye kitabı vardı. gün içinde 38 kitap satıldı. kitapçıda kaç hikâye kitabı kaldı?
 3	bir kule örüntüsünde 1. adımda 5, 2. adımda 9, 3. adımda 13 küp var. 5. adımda kaç küp olur?
+3	bir kum saati 4 dakikada boşalıyor. kum saati kaç saniyede boşalır?
+3	bir kurbağanın yaşam öyküsünü oluş sırasına göre diz.
 3	bir kurdeleyi 4 eş parçaya kestik ve 3 parçasını hediye paketinde kullandık. kullanılan kısım kurdelenin kaçta kaçıdır?
 3	bir kutuda 10 portakal var. 4 kutuda toplam kaç portakal vardır?
 3	bir kutuda 24 yumurta var. 9'u kırıldı, sonra 15 yumurta daha eklendi. kutuda kaç yumurta var?
@@ -3076,6 +3144,7 @@
 3	bir ormandaki ağaçlar kesilirse hangisi olmaz?
 3	bir otobüste 46 yolcu vardı. i̇lk durakta 13 kişi indi, 8 kişi bindi. otobüste kaç yolcu oldu?
 3	bir otoparkta her sırada yaklaşık 10 araba var ve 8 sıra dolu. yaklaşık kaç araba vardır?
+3	bir paket un 2 kilogramdır. ondan 500 gram un kullanıldı. pakette kaç gram un kaldı?
 3	bir pasta 6 eş dilime bölündü ve 1 dilimi yendi. yenen kısmı gösteren kesir hangisidir?
 3	bir pastayı 4 eş parçaya böldük. parçalardan biri pastanın kaçta kaçıdır?
 3	bir pizza 4 eş parçaya bölündü. bir parça pizzanın kaçta kaçıdır?
@@ -3109,6 +3178,7 @@
 3	bir çiftlikte 27 tavuk ve 15 koyun var. bu hayvanların toplam kaç ayağı vardır?
 3	bir çiftlikte 3 tavuk ve 2 inek var. toplam kaç bacak vardır?
 3	bir çikolata 5 eş parçaya bölündü ve 3 parçası yendi. yenen kısmı gösteren 3/5 kesrinin paydası kaçtır?
+3	bir çikolata 5 eş parçaya bölündü. parçalardan biri bütünün kaçta kaçıdır?
 3	bir örüntüde 1. adımda 2, 2. adımda 4, 3. adımda 6 kare var. 6. adımda kaç kare olur?
 3	bir örüntünün 1. adımında 3, 2. adımında 6, 3. adımında 9 yıldız var. 4. adımda kaç yıldız olur?
 3	bir üçgen, bir kare ve bir dikdörtgenin toplam kaç kenarı vardır?
@@ -3119,6 +3189,7 @@
 3	birçok yarasa türü karanlıkta yolunu nasıl bulur?
 3	bisiklet sürerken başımızı korumak için ne takmalıyız?
 3	bisiklet sürerken neden kask takarız?
+3	bisiklete binerken başımızı korumak için ne takarız?
 3	bisiklete binerken hangisini mutlaka kullanmalıyız?
 3	bisikletle yokuş aşağı inerken pedal çevirmesek bile bisiklet nasıl hareket eder?
 3	bitki ve hayvan kalıntılarının çürümesiyle oluşan, toprağa verimlilik kazandıran maddeye ne denir?
@@ -3157,6 +3228,7 @@
 3	can 50 liralık banknotla 32 liralık bir kitap aldı. kaç lira para üstü alır?
 3	can doğum gününde hediye aldı. can nasıl hisseder?
 3	can her gün saatlerce ekran karşısında oturuyor ve hiç hareket etmiyor. sağlığı için en doğru öneri hangisidir?
+3	can saat 15:45'te parka gitti ve 1 saat 30 dakika oynadı. parktan saat kaçta ayrıldı?
 3	can'ın 100 lirası vardı. 92 liralık bir top aldı. kaç lirası kaldı?
 3	can'ın deneyinin adımlarını sırala.
 3	can, 'bitkiler ışıksız büyür mü?' diye merak etti. deneyde iki saksı arasında yalnızca hangisi farklı olmalıdır?
@@ -3190,6 +3262,7 @@
 3	derste söz almak isteyen öğrenci ne yapmalıdır?
 3	develerin çölde yaşamaya uygun bir özelliği hangisidir?
 3	deyimi anlamıyla eşleştir.
+3	dijital saat 14:30'u gösteriyor. bu saat günün hangi zamanıdır?
 3	dijital saat 14:30'u gösteriyor. bu, öğleden sonra saat kaçtır?
 3	dijital saatte 08.30 yazıyor. bu saat nasıl okunur?
 3	dik açıdan küçük olan açıya ne denir?
@@ -3237,6 +3310,7 @@
 3	elektrikli araçları kullanırken hangisi doğru bir davranıştır?
 3	elif 160 sayfa, kerem 60 sayfa kitap okudu. elif, kerem'den kaç sayfa fazla okudu?
 3	elif koşu yarışında hep sonlarda kalıyor ama her hafta biraz daha hızlanıyor. bu durum neyi gösterir?
+3	elif okul sonrası atıştırmalık seçiyor. hangisi sağlığını korumaya yönelik bir seçimdir?
 3	elif çok uzun bir yürüyüş yaptı ve dinlenmek istiyor. elif'in duygusu hangisi?
 3	elif'in 2 tane 10 tl'lik kâğıt parası ve 3 tane 1 tl'lik madenî parası var. elif'in toplam kaç tl'si var?
 3	elif'in 3 kalemi var. can'ın kalemleri, elif'in kalemlerinin 2 katından 1 eksiktir. can'ın kaç kalemi var?
@@ -3263,6 +3337,7 @@
 3	fosiller bize en çok ne hakkında bilgi verir?
 3	fosiller en çok nerede bulunur?
 3	fosilleri inceleyen bilim insanına ne ad verilir?
+3	fosilleri inceleyerek geçmişte yaşamış canlıları araştıran bilim insanına ne ad verilir?
 3	fosilleri inceleyerek çok eskiden yaşamış canlıları araştıran bilim insanlarına ne ad verilir?
 3	futbolcu, kendisine gelen topa kafa vurarak topun yolunu değiştirdi. kuvvetin hangi etkisi görülür?
 3	fıkralarıyla tanınan, halkımızın çok sevdiği kişi kimdir?
@@ -3272,6 +3347,7 @@
 3	gece yürürken sürücülerin bizi görmesi için ne giymeliyiz?
 3	giysileri eşleştir.
 3	granit, kum ve çakıl gibi kayaç malzemeleri en çok hangi alanda kullanılır?
+3	göl dibine çöken bir balığın fosile dönüşme aşamalarını sıraya koy.
 3	görme engellilerin okuyabilmesi için kullanılan kabartma yazıya ne ad verilir?
 3	göz için görmek neyse, kulak için ...
 3	gözle göremediğimiz, ancak mikroskopla görebildiğimiz canlılara ne denir?
@@ -3297,6 +3373,7 @@
 3	hangi cümlede 'ki' doğru yazılmıştır?
 3	hangi cümlede 'ki' yanlış yazılmıştır?
 3	hangi cümlede bir yazım yanlışı vardır?
+3	hangi cümlede büyük harf doğru kullanılmıştır?
 3	hangi cümlede büyük harf hatası vardır?
 3	hangi cümlede büyük harf yanlış kullanılmıştır?
 3	hangi cümlede kesme işareti doğru kullanılmıştır?
@@ -3449,11 +3526,13 @@
 3	her biri 3 litre süt alan 5 güğüm sütle doludur. toplam kaç litre süt vardır?
 3	her insanın farklı yetenekleri olması neyi gösterir?
 3	her olayı açıklamasıyla eşleştir.
+3	her olayı yaklaşık süresiyle eşleştir.
 3	hiç su verilmeyen saksıdaki bitkiye ne olur?
 3	in which season do many trees lose their leaves?
 3	irmak'ın 200 lirası vardı. 164 liralık bir şapka aldı. kaç lirası kaldı?
 3	irmak, 100 lira ile 20 liralık bir dondurma ve 50 liralık bir uçurtma aldı. kaç lira para üstü almalı?
 3	islak elle elektrik prizine dokunmak neden tehlikelidir?
+3	islak ellerle prize dokunmak neden tehlikelidir?
 3	işık kaynağını türüyle eşleştir.
 3	i̇ki tek sayının toplamı nasıl bir sayıdır?
 3	i̇ki yarım ile kaç çeyrek aynı miktardır?
@@ -3544,6 +3623,7 @@
 3	kırmızı ışığı gören bir otomobil durmadan önce nasıl hareket eder?
 3	limonun ekşi olduğunu hangi duyu organımızla anlarız?
 3	maddeyi hâliyle eşleştir.
+3	madeni, günlük hayattaki bir kullanım alanıyla eşleştir.
 3	madeni, ondan yapılan eşyayla eşleştir.
 3	madenler neden tasarruflu kullanılmalıdır?
 3	madenleri kullanım alanlarıyla eşleştir.
@@ -3552,6 +3632,7 @@
 3	mehmet'in kumbarasında 4 tane 20 liralık ve 3 tane 5 liralık var. mehmet'in toplam kaç lirası var?
 3	melis her gün 13 sayfa kitap okuyor. 5 günde kaç sayfa okur?
 3	melis, 200 lira ile 83 liralık bir yapboz ve 32 liralık bir meyve suyu aldı. kaç lira para üstü almalı?
+3	mermer ve granit gibi sert kayaçlar en çok hangi işte kullanılır?
 3	meslekleri yaptıkları işle eşleştir.
 3	metindeki olayları oluş sırasına göre diz: seyit onbaşı'nın hikâyesi.
 3	mevsimin i̇ngilizcesini türkçesiyle eşleştir.
@@ -3682,8 +3763,10 @@
 3	oku: “dedem çocukken köylerine bir okul yapılmış. o güne kadar köyde hiç okul yokmuş. dedem ilk gün öyle heyecanlanmış ki herkesten önce okula gitmiş. bu yüzden ona ‘erkenci’ demişler.” dedeye neden “erkenci” denmiş?
 3	oku: “emir, kütüphaneden ödünç aldığı kitabın üzerine meyve suyu döktü. önce ne yapacağını bilemedi. sonra kütüphaneye gidip olanları dürüstçe anlattı. görevli, dürüstlüğü için ona teşekkür etti ve kitabı birlikte kuruladılar.” metnin ana fikri nedir?
 3	oku: “göç zamanı gelince leylekler toplanır. leylekler yükselen sıcak hava akımlarını kullanarak kanat çırpmadan uzun süre süzülebilir. böylece fazla yorulmadan uzak ülkelere ulaşırlar. i̇lkbaharda yuvalarına geri dönerler.” leylekler fazla yorulmadan nasıl uzun yol alır?
+3	oku: “göçmen kuşlar sonbaharda sıcak ülkelere uçar. uzun yolculuklarında güneş'in ve yıldızların yerinden yönlerini bulurlar. i̇lkbaharda yeniden eski yuvalarına dönerler.” kuşlar yönlerini neyin yardımıyla bulur?
 3	oku: “kerem'in sınıfı cumhuriyet bayramı için okul koridoruna büyük bir pano hazırladı. panoya atatürk'ün fotoğraflarını, sınıfın yazdığı kısa şiirleri ve kâğıttan yapılmış bayrakları astılar. okul müdürü panoyu görünce öğrencileri tebrik etti.” metne göre panoda hangisi yoktur?
 3	oku: “millî mücadele yıllarında anadolu'nun her köşesinden insanlar ordumuza yardım etti. kimi yiyecek gönderdi, kimi çorap ördü, kimi de cephaneyi kağnılarla cepheye taşıdı. bu yardımlar zaferin kazanılmasında çok önemliydi.” bu metin en çok neyi anlatıyor?
+3	oku: “ormanda yere atılan bir cam şişe, güneş ışığını toplayıp kuru otları tutuşturabilir. plastik poşetler ise hayvanların midesine girip onlara zarar verir. doğada gezerken çöplerimizi yanımıza almalıyız.” metnin ana fikri nedir?
 3	oku: “selin, bayram için sınıfı süslerken bayrağın yere düştüğünü gördü. hemen bayrağı yerden kaldırdı, tozunu silkeledi ve özenle yerine astı.” bu metinde selin'in hangi özelliği anlatılıyor?
 3	okul bahçesinde yerde bir çöp gördün. ne yaparsın?
 3	okul bahçesindeki canlı çeşitliliğini belirlemek için hangisini yapmalıyız?
@@ -3706,6 +3789,7 @@
 3	oyun hamurunu elimizle sıkınca ne olur?
 3	oyuncakları eşleştir.
 3	oyuncakları i̇ngilizce adlarıyla eşleştir.
+3	paraları değeri küçükten büyüğe doğru sırala.
 3	paydası 6 olan birim kesir hangisidir?
 3	pencere kenarındaki bitkinin yapraklarının cama doğru dönmesinin sebebi nedir?
 3	piknik yaptığınız ormanlık alandan ayrılırken ne yapmalısınız?
@@ -3743,6 +3827,7 @@
 3	simetrik bir kelebeğin sol kanadında 4 benek var. sağ kanadında kaç benek olmalıdır?
 3	simetrik bir çiçeğin simetri doğrusunun bir yanında 3 taç yaprağı var, 1 taç yaprağı da tam doğrunun üzerinde. çiçeğin toplam kaç taç yaprağı vardır?
 3	sinema sırasında ali baştan 4., sondan 3. kişidir. sırada kaç kişi var?
+3	sofrada kullandığımız tuz da bir mineraldir. tuz hangi yerlerden elde edilebilir?
 3	sofralarımızda kullandığımız tuz da bir mineraldir. kaya tuzu nereden elde edilir?
 3	su donduğunda hangi hâle geçer?
 3	su üzerine boyalarla desen yapılıp kâğıda aktarılan geleneksel sanatımız hangisidir?
@@ -3752,12 +3837,14 @@
 3	sıcak için soğuk neyse, gece için ...
 3	sınıf eşyalarını eşleştir.
 3	sınıf kuralları neden birlikte belirlenir?
+3	sınıf kuralını türkçesiyle eşleştir.
 3	sınıfta 27 öğrenci var. öğretmen herkesin bir eşi olacak şekilde ikili gruplar yapmak istiyor. ne olur?
 3	sınıfta en sevilen meyve tablosu: elma 7, muz 4, çilek 9, kiraz 5. ankete toplam kaç öğrenci katıldı?
 3	sınıfta en sevilen meyve tablosu: elma 7, muz 4, çilek 9, kiraz 5. en az sevilen meyve hangisidir?
 3	sınıfta en sevilen meyve tablosu: elma 7, muz 4, çilek 9, kiraz 5. çilek seven öğrenci sayısı muz sevenlerden kaç fazladır?
 3	sınıfta en sevilen meyveler: elma 8, muz 5, çilek 11, portakal 6 öğrenci. en çok sevilen meyve hangisi?
 3	sınıfta nöbetçi öğrencinin görevi hangisi olabilir?
+3	sınıfta tahtayı silmek için izin istiyorsun. ne dersin?
 3	sınıftaki öğrencilerin evcil hayvanları: kedi 6, köpek 4, kuş 3, balık 2. evcil hayvanı kedi veya köpek olan kaç öğrenci vardır?
 3	sınıftaki öğrencilerin evcil hayvanları: kedi 6, köpek 4, kuş 3, balık 2. hangisi doğrudur?
 3	sınıfımızda gördüğümüz eşyaların i̇ngilizce adlarını türkçeleriyle eşleştir.
@@ -3791,6 +3878,7 @@
 3	toprağın içinde hangisi bulunmaz?
 3	toprağın verimli olması neden önemlidir?
 3	trafik kurallarına herkes uyarsa ne olur?
+3	trafik kurallarına uyulmazsa en çok ne olur?
 3	tüm kuşların tüyü vardır. penguen bir kuştur. buna göre hangisi doğrudur?
 3	türk bayrağında hangi renkler bulunur?
 3	türkiye büyük millet meclisi hangi tarihte açılmıştır?
@@ -3935,6 +4023,7 @@
 3	“cuma” i̇ngilizcede hangisi?
 3	“cömert” kelimesinin zıt anlamlısı hangisi?
 3	“dağcılar sonunda dağın doruğuna ulaştı.” bu cümledeki “doruk” kelimesinin eş anlamlısı hangisidir?
+3	“dağın zirvesine tırmandık, sonra vadiye indik.” cümlesinde zıt anlamlı iki kelime hangileridir?
 3	“dağınık” kelimesinin zıt anlamlısı hangisi?
 3	“dolphin” ne demek?
 3	“domates” i̇ngilizcede hangisi?
@@ -3970,6 +4059,7 @@
 3	“house” ne demek?
 3	“hudut” kelimesinin eş anlamlısı hangisi?
 3	“i am happy.” cümlesindeki kişi nasıl hissediyor?
+3	“i write with a pencil and i cut paper with ____.” boşluğa hangisi gelir?
 3	“it is hot and sunny. we swim in the sea.” which season is it?
 3	“it's five o'clock.” saat kaç?
 3	“it's rainy today.” bugün hava nasıl?
@@ -4017,6 +4107,7 @@
 3	“pembe” i̇ngilizcede hangisi?
 3	“penguen” i̇ngilizcede hangisi?
 3	“river” ne demek?
+3	“sabah kalkınca yüzümü yıkarım.” ve “sınıfımızda yüz kitap var.” cümlelerinde “yüz” kelimesi için ne söylenebilir?
 3	“salı” i̇ngilizcede hangisi?
 3	“sandalye” kelimesi kaç hecelidir?
 3	“satış” kelimesinin zıt anlamlısı hangisi?
@@ -4041,6 +4132,7 @@
 3	“tabiat” kelimesinin eş anlamlısı hangisi?
 3	“tecrübe” kelimesinin eş anlamlısı hangisi?
 3	“the cat is on the table.” kedi nerede?
+3	“the eraser is in the pencil case.” silgi nerededir?
 3	“there are twenty desks in our classroom.” sınıfta kaç sıra var?
 3	“toy” ne demek?
 3	“tren” i̇ngilizcede hangisi?
@@ -4434,6 +4526,7 @@
 4	3587 + 4664 işleminin sonucu kaçtır?
 4	36 ay kaç yıldır?
 4	36 birim kareden oluşan bir dikdörtgenin kısa kenarı 4 birim ise uzun kenarı kaç birimdir?
+4	36 × 25 = 900 olduğuna göre 25 × 36 kaçtır?
 4	360 saniye kaç dakikadır?
 4	3812 − 2420 = ?
 4	383 ÷ 25 işleminde bölüm kaçtır?
@@ -4467,6 +4560,7 @@
 4	48'in sekizde üçü (3/8) kaçtır?
 4	481 ÷ 22 işleminde bölüm kaçtır?
 4	49 gün kaç haftadır?
+4	49 × 21 işleminin sonucunu en yakın onluğa yuvarlayarak tahmin et.
 4	490 ÷ 6 işleminde bölüm kaçtır?
 4	4902 + 4255 işleminin sonucu kaçtır?
 4	498 + 307 işleminin sonucunu, sayıları en yakın yüzlüğe yuvarlayarak tahmin edersek kaç buluruz?
@@ -4590,6 +4684,7 @@
 4	abc üçgeninin kenarları hangileridir?
 4	acıktığını nasıl söylersin?
 4	ada, 500 lira ile 4 tane 40 liralık kalem ve 3 tane 54 liralık dondurma aldı. kaç lira para üstü almalı?
+4	afet ve acil durum çantasına hangisini koymak gerekmez?
 4	ahmet'in 3 kız kardeşi var. her kız kardeşinin yalnızca 1 erkek kardeşi var. bu ailede toplam kaç çocuk vardır?
 4	aile afet planında hangisi bulunmalıdır?
 4	aile ağacımızı çizerken annemizin annesini hangi akrabalık adıyla yazarız?
@@ -4673,6 +4768,7 @@
 4	ben bir sayıyım. beni 5 ile çarparsan 40 olurum. ben hangi sayıyım?
 4	ben dört basamaklı bir sayıyım. binler basamağımda 3, yüzler basamağımda 0, onlar basamağımda 7, birler basamağımda 5 var. ben hangi sayıyım?
 4	besin grubunu, o gruba ait bir besinle eşleştir.
+4	besini en çok içerdiği besin öğesiyle eşleştir.
 4	besini, en çok içerdiği besin içeriğiyle eşleştir.
 4	besinleri içerdikleri temel besin öğesiyle eşleştir.
 4	besinleri satın alırken ambalajında mutlaka neyi kontrol etmeliyiz?
@@ -4687,6 +4783,7 @@
 4	bilmece: akrebim var ama sokmam, yelkovanım var ama denize açılmam. ben neyim?
 4	bir araştırmada sebzelerin uzun süre bekletildikçe vitaminlerinin azaldığı görülmüştür. bu bilgiye göre hangisi doğru davranıştır?
 4	bir bahçede 14 sıra ağaç var. her sırada 23 ağaç bulunuyor. her ağaçtan 5 kg elma toplanırsa toplam kaç kg elma toplanır?
+4	bir bahçede 6 sıra ağaç var. her sırada 14 ağaç var. bahçıvan her ağaca 3 litre su veriyor. toplam kaç litre su gerekir?
 4	bir belediye ışık kirliliğini azaltmak istiyor. hangisi en uygun çözümdür?
 4	bir buz parçası sürekli ısıtılırsa hangi hâllere geçer? sırala.
 4	bir bölme işleminde bölen 6, bölüm 124, kalan 5'tir. bölünen kaçtır?
@@ -4736,6 +4833,7 @@
 4	bir kitap 1 920 sayfadır. mert ilk hafta 685, ikinci hafta 742 sayfa okudu. kaç sayfa kaldı?
 4	bir kitap 120 sayfa. deniz her gün 15 sayfa okursa kitabı kaç günde bitirir?
 4	bir kitap 120 sayfadır. elif her gün 15 sayfa okursa kitabı kaç günde bitirir?
+4	bir kitapçı her biri 125 sayfa olan 24 defter sipariş etti. defterlerde toplam kaç sayfa vardır?
 4	bir kitapçıya, her birinde 125 kitap bulunan 16 koli geldi. kitapçıya toplam kaç kitap geldi?
 4	bir koşuda mert, deniz'den önce; deniz, kerem'den önce bitirdi. ece ise mert'ten önce bitirdi. yarışı ikinci bitiren kimdir?
 4	bir kurbağa 10 basamaklı merdivenin dibinden başlıyor ve her zıplayışta 2 basamak çıkıyor. en üst basamağa kaçıncı zıplayışta ulaşır?
@@ -4775,6 +4873,7 @@
 4	bir mıknatısın kaç kutbu vardır?
 4	bir okul kermesinde ilk gün 1 245 tl, ikinci gün 1 380 tl toplandı. bir veli de 400 tl bağış yaptı. toplam kaç tl toplandı?
 4	bir okulda 1 286 kız öğrenci var. erkek öğrenciler kızlardan 147 fazladır. okulda toplam kaç öğrenci vardır?
+4	bir okulda her birinde 28 öğrenci olan 15 sınıf var. her öğrenciye 2 kalem dağıtılacak. toplam kaç kalem gerekir?
 4	bir okulda su faturası çok yüksek geliyor. öğrencilerin yapabileceği en etkili davranış hangisidir?
 4	bir okulun yanından geçen yoldaki gürültü derslerde sorun oluşturuyor. hangisi en uygun çözümdür?
 4	bir otobüs firmasının 5 000 biletinden 3 465'i satıldı. kaç bilet kaldı?
@@ -4790,6 +4889,7 @@
 4	bir sayıdan 247 çıkarınca 518 kalıyor. bu sayı kaçtır?
 4	bir sayının 10 katı 4 500'dür. aynı sayının 100 katı kaçtır?
 4	bir sayıya 1 450 eklenince 3 200 elde ediliyor. bu sayı kaçtır?
+4	bir sayıyı 4 ile çarpıp sonuca 12 ekledim, 100 buldum. başta düşündüğüm sayı kaçtı?
 4	bir sinema salonuna cumartesi günü 1 286, pazar günü 1 547 kişi geldi. i̇ki günde salona toplam kaç kişi geldi?
 4	bir sinema salonunda 24 sıra ve her sırada 135 koltuk var. salonda kaç koltuk vardır?
 4	bir sünger sıkılıp bırakılınca eski hâline döner. bu durum için hangisi doğrudur?
@@ -4813,6 +4913,7 @@
 4	bir yarışmada mavi takım 6473, sarı takım 2776 puan topladı. mavi takım sarı takımdan kaç puan fazla topladı?
 4	bir yarışmada mavi takım 8928, sarı takım 789 puan topladı. mavi takım sarı takımdan kaç puan fazla topladı?
 4	bir yarışmada mavi takım 9688, sarı takım 3866 puan topladı. mavi takım sarı takımdan kaç puan fazla topladı?
+4	bir yerin kuşbakışı, ölçü kullanılmadan, basitçe çizilmiş taslağına ne denir?
 4	bir zemin 6 sıra birim kareyle döşenmiştir; her sırada 4 birim kare vardır. zeminin alanı kaç birim karedir?
 4	bir çiftlikte 1.250 tavuk vardı. bunların 385'i satıldı. çiftlikte kaç tavuk kaldı?
 4	bir çiftlikte 7 inek ve 12 tavuk var. bu hayvanların toplam kaç ayağı vardır?
@@ -4853,6 +4954,7 @@
 4	boş kutuya hangi sayı gelmeli: ? ÷ 6 = 34
 4	boş kutuya hangi sayı gelmeli: ? − 1137 = 7181
 4	boş zaman etkinliklerini eşleştir.
+4	boş zaman etkinliğini türkçesiyle eşleştir.
 4	boşluğa hangisi gelmelidir? “i ___ got a blue bike.”
 4	bu olayları yaşandıkları sıraya göre diz.
 4	bugün salı ise 10 gün sonra hangi gün olur?
@@ -4868,6 +4970,7 @@
 4	bütçe yaparken hangisi doğrudur?
 4	bütün ailelerin gereksiz yanan lambaları söndürmesi ülke ekonomisine nasıl katkı sağlar?
 4	bütün besinlerde bulunan besin içerikleri hangileridir?
+4	bütün besinlerde ortak olarak bulunan besin öğeleri hangileridir?
 4	bütün kediler hayvandır. pamuk bir kedidir. buna göre hangisi kesinlikle doğrudur?
 4	bütün kenarları eşit ve bütün açıları dik açı olan şekil hangisidir?
 4	büyük şehirlerde ışık kirliliği neden köylere göre daha fazladır?
@@ -4922,6 +5025,7 @@
 4	ece her gün 16 sayfa kitap okuyor. 8 günde kaç sayfa okur?
 4	ece tanesi 18 tl olan 3 defter ve tanesi 7 tl olan 2 kalem aldı. kasaya 100 tl verdi. kaç tl para üstü almalıdır?
 4	ece'nin 1.500 tl'si vardı. 375 tl'ye ayakkabı, 240 tl'ye kitap aldı. ece'nin kaç tl'si kaldı?
+4	ece'nin bir kedisi var. hangi cümle doğrudur?
 4	ece, 3 tane 24 liralık defter ve 6 tane 25 liralık kalem aldı. toplam kaç lira ödedi?
 4	ece, 500 lira ile 3 tane 28 liralık meyve suyu, 2 tane 7 liralık çıkartma ve 2 tane 76 liralık oyuncak araba aldı. kaç lira para üstü almalı?
 4	ece, kaan'dan kısadır. kaan, mert'ten kısadır. ece, duru'dan uzundur. çocukları kısadan uzuna doğru sırala.
@@ -5038,12 +5142,14 @@
 4	hangi sayı diğerlerinden farklı? 855, 570, 666, 139 (sayıların 3'ün katı olup olmamalarına bak.)
 4	hangi sözcüğün yazımı yanlıştır?
 4	hangi toplamın sonucu 3 000'e en yakındır?
+4	hangi çarpma işleminin sonucu en büyüktür?
 4	hangi öğün daha dengelidir?
 4	hangi ürün hem eğitim hem iletişim alanında kullanılabilir?
 4	hangisi 2/3 kesrine denktir?
 4	hangisi 48 sayısının i̇ngilizcesidir?
 4	hangisi 70 000 + 4 000 + 300 + 5 şeklinde çözümlenir?
 4	hangisi aynı maddenin farklı hâllerine örnektir?
+4	hangisi beşerî (insan yapımı) bir unsurdur?
 4	hangisi beşerî bir unsurdur?
 4	hangisi bileşik kesirdir?
 4	hangisi bir besinin bozulduğunu gösterir?
@@ -5130,6 +5236,7 @@
 4	işık kirliliğinin nedenlerinden biri hangisidir?
 4	i̇ki basamaklı bir sayıyım. rakamlarımın toplamı 9'dur. onlar basamağımdaki rakam, birler basamağımdakinden 3 fazladır. ben hangi sayıyım?
 4	i̇ki mıknatısın aynı kutupları (n–n) birbirine yaklaştırılırsa ne olur?
+4	i̇ki mıknatısın n kutuplarını birbirine yaklaştırırsak ne olur?
 4	i̇ki mıknatısın n ve s kutupları birbirine yaklaştırılırsa ne olur?
 4	i̇lk motorlu uçağı 1903 yılında uçuran kardeşler kimlerdir?
 4	i̇lkbaharda leylekler uzun bir yolculuktan sonra köye döndü. köyün en yaşlı çınarının tepesindeki büyük yuvaya yerleştiler. köylüler leyleklerin dönüşünü baharın müjdecisi sayardı. çocuklar her sabah okul yolunda yuvaya bakıp yavruların çıkmasını bekledi. sonunda bir gün yuvadan küçük gagalar göründü. köylüler leyleklerin dönüşünü neyin işareti olarak görüyor?
@@ -5148,6 +5255,7 @@
 4	kahramanları bağlı oldukları şehirlerle eşleştir.
 4	kaleci gelen topu tutup durdurduğunda kuvvetin hangi etkisi görülür?
 4	kalem kelimesindeki harfleri kullanarak hangi kelime yazılamaz?
+4	kalem kutusundaki eşyalardan hangisi mıknatısa yapışır?
 4	kanatlarım var ama uçamam; rüzgâr esince dönerim, eskiden buğdayı una çevirirdim. ben neyim?
 4	kara fatma, millî mücadele'de hangi yönüyle tanınır?
 4	kardeşinin acıktığını nasıl söylersin?
@@ -5271,6 +5379,7 @@
 4	mustafa kemal'in kendi isteğiyle girdiği ilk askerî okul hangisidir?
 4	mustafa kemal, 1919'da samsun'a hangi vapurla gitmiştir?
 4	mutfakta dururum, içim hep serindir; yiyecekleri bozulmaktan korurum. ben neyim?
+4	mutfakta geçen cümlelerden hangisinin sonuna ünlem işareti (!) konmalıdır?
 4	mühendislik tasarım sürecinin adımlarını sırala.
 4	müzik dinleme araçlarını geçmişten günümüze sırala.
 4	müzik notalarının yazıldığı beş çizgili alana ne ad verilir?
@@ -5341,7 +5450,9 @@
 4	oku: “duru'nun mahallesindeki eski çeşme yıllardır kuruydu. duru ve arkadaşları muhtara bir mektup yazdı. muhtar belediyeyle konuştu ve çeşme onarıldı. şimdi çeşmeden yine pırıl pırıl su akıyor.” bu metnin ana fikri hangisidir?
 4	oku: “halide edib, millî mücadele yıllarında i̇stanbul'daki mitinglerde halka seslendi. daha sonra anadolu'ya geçerek orduda görev aldı. yazdığı kitaplarda o yılların zorluklarını anlattı.” metne göre halide edib anadolu'ya geçince ne yaptı?
 4	oku: “kasabamızın meydanında küçük bir millî mücadele müzesi var. geçen hafta sınıfça gittik. camlı bir dolapta sararmış bir mektup gördük. rehberimiz, mektubu cepheye giden bir askerin annesine yazdığını anlattı. asker mektupta annesine ‘merak etme, vatanımızı kurtaracağız.’ diyordu.” mektubu kim kime yazmıştı?
+4	oku: “kerem, otobüste yere düşen bir cüzdan buldu. i̇çinde bir kimlik kartı vardı. kerem cüzdanı hemen şoföre teslim etti. akşam cüzdanın sahibi teşekkür etmek için okulu aradı.” kerem cüzdanı kime teslim etti?
 4	oku: “mahalledeki parkın salıncakları kırılmıştı. elif ve arkadaşları belediyeye bir mektup yazdı. mektupta parkın neden onarılması gerektiğini nazikçe anlattılar. i̇ki hafta sonra işçiler gelip salıncakları onardı.” bu metne en uygun başlık hangisidir?
+4	oku: “mahallemizdeki yaşlı nuri amca'nın bahçe kapısı kırılmıştı. önce deniz çivi getirdi, sonra arda tahta buldu. babaları da yardım edince kapı bir saatte onarıldı. nuri amca hepsine çay ikram etti.” metnin ana fikri nedir?
 4	oku: “rüzgârlı bir günde kaan ile duru uçurtma yapmaya karar verdiler. kaan çıtaları kesti, duru kâğıdı yapıştırdı. tek başlarına uğraşsalar bitiremeyeceklerini biliyorlardı. akşam olmadan uçurtmaları gökyüzündeydi.” bu metnin ana fikri nedir?
 4	okul gezisi için her birinde 45 koltuk bulunan 4 otobüs kiralandı. geziye 168 öğrenci katıldı. kaç koltuk boş kaldı?
 4	okul kantininde içecek alacaksın. hangisi en sağlıklı seçimdir?
@@ -5355,6 +5466,7 @@
 4	olayları oluş sırasına göre dizmeye ne ad verilir?
 4	onar sayıyoruz: ten, twenty, thirty, … sıradaki sayı hangisidir?
 4	otoyol kenarlarına dikilen ağaçlar ve yapılan ses duvarları ne işe yarar?
+4	oyun hamurunu elimizle sıktığımızda hamurda ne olur?
 4	paketli bir besin alırken ilk olarak neyi kontrol etmeliyiz?
 4	paketli bir besini almadan önce bozulup bozulmadığını anlamak için ambalajında neye bakarız?
 4	paketli bir besinin tüketilebilir olup olmadığını anlamak için ambalajında neye bakmalıyız?
@@ -5375,6 +5487,7 @@
 4	saat 9.30. "what time is it?" sorusunu nasıl cevaplarsın?
 4	saat tam 3.00'te akrep ile yelkovan arasındaki açı nasıl bir açıdır?
 4	saati sormak için hangisini söylersin?
+4	sabah güneş'in doğduğu tarafa yüzünü dönersen sağ kolun hangi yönü gösterir?
 4	saklambacın bugün de oynanması neyi gösterir?
 4	sana limonata ikram edildi ve içmek istiyorsun. ne dersin?
 4	satın aldığı oyuncağın ilk gün bozulduğunu fark eden zeynep ne yapmalıdır?
@@ -5397,6 +5510,7 @@
 4	sigara içilen kapalı bir ortamda bulunmak neden zararlıdır?
 4	sokakta üzeri açık bekletilerek satılan yiyecekleri almamamız neden önerilir?
 4	soğuk su dolu bardağın dış yüzeyinde su damlaları oluşur. bunun sebebi nedir?
+4	su buharının havada soğuyup donarak yeryüzüne beyaz kristaller hâlinde düşmesine ne denir?
 4	su tasarrufu için hangisi doğru bir davranıştır?
 4	su tasarrufu için hangisini yapmalıyız?
 4	su üzerine boyalarla desen yapıp bu deseni kâğıda aktarma sanatına ne ad verilir?
@@ -5506,8 +5620,10 @@
 4	zihinden toplama işlemlerini sonuçlarıyla eşleştir.
 4	zıt anlamlı kelimeleri eşleştir.
 4	çakıl taşı ile ince kum karışımını ayırmak için hangi yöntem kullanılır?
+4	çarpma işlemini sonucuyla eşleştir.
 4	çarpma işlemlerini sonuçlarına göre küçükten büyüğe doğru sırala.
 4	çarpma işlemlerini sonuçlarıyla eşleştir.
+4	çekmeceyi açarken hangi kuvveti uygularız?
 4	çetele tablosunda '||||/ ||||/ |||' yazan bir veriyi sütun grafiğinde göstermek için sütun kaç birim olmalıdır?
 4	çevresi 112 cm olan bir karenin bir kenarı kaç cm'dir?
 4	çevresi 116 cm olan bir karenin bir kenarı kaç cm'dir?
@@ -5515,6 +5631,7 @@
 4	çevresi 36 cm olan bir karenin bir kenarı kaç cm'dir?
 4	çevresi 48 cm olan bir karenin bir kenarı kaç cm'dir?
 4	çevresi 76 cm olan bir karenin bir kenarı kaç cm'dir?
+4	çevresine göre alçakta kalan, geniş ve düz arazilere ne ad verilir?
 4	çevresine göre çok yüksek olan yer şekline ne ad verilir?
 4	çizgi film kahramanı robo uçamıyor ama çok hızlı koşabiliyor. hangisi robo'yu doğru anlatır?
 4	çocukların her türlü şiddet ve istismardan korunması hangi hakkı ile ilgilidir?
@@ -5611,6 +5728,7 @@
 4	“driver” ne demek?
 4	“dut” kelimesi kaç hecelidir?
 4	“dört gözle beklemek” deyiminin anlamı hangisidir?
+4	“dürüst insanlara herkes güvenir.” cümlesindeki “dürüst” kelimesinin eş anlamlısı hangisidir?
 4	“dürüst” kelimesinin zıt anlamlısı hangisi?
 4	“düz” kelimesinin zıt anlamlısı hangisi?
 4	“düş” kelimesinin eş anlamlısı hangisi?
@@ -5645,6 +5763,7 @@
 4	“hürriyet” kelimesinin eş anlamlısı hangisidir?
 4	“i can't swim, but i can ride a bike.” bu kişi ne yapabiliyor?
 4	“i get up at seven o'clock.” bu kişi saat kaçta kalkıyor?
+4	“i like playing chess, but i don't like watching tv.” konuşan kişi neyi sevmez?
 4	“i'm from japan.” bu kişinin milliyeti nedir?
 4	“irmak” kelimesinin eş anlamlısı hangisi?
 4	“i̇htiyaç” kelimesinin eş anlamlısı hangisi?
@@ -5686,6 +5805,7 @@
 4	“okul” kelimesinin eş anlamlısı hangisi?
 4	“oyuncak” kelimesi kaç hecelidir?
 4	“pencereler” kelimesi kaç hecelidir?
+4	“penguins can swim, but they can't fly.” penguenler için hangisi doğrudur?
 4	“perşembe” i̇ngilizcede hangisi?
 4	“resim” kelimesi kaç hecelidir?
 4	“rüya” kelimesinin eş anlamlısı hangisi?
@@ -5701,6 +5821,7 @@
 4	“spoon” ne demek?
 4	“star” ne demek?
 4	“sunday” ne demek?
+4	“sözünde durmak” deyimi ne anlama gelir?
 4	“süpürge” kelimesi kaç hecelidir?
 4	“süratli” kelimesinin eş anlamlısı hangisi?
 4	“sıcak” i̇ngilizcede hangisi?
@@ -5738,6 +5859,7 @@
 4	“yüz yirmi üç bin dört yüz beş” sayısı rakamla nasıl yazılır?
 4	“yıkamak” i̇ngilizcede hangisi?
 4	“zafer” kelimesinin eş anlamlısı hangisidir?
+4	“zeynep, sınıf kitaplığındaki eski kitapları özenle onardı; yırtık sayfaları tek tek yapıştırdı.” cümledeki “özenle” kelimesi ne anlama gelir?
 4	“zor” i̇ngilizcede hangisi?
 4	“zor” kelimesinin zıt anlamlısı hangisi?
 4	“çaba” kelimesinin eş anlamlısı hangisi?
@@ -5763,6 +5885,7 @@
 5	1. metin: “kahve, türk kültüründe misafirlere ikram edilir.” 2. metin: “çay, türkiye'de günün her saatinde içilen bir içecektir.” bu iki metin hangi bakımdan farklıdır?
 5	1. metin: “kına gecesi, düğünden önce gelin için yapılan bir eğlencedir.” 2. metin: “kız isteme, evlilik öncesinde ailelerin bir araya geldiği bir gelenektir.” i̇ki metnin ortak yönü hangisidir?
 5	1/11 + 3/11 + 6/11 = ?
+5	1/2, 3/4, 1/3 ve 5/12 kesirlerini küçükten büyüğe doğru sırala.
 5	1/3 + 1/3 = ?
 5	1/4 + 1/4 = ?
 5	1/5 + 1/5 = ?
@@ -5792,6 +5915,7 @@
 5	16 + 3 × 8 = ?
 5	160'ın %10'u kaçtır?
 5	164'ün %25'i kaçtır?
+5	17/5 bileşik kesrinin tam sayılı kesir olarak gösterimi hangisidir?
 5	175'in %60'ı kaçtır?
 5	18,3 + 22,86 = ?
 5	184 öğrenci geziye gidecek. her araca 30 öğrenci biniyor. bütün öğrencilerin gidebilmesi için en az kaç araç gerekir?
@@ -5839,6 +5963,7 @@
 5	3 saat 20 dakika kaç dakikadır?
 5	3 × 5 + 8 × 6 = ?
 5	3,45 sayısındaki 4 rakamı hangi basamaktadır?
+5	3/4 = ?/20 eşitliğinde soru işareti yerine hangi sayı gelmelidir?
 5	3/4 kesrine denk olan ve paydası 28 olan kesrin payı kaçtır?
 5	3/4 − 1/4 = ?
 5	3/4'ü 15 olan sayı kaçtır?
@@ -6007,6 +6132,7 @@
 5	algoritmayı adım adım uygula: 1) 25 sayısıyla başla. 2) sayıdan 5 çıkar. 3) sayıyı 3 ile çarp. 4) sayıya 10 ekle. 5) sonucu yaz. sonuç kaçtır?
 5	algoritmayı adım adım uygula: 1) 7 sayısıyla başla. 2) sayıyı 3 ile çarp. 3) sayıya 5 ekle. 4) sonucu yaz. sonuç kaçtır?
 5	algoritmayı adım adım uygula: 1) 9 sayısıyla başla. 2) sayıyı 4 ile çarp. 3) sayıdan 6 çıkar. 4) sayıyı 3 ile böl. 5) sonucu yaz. sonuç kaçtır?
+5	ali bir kitabın önce 1/4'ünü, ertesi gün de 1/4'ünü okudu. okumadığı 60 sayfa kaldı. kitap kaç sayfadır?
 5	ali her gün okula giderken 2,5 km yürüyor. bu kaç metredir?
 5	ali'nin algoritması: “bir sayı al. sayı çiftse 2'ye böl, tekse 1 ekle. sonucu yaz.” ali 15 sayısını alırsa hangi sayıyı yazar?
 5	ali, elif ve can'ın birer evcil hayvanı var: kedi, köpek, kuş. ali'nin ne kedisi ne köpeği var. elif'in köpeği yok. kimin hangi hayvanı olduğunu eşleştir.
@@ -6131,6 +6257,8 @@
 5	bir dinamometrede her bölme 5 n'u gösteriyor. bir cisim asıldığında yay 6 bölme uzuyor. cismin ağırlığı kaç newtondur?
 5	bir dinamometrenin en fazla 10 n ölçebildiği yazıyor. bu dinamometreyle ağırlığı 30 n olan bir cismi ölçmeye çalışmak neden doğru değildir?
 5	bir dinamometrenin yayı, asılan her 1 n'luk ağırlık için 2 cm uzuyor. bu dinamometreye 5 n ağırlığında bir cisim asılırsa yay kaç cm uzar?
+5	bir dinamometrenin üzerinde “n” harfi yazıyor. bu harf hangi birimin kısaltmasıdır?
+5	bir dinamometreye asılan elma, yayı belirli bir miktar uzatıyor. daha ağır bir karpuz asılınca yay nasıl davranır?
 5	bir duvar saati her saat başında, o saat kaçsa o kadar kez çalıyor (saat 3'te 3 kez). saat 1'den saat 5'e kadar (ikisi de dâhil) toplam kaç kez çalar?
 5	bir duvar saati her saat başında, saat kaçsa o kadar kez çalıyor (saat 1'de 1 kez, saat 2'de 2 kez…). saat 1.00'den 4.00'e kadar (ikisi de dâhil) toplam kaç kez çalar?
 5	bir duvarın 3/10'u boyandı. duvarın boyanmamış kısmını gösteren kesir hangisidir?
@@ -6148,6 +6276,7 @@
 5	bir ilin ekonomik faaliyetlerini özetleyen bir sunum hazırlayan öğrenci hangi bilgileri bir araya getirmelidir?
 5	bir ilin komşu illerine, denizlere ya da önemli yollara göre bulunduğu yere ne denir?
 5	bir ilin “karadeniz kıyısında, samsun'un batısında” bulunduğunu söylemek hangi konum türüne örnektir?
+5	bir ilçede yeni bir fabrika açıldıktan sonra nüfusun arttığı ve yeni konutlar yapıldığı görülüyor. bu değişimin temel nedeni nedir?
 5	bir ipi 5 eşit parçaya ayırmak için en az kaç kez kesmek gerekir?
 5	bir istatistiksel araştırmanın adımlarını sıraya koy.
 5	bir karenin bir iç açısı kaç derecedir?
@@ -6161,6 +6290,7 @@
 5	bir kenarı 8 m olan karenin alanı kaç metrekaredir?
 5	bir kenarı 9 cm olan karenin alanı kaç santimetrekaredir?
 5	bir koşuda zeynep birinci oldu. defne, mehmet'in hemen arkasından geldi. ali sonuncu olmadı. dört koşucuyu birinciden sonuncuya sırala.
+5	bir kumbarada 48 tl var. paranın 3/8'i madenî paradır. kumbarada kaç tl madenî para vardır?
 5	bir kutuda 5 kırmızı ve 5 mavi kalem var. bakmadan bir kalem alınıyor. hangisi doğrudur?
 5	bir kutuda 6 yeşil, 3 sarı ve 1 kırmızı top var. bakmadan çekilen topun hangi renk olma olasılığı en düşüktür?
 5	bir kümeste tavuklar ve tavşanlar var. toplam 5 baş ve 14 ayak sayılıyor. kaç tavşan var?
@@ -6211,6 +6341,7 @@
 5	bir sınıftaki 28 öğrencinin 3/7'si gözlüklüdür. sınıfta kaç gözlüklü öğrenci vardır?
 5	bir sınıftaki 28 öğrencinin 3/7'si kızdır. bu sınıfta kaç erkek öğrenci vardır?
 5	bir sınıftaki 30 öğrencinin 2/5'i gözlük takıyor. bu sınıfta kaç öğrenci gözlük takıyor?
+5	bir sınıftaki 30 öğrencinin 7'si gözlüklüdür. gözlüklü öğrencilerin sınıfa oranı hangi kesirle gösterilir?
 5	bir sırada elif baştan 7., sondan 5. sıradadır. bu sırada toplam kaç kişi vardır?
 5	bir tarifte “mix the eggs and the flour.” ne demektir?
 5	bir torbada 1 mavi, 3 yeşil ve 6 sarı bilye var. bakmadan çekilen bilyenin rengi için olayları olasılığı en düşükten en yükseğe sırala.
@@ -6344,6 +6475,7 @@
 5	dinamometrenin içinde, kuvvet uygulandığında uzayan hangi parça bulunur?
 5	dinamometrenin içindeki hangi parça uzayarak kuvvetin büyüklüğünü gösterir?
 5	dinamometrenin çalışma ilkesi aşağıdakilerden hangisine dayanır?
+5	dinle: “kasım ayının soğuk bir sabahında ece ve dedesi anıtkabir'i ziyaret etti. dedesi ona atatürk'ün hayatını anlattı. ece müzede gördüklerini defterine not etti.” bu metinde olayın geçtiği yer neresidir?
 5	dişlerini fırçalarken musluğu kapatan zeynep hangi davranışı göstermektedir?
 5	doğa gezisinde hangi kural “çöplerini yanında götürmelisin.” anlamına gelir?
 5	doğada topladığımız şapkalı mantarlarla ilgili hangisi doğrudur?
@@ -6352,7 +6484,9 @@
 5	duru, 1000 lira ile 3 tane 27 liralık meyve suyu ve 352 liralık bir çanta aldı. kaç lira para üstü almalı?
 5	duru, 1000 lira ile 4 tane 53 liralık boya kalemi seti, 20 liralık bir simit ve 2 liralık bir çıkartma aldı. kaç lira para üstü almalı?
 5	dönme ve dolanma hareketleriyle ilgili hangisi doğrudur?
+5	dört arkadaş bir pastayı paylaştı: ada pastanın 2/9'unu, berk 1/3'ünü, cem 1/18'ini, duru 7/18'ini yedi. en az yiyenden en çok yiyene sırala.
 5	dört dizeden oluşan şiir bölümüne ne ad verilir?
+5	dört satırlık bir şiir bölümünü inceleyen ece, her satırın ve dört satırlık bölümün adını soruyor. doğru eşleştirme hangisidir?
 5	dünden önceki gün pazartesiydi. yarından sonraki gün hangi gündür?
 5	dünya'dan ay'a giden bir astronotun kütlesi ve ağırlığı nasıl değişir?
 5	dünya'dan ay'ın hep aynı yüzünü görmemizin nedeni nedir?
@@ -6440,6 +6574,7 @@
 5	hangi cümlede deyim kullanılmamıştır?
 5	hangi cümlede kesme işareti doğru kullanılmıştır?
 5	hangi cümlede kesme işareti yanlış kullanılmıştır?
+5	hangi cümlede kişileştirme (insan dışındaki bir varlığa insan özelliği verme) vardır?
 5	hangi cümlede kişileştirme sanatı vardır?
 5	hangi cümlede kişileştirme vardır?
 5	hangi cümlede kişileştirme yapılmıştır?
@@ -6454,6 +6589,7 @@
 5	hangi cümlede “ağır” kelimesi mecaz anlamda kullanılmıştır?
 5	hangi cümlede “de” bağlacının yazımı doğrudur?
 5	hangi cümlede “de” bağlacının yazımı yanlıştır?
+5	hangi cümlede “de” doğru yazılmıştır?
 5	hangi cümlede “ki” bağlacının yazımı doğrudur?
 5	hangi cümlede “ki” ekinin ya da bağlacının yazımı yanlıştır?
 5	hangi cümlede “kök” kelimesi bir dil bilgisi terimi olarak kullanılmıştır?
@@ -6463,6 +6599,7 @@
 5	hangi cümlede “söz” kelimesi “vaat” anlamında kullanılmıştır?
 5	hangi cümlenin sonuna ünlem işareti (!) konmalıdır?
 5	hangi devrede ampul en parlak yanar? (piller ve ampuller özdeştir.)
+5	hangi ifade doğrudur?
 5	hangi karşılaştırma doğrudur?
 5	hangi kelime 1 hecelidir?
 5	hangi kelime 2 hecelidir?
@@ -6522,6 +6659,7 @@
 5	hangisi plastik atık kutusuna atılmalıdır?
 5	hangisi sayılamayan (uncountable) bir isimdir?
 5	hangisi sürtünme kuvvetini azaltmaya yönelik bir uygulamadır?
+5	hangisi sürtünmenin yararli olduğu bir durumdur?
 5	hangisi sürtünmeyi artırmaya yönelik bir uygulamadır?
 5	hangisi sürtünmeyi azaltmaya yönelik bir uygulamadır?
 5	hangisi teknolojinin sağlık alanındaki olumlu etkilerinden biridir?
@@ -6529,6 +6667,7 @@
 5	hangisi tüm çocukların sahip olduğu temel haklardan biridir?
 5	hangisi türkiye ile kara sınırı olan ülkelerden biri değildir?
 5	hangisi türkiye'nin doğusunda yer alan kara komşularımızdan biridir?
+5	hangisi türkiye'nin kara sınırı olan komşularından biri deği̇ldi̇r?
 5	hangisi türkiye'nin kara sınırı olan komşularından biridir?
 5	hangisi yenilenebilir bir enerji kaynağıdır?
 5	hangisi “bağımsız” kelimesinin zıt anlamlısıdır?
@@ -6553,6 +6692,7 @@
 5	hititlerin devlet işlerine ait yazılı belgeleri sakladıkları, kil tabletlerden oluşan arşivler bize ne sağlamıştır?
 5	hititlerin mısırlılarla imzaladığı ve bilinen en eski yazılı barış antlaşmalarından biri kabul edilen antlaşma hangisidir?
 5	hobileri türkçeleriyle eşleştir.
+5	hobiyi türkçesiyle eşleştir.
 5	hücrelerin çoğunu incelemek için hangi araç kullanılır?
 5	hücrenin temel kısımlarını görevleriyle eşleştir.
 5	isı ile sıcaklık arasındaki farkı en doğru anlatan hangisidir?
@@ -6623,6 +6763,7 @@
 5	kültürel mirası korumak için aşağıdakilerden hangisi yapılmalıdır?
 5	kütle hangi birimle ölçülür?
 5	kütle ve ağırlıkla ilgili hangisi doğrudur?
+5	kütlesi 60 kg olan bir astronot dünya'dan ay'a gidiyor. ay'da astronotun kütlesi ve ağırlığı için hangisi doğrudur?
 5	kısa kenarı 14 m, uzun kenarı 22 m olan dikdörtgenin alanı kaç metrekaredir?
 5	kısa kenarı 16 cm, uzun kenarı 19 cm olan dikdörtgenin alanı kaç santimetrekaredir?
 5	kısa kenarı 2 m, uzun kenarı 17 m olan dikdörtgenin alanı kaç metrekaredir?
@@ -6637,6 +6778,7 @@
 5	kısa kenarı 8 m, uzun kenarı 27 m olan dikdörtgenin alanı kaç metrekaredir?
 5	kış gelince kimi kuşlar sıcak ülkelere göç eder. yolculuklarında binlerce kilometre uçarlar. yönlerini bulmak için güneş'ten, yıldızlardan ve yer şekillerinden yararlanırlar. leylekler, türkiye üzerinden geçen göç yollarını kullanır. i̇lkbaharda ise aynı kuşlar yuvalarına geri döner. bu metne en uygun başlık hangisidir?
 5	kışın buzlu yollara kum dökülmesinin amacı nedir?
+5	kışın buzlu yollara ve kaldırımlara kum dökülmesinin amacı nedir?
 5	kışın karlı ve buzlu yollarda araç lastiklerine zincir takılmasının amacı nedir?
 5	kışın karlı yollarda araç lastiklerine zincir takılmasının amacı nedir?
 5	lastik ve karton kullanarak basit bir dinamometre modeli yapan elif, kartonun üzerine çizgiler çiziyor. bu çizgiler ne işe yarar?
@@ -6728,6 +6870,7 @@
 5	oku: “bazı kelebek türleri, insan gözünün göremediği morötesi ışığı görebilir. çiçeklerin üzerindeki bazı desenler yalnızca bu ışıkta belirgin hâle gelir. bu desenler, kelebeklere nektarın yerini gösteren birer yol işareti gibidir.” metne göre çiçeklerdeki bu desenler kelebeklere ne sağlar?
 5	oku: “can, bilim şenliği için bir güneş saati yapmaya karar verdi. i̇lk denemesinde çubuğu yamuk dikti ve gölgeler yanlış yere düştü. pes etmedi; araştırma yaptı ve çubuğu doğru açıyla yerleştirdi. şenlik günü güneş saati zamanı doğruya çok yakın gösteriyordu.” bu metinden çıkarılabilecek en uygun ders hangisidir?
 5	oku: “mahallemizdeki çocuklar her akşamüstü parkta toplanır. bugün yeni bir oyun icat ettik: yere tebeşirle bir yol çizdik, her durakta bir bilmece sorduk. bilmeceyi bilen, bir sonraki durağa geçiyordu. oyunun adını ‘bilmece yolu’ koyduk.” metne göre oyunda bir sonraki durağa geçmek için ne yapmak gerekiyordu?
+5	oku: “mustafa kemal, selanik'te mahalle mektebinden sonra şemsi efendi okuluna başladı. askerî okula girmeyi çok istiyordu. annesinden habersiz sınava girip kazandı. matematik öğretmeni ona ‘kemal’ adını verdi.” metne göre mustafa kemal'e ‘kemal’ adını kim vermiştir?
 5	oku: “yağmurlu bir kasım sabahı bora, köydeki dedesinin evinde uyandı. dedesi sobanın başında ona eski bir fotoğraf albümü gösterdi. albümdeki her fotoğrafın ayrı bir hikâyesi vardı.” bu metinde olayın geçtiği yer neresidir?
 5	okul kantinine hangi meyve suyunun alınacağına karar vermek için en uygun yol hangisidir?
 5	okul kurallarından hangisi “koridorda koşmamalısın.” anlamına gelir?
@@ -6755,6 +6898,8 @@
 5	parktaki kırık bir salıncağı belediyeye bildiren ali için ne söylenebilir?
 5	parti kelimelerini türkçeleriyle eşleştir.
 5	paydaları farklı olan bu kesirleri küçükten büyüğe doğru sırala.
+5	paydası 9 olan bir kesrin payı, paydasından 4 eksiktir. bu kesrin payı kaçtır?
+5	payları eşit olan 4/7, 4/9 ve 4/5 kesirlerinden en büyüğü hangisidir?
 5	payları eşit olan kesirleri küçükten büyüğe sırala.
 5	pergelle aynı yarıçaplı iki çember çiziliyor. merkezler arasındaki uzaklık da bu yarıçapa eşittir. i̇ki merkez ve çemberlerin kesişim noktalarından biri birleştirilirse nasıl bir üçgen oluşur?
 5	peri bacaları ve kayalara oyulmuş evleriyle unesco dünya mirası listesi'nde yer alan bölge hangisidir?
@@ -6767,6 +6912,7 @@
 5	pusulanın renkli (genellikle kırmızı) ibresi hangi yönü gösterir?
 5	rafta dört kitap yan yana duruyor. masal kitabı en solda. bilim kitabı masal kitabının hemen sağında. şiir kitabı en sağda. tarih kitabı nerededir?
 5	rahatsızlıkları türkçeleriyle eşleştir.
+5	read: “hi, i'm selin. i'm eleven. i live in i̇zmir with my family. i have got a brother. his name is kaan. we love playing basketball.” who is kaan?
 5	read: “kerem is tall and thin. he has got short, black hair and green eyes. he usually wears a cap.” which sentence is true about kerem?
 5	restoranda izin istemek için hangisi uygundur?
 5	restoranda menüyü istemek için hangisi söylenir?
@@ -6790,6 +6936,7 @@
 5	sel afetinin zararlarını azaltmak için hangisi yapılmalıdır?
 5	sel riskini azaltmak için hangisi yapılmalıdır?
 5	sen gülersen ben de gülerim, sen el sallarsan ben de sallarım. ama sağ elini kaldırınca ben solumu kaldırmış gibi görünürüm. ben neyim?
+5	soruyu uygun cevapla eşleştir.
 5	soğuk bir bardağın dış yüzeyinde oluşan su damlacıkları hangi olayla oluşur?
 5	soğukta gökten süzülürüm, sıcakta yok olup giderim. çocuklar beni yuvarlayıp burnuma havuç takar. ben neyim?
 5	sporları türkçeleriyle eşleştir.
@@ -6836,6 +6983,7 @@
 5	türkiye'nin en kısa kara sınırı hangi ülkeyledir?
 5	türkiye'nin en uzun kara sınırı hangi ülke iledir?
 5	türkiye'nin en uzun kara sınırı hangi ülkeyledir?
+5	türkiye'nin kara komşularından gürcistan, yunanistan ve i̇ran'ı başkentleriyle eşleştir.
 5	türkiye'nin kara sınırı en uzun olan komşusu hangisidir?
 5	türkiye'nin kara sınırı komşularından hangisi kafkasya'da yer alır?
 5	türkiye'nin kara sınırı olan kaç komşu ülkesi vardır?
@@ -6862,6 +7010,7 @@
 5	yazının icadı insanlık tarihi için neden önemlidir?
 5	yazıyı ilk kez kullanan uygarlık olarak bilinen sümerlerin yazısına ne ad verilir?
 5	yağmur diner, güneş açar; ben gökyüzüne yedi renkli bir köprü kurarım. ama üstümden kimse geçemez. ben neyim?
+5	yaşadığı ilde sık sık sel görülen bir belediye, zararları azaltmak için hangisini yapmalıdır?
 5	yaşadığı ildeki tarihî bir köprüyü tanıtmak isteyen defne'nin hazırlayacağı ürün için en uygun bilgi kaynağı hangisidir?
 5	yeni ay'dan dolunay'a kadar ay'ın görünüşlerini oluş sırasına göre diz.
 5	yeni okula başlayan ayşe ilk gün kimseyi tanımıyordu. teneffüste yalnız oturduğunu gören zeynep yanına geldi. ona okulu gezdirdi ve arkadaşlarıyla tanıştırdı. ayşe o gün eve mutlu döndü. artık okula gitmek için sabırsızlanıyordu. bu metnin ana fikri nedir?
@@ -6950,6 +7099,7 @@
 5	“asır” kelimesinin eş anlamlısı hangisi?
 5	“atatürk kitap okumayı çok severdi ……… hayatı boyunca binlerce kitap okudu.” boşluğa hangi bağlantı ifadesi gelmelidir?
 5	“atatürk şöyle demiştir ( ) “hayatta en hakiki mürşit ilimdir.” ayraçla gösterilen yere hangi noktalama işareti gelmelidir?
+5	“atatürk, bilime ve sanata büyük değer verirdi; ülkenin her köşesinde okullar açılmasını isterdi.” cümlesindeki “değer vermek” sözünün anlamı nedir?
 5	“atatürk, eğitime büyük önem verirdi.” cümlesindeki “önem” kelimesinin eş anlamlısı hangisidir?
 5	“atatürk, ileri görüşlü bir liderdi.” cümlesinde “ileri görüşlü” sözü ne anlama gelir?
 5	“atatürk, millî mücadele yıllarında gece gündüz çalıştı.” cümlesindeki “gece gündüz” ifadesinin anlamı nedir?
@@ -7001,6 +7151,7 @@
 5	“dinlemek” i̇ngilizcede hangisi?
 5	“diz” i̇ngilizcede hangisi?
 5	“dişlerimizi günde en az iki kez fırçalamalıyız. şekerli yiyecekleri azaltmalı ve yılda en az bir kez diş hekimine gitmeliyiz.” bu metnin amacı nedir?
+5	“does mert like swimming?” sorusuna olumlu kısa cevap hangisidir?
 5	“doktor, hastalığın bulaşıcı olduğunu söyledi; bu yüzden ellerimizi sık sık yıkamamız gerektiğini anlattı.” cümlesinde “bulaşıcı” ne anlama gelir?
 5	“doktor” i̇ngilizcede hangisi?
 5	“doktor” kelimesinin eş anlamlısı hangisi?
@@ -7130,6 +7281,7 @@
 5	“ninem, el işi örtülerini kızına, kızı da kendi kızına verirdi. böylece her örtü bir aile hatırası hâline gelirdi.” bu metinden hangi sonuç çıkarılabilir?
 5	“ninety-four” rakamla kaçtır?
 5	“okuluma koşarım her sabah, / defterim, kalemim hep yanımda. / öğretmenim bir ışık gibi, / yol gösterir bana her adımda.” bu dörtlükte hangi dizelerin sonunda uyak (ses benzerliği) vardır?
+5	“okulumuz, belediye binasının karşısında, parkın hemen yanındadır.” bu açıklama hangi konum türüne örnektir?
 5	“on 23 april, children wear costumes and dance.” bu cümle hangi bayramı anlatıyor olabilir?
 5	“one hundred” rakamla kaçtır?
 5	“owls sleep in the day and hunt at night. they have big eyes.” baykuşlar ne zaman avlanır?
@@ -7372,6 +7524,7 @@
 6	3 km kaç metredir?
 6	3 m² kaç cm²'dir?
 6	3 oyuncak araba 231 lira ise 10 oyuncak araba kaç liradır?
+6	3 pizza 4 kişiye eşit olarak paylaştırılıyor. kişi başına kaç pizza düşer?
 6	3 × 3 × 3 × 3 × 3 çarpımının üslü gösterimi hangisidir?
 6	3,2 km kaç metredir?
 6	3,3 × 0,5 = ?
@@ -7418,6 +7571,7 @@
 6	4,2 kilometre kaç metredir?
 6	4,2 × 7 = ?
 6	4,368 sayısında 6 rakamının basamak değeri hangisidir?
+6	4,375 sayısında 7 rakamının basamak değeri kaçtır?
 6	4,375 sayısındaki 7 rakamının basamak değeri kaçtır?
 6	4,4 × 2 = ?
 6	4,7 × 2 = ?
@@ -7549,6 +7703,7 @@
 6	ali, 500 lira ile 3 tane 43 liralık boya kalemi seti, 3 tane 2 liralık çıkartma ve 4 tane 21 liralık defter aldı. kaç lira para üstü almalı?
 6	ali, bora, cem ve deniz bir koşuda ilk dört sırayı aldı. ali bora'dan önce, cem de ali'den önce yarışı bitirdi. deniz sonuncu oldu. yarışı birinci kim bitirdi?
 6	ali, mehmet'ten uzundur. mehmet de zeynep'ten uzundur. üçünün en kısası kimdir?
+6	anadolu ve trakya'dan oluşan türkiye topraklarının büyük bölümü hangi kıtada yer alır?
 6	anadolu yarımadasının bulunduğu ve türkiye topraklarının büyük bölümünü içine alan kıta hangisidir?
 6	anadolu'nun üç tarafının denizlerle çevrili olması onu hangi yer şekline örnek yapar?
 6	ardışık üç doğal sayının toplamı 48'dir. bu sayıların en büyüğü kaçtır?
@@ -7601,6 +7756,7 @@
 6	baharın gelişini kutlayan ve türk dünyasının birçok ülkesinde ortak olarak kutlanan bayram hangisidir?
 6	baran, 1000 lira ile 39 liralık bir meyve suyu, 3 tane 54 liralık defter ve 2 tane 119 liralık top aldı. kaç lira para üstü almalı?
 6	bayramlarda birbirimizi ziyaret etmek gibi geleneklerin toplumsal birliğe etkisi hangisidir?
+6	bağımsızlık yolunu anlatan cümlelerden hangisinde “ki” doğru yazılmıştır?
 6	başlığı “türkçenin renkli bahçesi: deyimler” olan bir metinde en çok neyin anlatılması beklenir?
 6	besinlerin kimyasal sindiriminin tamamlandığı ve besinlerin kana geçtiği organ hangisidir?
 6	besinlerin sindirimi vücudumuzda nerede başlar?
@@ -7694,6 +7850,7 @@
 6	bir okul gününün rutinlerini sabahtan akşama doğru sırala.
 6	bir okul kulübü tanesi 20 tl'ye mal ettiği tişörtleri 35 tl'ye satıyor. 900 tl kâr elde etmek için kaç tişört satmalıdır?
 6	bir okçu 25 atışının 20'sinde hedefi vurdu. bu gözleme göre 100 atışta yaklaşık kaç kez vurması beklenir?
+6	bir ondalık sayının onda birler basamağında 6, yüzde birler basamağında 3 var; tam kısmı 2'dir. bu sayının yüzde biri kaçtır?
 6	bir ormandaki arıların yok olması durumunda hangi sonuç beklenir?
 6	bir otomobil 240 km'lik yolu 3 saatte alıyor. otomobilin sürati kaç km/sa'tir?
 6	bir oyuncak arabanın kumandasındaki hız düğmesi çevrilince devredeki direnç azalıyor. arabanın motoru nasıl çalışır?
@@ -7704,11 +7861,13 @@
 6	bir paranın tura gelme olasılığını gözlemle tahmin etmek için hangi veri en güvenilirdir?
 6	bir parça buz sürekli ısıtılıyor. suyun geçirdiği hâlleri oluş sırasına göre sırala.
 6	bir pastanın 3/8'i yendi. yenen kısmı gösteren 3/8 kesrinin ondalık gösterimi hangisidir?
+6	bir patatesin gözlerinden yeni patates bitkilerinin çıkması hangi üreme şekline örnektir?
 6	bir saat her gün 2 dakika geri kalıyor. pazartesi 12.00'de doğru ayarlandı. perşembe günü tam 12.00 olduğunda bu saat kaçı gösterir?
 6	bir sayının %20'si 15 ise bu sayının tamamı kaçtır?
 6	bir sayının 2 katının 18 fazlası 36'dır. bu sayı kaçtır?
 6	bir sayının 2 katının 19 fazlası 27'dir. bu sayı kaçtır?
 6	bir sayının 3 katının 20 fazlası 77'dir. bu sayı kaçtır?
+6	bir sayının 3 katının 5 eksiği 40'tır. bu sayı kaçtır?
 6	bir sayının 7 katının 13 fazlası 174'tür. bu sayı kaçtır?
 6	bir sayının 8 katının 11 fazlası 171'dir. bu sayı kaçtır?
 6	bir sayının 9 katının 12 fazlası 345'tir. bu sayı kaçtır?
@@ -7726,8 +7885,10 @@
 6	bir sınıfta kız öğrenci sayısının erkek öğrenci sayısına oranı 3/5'tür. sınıfta 25 erkek öğrenci varsa kaç kız öğrenci vardır?
 6	bir sınıfta kız öğrenci sayısının erkek öğrenci sayısına oranı 3/8'tür. sınıfta 24 erkek öğrenci varsa kaç kız öğrenci vardır?
 6	bir sınıfta kız öğrenci sayısının erkek öğrenci sayısına oranı 5/8'tir. sınıfta 16 erkek öğrenci varsa kaç kız öğrenci vardır?
+6	bir sınıfta kızların sayısı erkeklerin sayısından 4 fazladır. sınıfta toplam 32 öğrenci varsa kaç erkek öğrenci vardır?
 6	bir sınıftaki 40 öğrencinin %35'i gözlük takıyor. bu sınıfta kaç öğrenci gözlük takıyor?
 6	bir sınıftaki öğrencilerin %40'ı kızdır. sınıfta 18 erkek öğrenci olduğuna göre sınıf mevcudu kaçtır?
+6	bir taksi açılışta 40 tl, her kilometre için 25 tl alıyor. x kilometrelik yolculuğun ücretini gösteren ifade hangisidir?
 6	bir tohumun çimlenmesi için aşağıdakilerden hangisi gerekli değildir?
 6	bir torbada 3 kırmızı, 5 mavi ve 2 yeşil bilye var. bakmadan bir bilye çekiliyor. çekilen bilyenin hangi renkte olma olasılığı en yüksektir?
 6	bir torbada yalnızca 6 sarı top var. bakmadan bir top çekilirse sarı top gelmesi nasıl bir olaydır?
@@ -7744,6 +7905,7 @@
 6	bir çemberin çapı 2 katına çıkarılırsa çemberin uzunluğu nasıl değişir?
 6	bir çevre derneğinin bir ormanın korunması için imza toplayıp yetkililere sunması, karar alma sürecinde hangi unsurun etkisine örnektir?
 6	bir çevre sorununa önerilen çözümü değerlendirirken hangi soru sorulmalıdır?
+6	bir örüntünün 1. adımında 4, 2. adımında 7, 3. adımında 10 kibrit çöpü vardır. her adımda aynı sayıda çöp ekleniyorsa 10. adımda kaç kibrit çöpü olur?
 6	bir öğrencinin yazdığı öykü okul yarışmasında başkası tarafından kendi adıyla gönderiliyor. bu durum hangi hakkın ihlalidir?
 6	bir öğrencinin önce takım oyuncusu, sonraki yıl takım kaptanı olması neyi gösterir?
 6	bir ülkenin yüz ölçümünü belirtmek için en uygun alan birimi hangisidir?
@@ -7835,6 +7997,7 @@
 6	can her gün 2,5 km koşuyor. 6 günde toplam kaç km koşar?
 6	can, sınav haftası gelene kadar hiç tekrar yapmadı ve son gece her şeyi öğrenmeye çalıştı. can'ın durumuna en uygun atasözü hangisidir?
 6	canlıları eşeysiz üreme biçimleriyle eşleştir.
+6	choose the correct sentence.
 6	cümleleri anlamlı bir paragraf oluşturacak biçimde sırala.
 6	cümleleri giriş, gelişme ve sonuç bölümlerine göre anlamlı bir metin oluşturacak biçimde sırala.
 6	cümleleri içerdikleri söz sanatlarıyla eşleştir.
@@ -7871,6 +8034,7 @@
 6	dört öğrenci öğretmenler günü panosuna sırayla birer kart astı. defne ilk kartı astı, ali en son astı. zeynep, emir'den önce astı. öğrencileri kart asma sırasına göre sırala.
 6	dört öğrencinin puanları 40, 45, 50 ve 95'tir; ortalama 57,5'tir. emir “öğrencilerin çoğu ortalamanın üstünde puan almış.” diyor. bu yorum için ne söylenebilir?
 6	dünden önceki gün cumartesiydi. yarından sonraki gün hangi gündür?
+6	dünya'nın en büyük okyanusu hangisidir?
 6	dünyadaki bor rezervlerinin en büyük bölümüne sahip olan ülke hangisidir?
 6	dünyanın en büyük okyanusu hangisidir?
 6	dış gezegenleri güneş'e en yakından en uzağa doğru sırala.
@@ -7882,6 +8046,7 @@
 6	elektrik kablolarının dışı neden plastikle kaplanır?
 6	elektrik teknisyenlerinin plastik saplı pense ve tornavida kullanmasının nedeni nedir?
 6	elif bir zarı 6 kez attı ve hiç 3 gelmedi. hangisi doğrudur?
+6	elif iki saksıya aynı tür tohum ekiyor. birini suluyor, diğerini hiç sulamıyor. diğer bütün koşullar aynı. elif hangi faktörün çimlenmeye etkisini araştırıyor?
 6	elif'in dairesi apartmanda alttan 4., üstten 6. kattadır. apartmanda kaç kat vardır?
 6	elif'in parası can'ın parasının 2 katıdır. i̇kisinin toplam parası 90 tl ise elif'in kaç tl'si vardır?
 6	elif, 1000 lira ile 4 tane 53 liralık oyuncak araba, 295 liralık bir top ve 307 liralık bir çanta aldı. kaç lira para üstü almalı?
@@ -7908,8 +8073,10 @@
 6	eşeyli üremenin eşeysiz üremeye göre bir avantajı hangisidir?
 6	eşeysiz üreme için hangisi doğrudur?
 6	eşeysiz üremeyle oluşan yeni bireylerin kalıtsal özellikleri için hangisi doğrudur?
+6	eşit olanları eşleştir.
 6	eşit sıcaklık artışında katı, sıvı ve gaz hâlindeki maddelerin genleşmesi için genellikle hangisi doğrudur?
 6	farklı ülkelerden öğrencilerin çevrim içi ortak projeler yapabilmesi hangi gelişmenin sonucudur?
+6	fiyatı 240 tl olan bir montta %25 indirim yapıldı. montun indirimli fiyatı kaç tl'dir?
 6	fiyatı 400 tl olan bir ayakkabıya %25 indirim yapılıyor. ayakkabının indirimli fiyatı kaç tl olur?
 6	geniş çayır ve meraları sayesinde büyükbaş hayvancılığın en yaygın olduğu bölge hangisidir?
 6	gezegenleri büyüklüklerine göre en büyükten en küçüğe doğru sırala.
@@ -7977,6 +8144,7 @@
 6	hangi cümlede “kök” sözcüğü terim anlamında kullanılmıştır?
 6	hangi cümlede “mi” soru ekinin yazımı doğrudur?
 6	hangi cümlede “çok” sözcüğü bir sıfatı derece bakımından etkilemiştir?
+6	hangi hayvan, gelişimi sırasında başkalaşım (metamorfoz) geçirir?
 6	hangi kelime sayılamayan (uncountable) bir yiyecektir?
 6	hangi kelime yanlış yazılmıştır?
 6	hangi kesrin ondalık gösteriminde virgülden sonraki rakamlar sonsuza kadar tekrar eder?
@@ -8073,6 +8241,7 @@
 6	i̇ç salgı bezlerini görevleriyle eşleştir.
 6	i̇ç salgı bezlerinin salgıladığı hormonlar vücutta nasıl taşınır?
 6	kahvaltılıkları türkçeleriyle eşleştir.
+6	kandaki şeker miktarını ayarlayan insülin hormonunu hangi organ salgılar?
 6	kandaki şeker miktarını düzenleyen hormonları salgılayan bez hangisidir?
 6	kandaki şeker miktarını düzenleyen insülin hormonu hangi bezden salgılanır?
 6	kanı kalpten vücuda taşıyan damarlara ne ad verilir?
@@ -8139,6 +8308,7 @@
 6	mektup, telefon ve e-posta iletişim araçlarını ortaya çıkış sırasına göre düşündüğümüzde hangisi en yenidir?
 6	merkezî sinir sistemi hangi yapılardan oluşur?
 6	merkezî sinir sisteminin bölümlerini görevleriyle eşleştir.
+6	merkezî sinir sisteminin yapısını görevi ile eşleştir.
 6	mert'in müze gezisi haberini aldığı sabahı anlatan cümleleri sıralayarak bir paragraf oluştur.
 6	mert, 8 tane 200 liralık kitap ve 3 tane 31 liralık defter aldı. toplam kaç lira ödedi?
 6	meslekleri ilgili oldukları ekonomik faaliyet alanıyla eşleştir.
@@ -8201,12 +8371,16 @@
 6	oku: sabahın erken saatlerinde yola çıkan ayşe nine, kağnısındaki cephane sandıkları ıslanmasın diye üzerlerini kendi örtüsüyle kapattı. yağmur durmadan yağıyordu ama o yürümeye devam etti. akşam, cephaneyi eksiksiz teslim ettiğinde yorgun ama mutluydu. bu metne göre ayşe nine için hangisi söylenemez?
 6	oku: “arılar çiçekten çiçeğe konarken polen taşır. bu sayede birçok bitki tohum ve meyve oluşturabilir. yediğimiz pek çok meyve ve sebze, arıların bu çalışmasına bağlıdır. bu nedenle arıların azalması yalnızca bal üretimini değil, sofralarımızı da etkiler.” bu metni en iyi özetleyen cümle hangisidir?
 6	oku: “babaannem, kendi büyükannesinin millî mücadele yıllarında köydeki kadınlarla birlikte cephedeki askerler için çorap ördüğünü anlatırdı. kadınlar akşamları bir evde toplanır, lamba ışığında gece yarısına kadar örerlermiş. ördükleri çoraplar kağnılarla cepheye gönderilirmiş.” bu metinden hangi sonuca ulaşılabilir?
+6	oku: “bir milletin bağımsızlığı yalnızca savaş meydanlarında değil, okullarda, tarlalarda ve fabrikalarda da korunur. çalışan, üreten ve öğrenen bir toplum, bağımsızlığını sonsuza dek yaşatır.” bu metnin ana düşüncesi nedir?
+6	oku: “eskiden köyümüzde haberler, haftada bir gelen postacıyla öğrenilirdi. şimdi ise telefonlarımıza saniyeler içinde ulaşıyor. eskiden mektup beklemenin heyecanı vardı; bugün ise hız var ama bekleme sevinci yok.” metinde eski ve yeni dönem hangi yönden karşılaştırılmıştır?
+6	oku: “kış bastırmıştı. kadınlar, kağnılara yüklenen cephaneleri karlı yollardan cepheye taşıyordu. kağnıların gıcırtısı dağlarda yankılanıyor, yorgunluk yüzlere vuruyor ama kimse durmayı düşünmüyordu.” bu metinden çıkarılabilecek en kapsamlı yargı hangisidir?
 6	oku: “mahallemizdeki eski kütüphane yıllardır kapalıydı. bir grup gönüllü binayı temizleyip boyadı. komşular evlerindeki kitapları bağışladı. şimdi kütüphane her hafta sonu çocuklarla dolup taşıyor.” metnin ana düşüncesi hangisidir?
 6	oku: “millî mücadele yıllarında bir kış gecesi, i̇nebolu kıyısında kayıklar dalgalarla boğuşuyordu. kayıkçılar, i̇stanbul'dan gizlice getirilen silahları sırtlarında karaya taşıyor, sonra kağnılara yüklüyordu. hiçbiri yorgunluktan yakınmıyordu; çünkü taşıdıkları her sandığın cephede ne kadar önemli olduğunu biliyorlardı.” bu metinden hangisi çıkarılabilir?
 6	oku: “türkçede yazılışları ve okunuşları aynı, anlamları ise birbirinden tamamen farklı sözcükler vardır. bunlara sesteş sözcükler denir. örneğin ‘yüz’ sözcüğü hem bir sayıyı hem de insanın ön kısmını anlatır. ‘yaz’ sözcüğü de hem bir mevsimin adıdır hem de ‘yazmak’ işini bildirir.” bu metnin konusu nedir?
 6	oku: “yunuslar uyurken beyinlerinin yalnızca bir yarısını dinlendirir. diğer yarısı uyanık kalır ve nefes almak için su yüzeyine çıkmalarını sağlar. birkaç saat sonra beynin diğer yarısı uyumaya başlar.” metne göre beynin bir yarısının uyanık kalması yunuslara ne sağlar?
 6	okul bahçesinde top oynama alanı konusunda farklı sınıfların anlaşamaması nasıl çözülebilir?
 6	okul bahçesinde çöplerin rüzgârla etrafa saçılması sorunu için en uygun çözüm önerisi hangisidir?
+6	okul ile ev arası 2,4 km'dir. bu uzaklık kaç metredir?
 6	okulda akran zorbalığı sorununa karşı hangisi uygun bir çözüm önerisidir?
 6	okulun önünden geçen 100 aracın 35'i beyazdı. buna göre sıradaki aracın beyaz olma olasılığının tahmini hangisidir?
 6	okulunda bir robot tasarlayan öğrenci, fikrinin korunmasını istiyor. bunun için hangisini öğrenmesi gerekir?
@@ -8249,6 +8423,7 @@
 6	pazardan alınan sebzeleri sıralayan cümlelerden hangisinde iki nokta (:) doğru kullanılmıştır?
 6	polenlerin dişi organın tepeciğine taşınmasına ne ad verilir?
 6	puanlar şöyle: ali 78, ece 91, can 85, defne 69. öğrencileri en yüksek puandan en düşüğe doğru sırala.
+6	read: “my name is nehir. i'm twelve. i'm tall and i have got curly hair. i'm a bit shy, but i'm very friendly with my close friends. in my free time, i draw pictures.” which is true about nehir?
 6	renklere ayrılan ışık ikinci bir prizmadan geçirilerek yeniden birleştirilirse hangi renk elde edilir?
 6	rize'de çay tarımının yaygın olmasının temel doğal nedeni hangisidir?
 6	rollerin zamanla değişmesi bireyden ne bekler?
@@ -8294,6 +8469,7 @@
 6	sürati 5 m/s olan bir koşucu 60 saniyede kaç metre yol alır?
 6	sıcak bir cisme dokunduğumuzda elimizi düşünmeden hızla çekmemizi hangi yapı sağlar?
 6	sıcak bir sobaya yanlışlıkla dokunduğumuzda elimizi düşünmeden hemen çekeriz. bu refleksi hangi yapı yönetir?
+6	sıcak bir tencereye yanlışlıkla dokunan can, düşünmeden elini hemen çekiyor. bu tepkiyi yöneten yapı hangisidir?
 6	sıcak, soğuk, basınç ve acıyı hangi duyu organımızla algılarız?
 6	sıklık zarflarını türkçeleriyle eşleştir.
 6	sıkışmış metal kavanoz kapağını açmak için kapağı sıcak suya tutmak neden işe yarar?
@@ -8376,8 +8552,10 @@
 6	türkiye'nin başka ülkelere eğitim, sağlık ve kültür alanlarında destek projeleri yürüten kurumu hangisidir?
 6	türkiye'nin en yüksek dağı hangisidir?
 6	türkiye'nin iç denizi hangisidir?
+6	türkiye'nin kıyısı olan denizleri yönleriyle eşleştir.
 6	türkiye'nin matematik konumu ile ilgili hangisi doğrudur?
 6	türkiye'nin matematik konumuyla ilgili hangisi doğrudur?
+6	türkiye'nin türk dünyasıyla ortak olarak kutladığı ve baharın gelişini simgeleyen bayram hangisidir?
 6	türkiye'nin yüz ölçümü en büyük gölü hangisidir?
 6	türkiye'nin üç tarafının denizlerle çevrili olması hangi ekonomik faaliyeti kolaylaştırır?
 6	türkiye'nin üç tarafının denizlerle çevrili olması hangi sonucu doğurur?
@@ -8463,6 +8641,7 @@
 6	zeynep sınıf başkanlığına aday olmuştur. zeynep hangi hakkını kullanmaktadır?
 6	zıt anlamlı kelimeleri eşleştir.
 6	zıt anlamlı sözcükleri eşleştir.
+6	zıt anlamlı sıfatları eşleştir.
 6	çalışma alışkanlıklarıyla ilgili ifadeleri türkçeleriyle eşleştir.
 6	çapı 10 cm olan bir çemberin uzunluğu kaç cm'dir? (π yerine 3 alınız.)
 6	çapı 50 cm olan bir bisiklet tekerleği 20 tam tur dönüyor. bisiklet kaç cm yol alır? (π yerine 3 alınız.)
@@ -8515,6 +8694,7 @@
 6	öğrenciler el yapımı ayraç satacak. malzemelere 300 tl harcadılar ve 60 ayracı tanesi 15 tl'den sattılar. kâr kaç tl'dir?
 6	öğretmenler günü için sınıf 360 tl'lik bir hediye alacak. bu tutarın 3/8'ini ece'nin grubu, %25'ini can'ın grubu ödedi. ödenmesi gereken kaç tl kaldı?
 6	ülkeleri başkentleriyle eşleştir.
+6	ülkemizde kıyı ovalarında nüfusun yoğun, yüksek dağlık alanlarda seyrek olmasının temel nedeni nedir?
 6	ülkeyi bulunduğu kıtayla eşleştir.
 6	üreme hücrelerini oluştukları organlarla eşleştir.
 6	ürünleri en çok yetiştirildikleri yerlerle eşleştir.
@@ -8550,6 +8730,7 @@
 6	“architect” ne demek?
 6	“arzu” kelimesinin eş anlamlısı hangisi?
 6	“askerler siperlerde gece boyunca nöbet tuttu; düşmanın en küçük hareketini bile gözden kaçırmadılar.” cümlesinde “siper” ne anlama gelir?
+6	“askerler, düşmanın ilerleyişini durdurmak için mevzilerinde gece gündüz nöbet tuttu.” cümlesindeki “mevzi” kelimesinin anlamı nedir?
 6	“astronaut” ne demek?
 6	“astronot” i̇ngilizcede hangisi?
 6	“ateş pahası” deyimi hangi anlamda kullanılır?
@@ -8575,6 +8756,7 @@
 6	“bu kitap, tarihteki liderlerin hayatlarını sade bir dille anlatıyor; ancak bazı bölümler gereğinden uzun tutulmuş.” bu cümlede yazar kitabı nasıl değerlendirmiştir?
 6	“bu topraklar için canını seve seve feda eden kahramanları unutmayacağız.” bu cümlede “feda etmek” ne anlama gelir?
 6	“bu yolculuk bana farklı kültürlere saygı duymayı öğretti.” cümlesi bir gezi yazısının hangi bölümünde yer almaya en uygundur?
+6	“burak always helps his friends and shares his things.” burak nasıl biridir?
 6	“burnu havada olmak” deyiminin anlamı nedir?
 6	“bütün kediler memelidir. pamuk bir kedidir.” bu iki bilgiye göre hangisi kesinlikle doğrudur?
 6	“can i have a sandwich, please?” bu cümleyle ne yapılıyor?
@@ -8639,6 +8821,7 @@
 6	“göndermek” kelimesinin eş anlamlısı hangisi?
 6	“görmek” i̇ngilizcede hangisi?
 6	“gözden düşmek” deyiminin anlamı hangisidir?
+6	“göze almak” deyimi hangi cümlede doğru kullanılmıştır?
 6	“göz” sözcüğüne hangi ek getirildiğinde, gözümüzü korumak ya da daha iyi görmek için takılan eşyanın adı olur?
 6	“göç, insanların bir yerden başka bir yere yerleşmek amacıyla yer değiştirmesidir.” cümlesinde hangi düşünceyi geliştirme yolu kullanılmıştır?
 6	“güneş enerjisi temiz bir kaynaktır. ……… rüzgâr enerjisi de çevreyi kirletmez.” boşluğa hangisi en uygundur?
@@ -8839,6 +9022,7 @@
 7	(-5/6) ÷ (-10/3) işleminin sonucu kaçtır?
 7	(1/2)(4y − 6) + (2/3)(3y + 9) ifadesinin en sade hâli hangisidir?
 7	(3x + 5) + (2x − 8) ifadesinin en sade hâli hangisidir?
+7	(5x − 3) + (2x + 7) ifadesinin en sade hâli hangisidir?
 7	(7a − 4) − (2a − 9) ifadesinin en sade hâli hangisidir?
 7	(i) i̇yi bir iletişim, konuşmaktan çok dinlemekle başlar. (ii) karşımızdakini sözünü kesmeden dinlediğimizde ona değer verdiğimizi gösteririz. (iii) göz teması kurmak, başımızla onaylamak gibi küçük işaretler de dinlediğimizi hissettirir. (iv) telefonların ekran parlaklığı ayarlardan değiştirilebilir. (v) kısacası iyi bir dinleyici, aynı zamanda iyi bir dosttur. bu paragrafta numaralanmış cümlelerden hangisi düşüncenin akışını bozmaktadır?
 7	(i) i̇yi bir iletişim, konuşmaktan çok dinlemekle başlar. (ii) karşımızdakini sözünü kesmeden dinlediğimizde ona değer verdiğimizi gösteririz. (iii) göz teması kurmak, başımızla onaylamak gibi küçük işaretler de dinlediğimizi hissettirir. (iv) telefonların ekran parlaklığı ayarlardan değiştirilebilir. (v) kısacası iyi bir dinleyici, aynı zamanda iyi bir dosttur. bu paragrafın sonuç cümlesi hangisidir?
@@ -8892,6 +9076,7 @@
 7	3/8 kesrinin ondalık gösterimi hangisidir?
 7	3x − 4 < 11 eşitsizliğini sağlayan en büyük tam sayı kaçtır?
 7	4 kg portakal 110 tl'dir. aynı portakaldan 10 kg alan biri kaç tl öder?
+7	4 kişilik bir kek tarifinde 300 g un kullanılıyor. aynı tarifle 10 kişilik kek yapmak için kaç gram un gerekir?
 7	4 × 4'lük kareli bir tabloda farklı büyüklüklerde toplam kaç kare vardır?
 7	4x − 7 = 13 denkleminin çözümü olan x değeri kaçtır?
 7	5 metre kumaş 450 tl ise 8 metre kumaş kaç tl'dir?
@@ -8963,6 +9148,7 @@
 7	anayasamızın ilk üç maddesinin değiştirilemeyeceği, değiştirilmesinin teklif dahi edilemeyeceği hangi maddede belirtilmiştir?
 7	aracı, kullandığı mercek türüyle eşleştir.
 7	ardahan'da sabah hava sıcaklığı -9 °c, öğle saatlerinde ise 8 °c ölçüldü. sıcaklık kaç derece artmıştır?
+7	ardışık üç doğal sayının toplamı 81'dir. bu sayıların en büyüğü kaçtır?
 7	ardışık üç tam sayı n, n + 1 ve n + 2 ile gösteriliyor. bu sayıların toplamı için hangisi her zaman doğrudur?
 7	ardışık üç tam sayının toplamı −12'dir. bu sayıların en büyüğü kaçtır?
 7	arkadaşın: “this bag is very heavy.” yardım teklif etmek için ne dersin?
@@ -9042,6 +9228,7 @@
 7	aşağıdaki deneylerden hangisinde çıktılar eş olasılıklıdır?
 7	aşağıdaki durumlardan hangisinde iki çokluk doğru orantılıdır?
 7	aşağıdaki durumların hangisinde fiziksel anlamda iş yapılmaz?
+7	aşağıdaki durumların hangisinde iki çokluk doğru orantılıdır?
 7	aşağıdaki element çiftlerinden hangisi aynı periyotta yer alır?
 7	aşağıdaki element çiftlerinden hangisi periyodik tabloda aynı grupta yer alır?
 7	aşağıdaki element–sembol eşleştirmelerinden hangisi yanlıştır?
@@ -9132,6 +9319,7 @@
 7	besin zincirlerinin enerji kaynağı nedir?
 7	besinlerin kimyasal sindiriminin tamamlandığı ve besinlerin kana en çok geçtiği (emildiği) organ hangisidir?
 7	besinlerin sindirim kanalında izlediği yolu sırala.
+7	besinlerin sindirim kanalındaki yolculuğunu sırala.
 7	beyaz ışık bir cam prizmadan geçirildiğinde ne gözlenir?
 7	bileşiklerle ilgili hangisi doğrudur?
 7	bileşiği formülüyle eşleştir.
@@ -9143,6 +9331,7 @@
 7	bilinçli bir tüketici alışveriş yaparken aşağıdakilerden hangisine dikkat etmelidir?
 7	binaları yıldırımın zararlı etkilerinden korumak için kullanılan araç hangisidir?
 7	bir afişte kırmızı daire içinde çapraz çizgili bir sigara resmi var. bu görsel neyi anlatır?
+7	bir afişte, büyük bir ağacın gövdesine el ele vermiş çocuklar çizilmiş ve altına “köklerimiz ortak, geleceğimiz ortak.” yazılmıştır. bu afişte verilmek istenen mesaj nedir?
 7	bir aile gelenekleri yazısında doğru yazılmış cümle hangisidir?
 7	bir algoritma şöyle çalışıyor: 1) sayıyı al. 2) 3 ile çarp. 3) sonuçtan 4 çıkar. 4) sonucu 2 ile çarp. 5) yaz. girilen sayı 5 ise ekrana ne yazılır?
 7	bir algoritma: 1) s = 1, i = 1 al. 2) s'yi 2 ile çarp. 3) i'yi 1 artır. 4) i ≤ 5 ise 2. adıma dön, değilse s'yi yaz. ekrana yazılan s kaçtır?
@@ -9226,6 +9415,7 @@
 7	bir konuşmacı şöyle diyor: “basılı kitapta sayfa kokusunu ve kâğıdın dokusunu hissederiz; e-kitap ise yüzlerce kitabı tek bir cihazda taşımamızı sağlar.” konuşmacı neyi yapmıştır?
 7	bir konuşmacı “e-kitap” konulu sunumunda taşınabilirlik, yazı boyutunu ayarlayabilme ve kâğıt tasarrufu üzerinde duruyor. bu sunumun ana fikrini en iyi özetleyen anahtar kavram hangisidir?
 7	bir kumbarada yalnızca 1 tl'lik ve 5 tl'lik madenî paralar var. 1 tl'liklerin sayısının 5 tl'liklerin sayısına oranı 3/2'dir. kumbaradaki toplam para 65 tl olduğuna göre kaç tane 5 tl'lik vardır?
+7	bir kumbaradaki 1 tl ve 5 tl'lik madenî paraların sayıları oranı 3/2'dir. kumbarada toplam 40 madenî para varsa kumbarada kaç tl vardır?
 7	bir kutu ile bir top birlikte 110 tl'dir. kutu toptan 100 tl pahalıdır. top kaç tl'dir?
 7	bir kutu, hareket yönünde uygulanan 20 n'luk kuvvetle 5 m itiliyor. yapılan iş kaç joule'dür?
 7	bir kutuyu aynı kuvvetle önce 3 m, sonra 6 m iten mert'in ikinci durumda yaptığı iş için hangisi doğrudur?
@@ -9239,6 +9429,7 @@
 7	bir metni yazılı olarak özetleyen öğrencinin ilk yapması gereken hangisidir?
 7	bir metni özetlerken aşağıdakilerden hangisi yapılmaz?
 7	bir metnin başlığı “hatalarım, öğretmenlerim” ise metinde büyük olasılıkla hangi düşünce işlenir?
+7	bir meyve suyu karışımında 2 bardak vişne suyuna 3 bardak elma suyu katılıyor. vişne suyunun karışımın tamamına oranı kaçtır?
 7	bir musluk 8 dakikada 36 litre su akıtıyor. 135 litrelik bir depo bu musluktan kaç dakikada dolar?
 7	bir müze afişinde şu bilgiler var: “geleneksel sanatlar sergisi – açılış: pazartesi 10.00 – giriş ücretsiz – ebru atölyesi: her gün 14.00”. bu afişe göre hangisi doğrudur?
 7	bir nokta ile yansıma doğrusuna göre görüntüsü için hangisi her zaman doğrudur?
@@ -9249,6 +9440,7 @@
 7	bir okulun öğrencilerinin okula geliş şekillerinin (yürüyerek, servis, otobüs, özel araç) bütün içindeki paylarını göstermek için en uygun grafik hangisidir?
 7	bir olayın olasılığı için hangisi her zaman doğrudur?
 7	bir olayın olma olasılığı 3/8 ise olmama olasılığı kaçtır?
+7	bir otoparkta ilk saat 30 tl, sonraki her saat 15 tl ödeniyor. 120 tl'yi aşmamak isteyen bir sürücü aracını en çok kaç saat bırakabilir?
 7	bir otoparkta ilk saat 40 tl, sonraki her saat 15 tl ödeniyor. aracını x saat (x ≥ 1) bırakan birinin ödeyeceği tutar hangisidir?
 7	bir paket peynir 0,35 kg geliyor. bu peynir kaç gramdır?
 7	bir pizza 8 eş dilime bölünmüştür. pizzanın yarıçapı 16 cm ise bir dilimin alanı kaç cm²'dir? (π = 3 alınız.)
@@ -9408,8 +9600,10 @@
 7	dedem yetmiş yaşında bilgisayar kursuna yazıldığında herkes şaşırmıştı. i̇lk haftalarda fareyi tutmakta bile zorlandı. ama her akşam yarım saat çalışmayı ihmal etmedi. üç ay sonra torunlarına e-posta gönderiyor, eski fotoğraflarını dijital bir albümde topluyordu. ona göre öğrenmenin yaşı yoktu; yeter ki insan merakını kaybetmesin. metinde geçen “ihmal etmemek” sözüyle anlatılmak istenen hangisidir?
 7	defne kitap okurken sık sık telefonuna bakıp dikkatini kaybediyor. defne'ye verilebilecek en uygun öneri hangisidir?
 7	defne'nin banka hesabında 150 tl vardı. 420 tl'lik bir ödeme yaptıktan sonra hesap bakiyesi hangi sayıyla gösterilir?
+7	dengedeki bir terazinin bir kefesinde 3 özdeş kutu ve 2 kg'lık bir ağırlık, diğer kefesinde 1 özdeş kutu ve 10 kg'lık bir ağırlık vardır. bir kutu kaç kilogramdır?
 7	deniz seviyesinin 40 metre altında yüzen bir dalgıcın konumu hangi sayıyla gösterilir?
 7	denizdeki besin zincirini üreticiden başlayarak sırala.
+7	derin bir nefes alan bir yüzücünün göğüs boşluğunda soluk alma sırasında hangisi gerçekleşir?
 7	devlet güçlerini bu güçleri kullanan organlarla eşleştir.
 7	devlet yönetimini, siyasi partileri ve seçimleri inceleyen bilim dalı hangisidir?
 7	devletin; dar gelirli ailelere destek vermesi, ücretsiz eğitim ve sağlık hizmetleri sunması cumhuriyetin hangi niteliğiyle doğrudan ilgilidir?
@@ -9464,6 +9658,7 @@
 7	elif, okulun kütüphanesinde gönüllü çalışmaya başladığında kitapları yalnızca raflara dizeceğini sanıyordu. kısa sürede kitap kapaklarını onarmayı, küçük öğrencilere masal okumayı ve kayıt programını kullanmayı öğrendi. dönem sonunda kütüphaneci ona teşekkür ettiğinde elif, asıl kazançlı çıkanın kendisi olduğunu düşündü. elif'in “asıl kazançlı çıkanın kendisi olduğunu” düşünmesinin nedeni nedir?
 7	ellerimizi birbirine sürttüğümüzde ısınmasının nedeni hangisidir?
 7	ellerimizi yemekten önce yıkamamız sindirim sistemi sağlığını nasıl korur?
+7	emre: “i have a sore throat.” which is the best advice?
 7	enerji kaynağını türüyle eşleştir.
 7	enerji verimliliği yüksek ürünler kullanmanın yararı nedir?
 7	erzurum'da sabah hava sıcaklığı -12 °c, öğle saatlerinde ise 5 °c ölçüldü. sıcaklık kaç derece artmıştır?
@@ -9520,6 +9715,7 @@
 7	haftanın günlerinden kaçının adında “a” harfi geçer?
 7	ham petrolün bileşenlerine ayrılması ve alkol–su karışımının ayrılması hangi özellik farkına dayanır?
 7	hangi ayın adında “ü” harfi vardır?
+7	hangi cümlede abartma (mübalağa) sanatı vardır?
 7	hangi cümlede benzetme sanatı vardır?
 7	hangi cümlede iki nokta (:) doğru kullanılmıştır?
 7	hangi cümlede kesme işareti doğru kullanılmıştır?
@@ -9627,7 +9823,9 @@
 7	kanunları, hakları ve adalet sistemini inceleyen sosyal bilim dalı hangisidir?
 7	kanunların anayasa'ya uygun olup olmadığını denetleyen yüksek mahkeme hangisidir?
 7	kanı kalpten vücuda taşıyan damarlara ne denir?
+7	kanı süzerek idrar oluşturan boşaltım organı hangisidir?
 7	kanı süzerek idrar oluşturan organ hangisidir?
+7	kanın yapısındaki ögeyi göreviyle eşleştir.
 7	kanın öğesini göreviyle eşleştir.
 7	karbondioksit (co₂) molekülünün modeli için hangisi doğrudur?
 7	karbonhidratların kimyasal sindirimi nerede başlar?
@@ -9644,6 +9842,7 @@
 7	kelimeleri doğru bir soru cümlesi oluşturacak şekilde sırala.
 7	kelimeleri doğru bir öneri cümlesi oluşturacak şekilde sırala.
 7	kelimeleri tanımlarıyla eşleştir.
+7	kelimeyi türkçesiyle eşleştir.
 7	kenar uzunlukları (x + 3) cm ve (2x − 1) cm olan dikdörtgenin çevresini gösteren cebirsel ifade hangisidir?
 7	kenar uzunlukları 5 cm, 4 cm ve 3 cm olan dikdörtgenler prizmasının yüzey alanı kaç cm²'dir?
 7	kenarları ince, ortası kalın olan merceğe ne ad verilir?
@@ -9679,6 +9878,7 @@
 7	küreselleşmeyle birlikte bazı yerel dillerin ve el sanatlarının unutulma tehlikesiyle karşı karşıya kalmasının temel nedeni nedir?
 7	kütleleri eşit iki top, yerden farklı yüksekliklerde bulunan raflarda duruyor. hangisinin yer çekimi potansiyel enerjisi daha fazladır?
 7	kütlesi çok büyük bir yıldızın yaşam evrelerini sırala.
+7	küçük kan dolaşımında kan, kalbin hangi bölümünden çıkıp akciğerlere gider?
 7	küçük kan dolaşımında kanın izlediği yolu sırala.
 7	kırmızı ve beyaz boyalar 5'e 3 oranında karıştırılarak pembe boya yapılıyor. kırmızı boya beyazdan 6 litre fazla kullanıldığına göre toplam kaç litre pembe boya elde edilmiştir?
 7	lale devri'nde (1718-1730) i̇brahim müteferrika'nın kurduğu ve ilk türk matbaasında basılan ilk kitap hangisidir?
@@ -9744,9 +9944,11 @@
 7	oku: seyit onbaşı, top mermisini kaldıran vinç bozulunca o ağır mermiyi sırtlayarak topa taşıdı. bu olay, zor şartlarda gösterilen olağanüstü gücün ve kararlılığın simgesi oldu. bu metinde vurgulanan düşünce hangisidir?
 7	oku: çanakkale savaşları 1915-1916 yıllarında hem denizde hem karada yapıldı. 18 mart 1915'te i̇tilaf donanması boğazı geçmeye çalıştı ancak başarılı olamadı. bu nedenle 18 mart her yıl çanakkale deniz zaferi olarak anılmaktadır. metne göre 18 mart'ın her yıl anılmasının nedeni nedir?
 7	oku: “dedemin sandığında, kendi dedesinin cepheden yazdığı sararmış bir mektup saklıdır. mektupta kurşun kalemle yazılmış birkaç kısa satır vardır: ‘burada hepimiz birbirimize kardeş gibiyiz. siz de köyde birbirinize destek olun, tarlayı boş bırakmayın.’ dedem bu mektubu her okuduğunda sesi titrer.” bu metinden aşağıdakilerden hangisi çıkarılabilir?
+7	oku: “gönüllü hemşireler, millî mücadele sırasında hastanelerde gece gündüz çalıştı. yaralı askerlerin yaralarını sardılar, onlara moral verdiler. bu kadınların emeği, cephedeki başarının görünmeyen kahramanlığıdır.” bu metnin anahtar kelimeleri hangi seçenekte birlikte verilmiştir?
 7	oku: “güneş panelleri, güneş ışığını doğrudan elektrik enerjisine dönüştürür. paneller çatılara veya geniş arazilere kurulabilir. yakıt gerektirmedikleri ve çalışırken havayı kirletmedikleri için temiz enerji kaynakları arasında yer alır.” bu metnin anahtar kelimeleri hangi seçenekte birlikte verilmiştir?
 7	oku: “hatice hanım, emekli olduktan sonra bir resim kursuna yazıldı. i̇lk aylarda fırçayı tutmakta zorlansa da her gün en az bir saat çalıştı. bu yıl açtığı ilk sergide on iki tablosu yer aldı. hatice hanım, öğrenmenin yaşının olmadığını söylüyor.” bu metne göre aşağıdakilerden hangisi doğrudur?
 7	oku: “her gün yalnızca yirmi dakika kitap okuyan bir öğrenci, bir yılda bir milyondan fazla kelimeyle karşılaşır. siz de bu alışkanlığı edinin; çünkü kelime hazinesi geniş olan biri kendini çok daha rahat ifade eder.” bu metinde okuru ikna etmek için en çok hangisinden yararlanılmıştır?
+7	oku: “kızılay, savaş ve afet zamanlarında ihtiyaç sahiplerine yardım ulaştırmak amacıyla kurulmuştur. millî mücadele yıllarında cephedeki yaralı askerlere ilaç, giysi ve yiyecek gönderdi. bugün de deprem ve sel gibi afetlerde ilk yardıma koşan kuruluşlar arasındadır.” bu metinle ilgili hangisi söylenemez?
 7	oku: “çanakkale boğazı, ege denizi'ni marmara denizi'ne bağlayan dar bir su yoludur. i. dünya savaşı sırasında i̇tilaf devletleri, i̇stanbul'a ulaşmak amacıyla bu boğazı geçmeye çalıştı. 18 mart 1915'te büyük bir donanmayla boğazı zorladılar; ancak nusret mayın gemisinin döktüğü mayınlar ve kıyıdaki topçu bataryalarının ateşi nedeniyle geri çekilmek zorunda kaldılar.” metne göre i̇tilaf donanmasının geri çekilmesinin nedeni nedir?
 7	okuduğu bir kitabı değerlendiren öğrenci aşağıdaki cümlelerden hangisini kurarsa gerekçeli bir değerlendirme yapmış olur?
 7	okuduğu bir kitap hakkında yapıcı bir eleştiri yazmak isteyen öğrenci hangi cümleyi kullanmalıdır?
@@ -9760,19 +9962,25 @@
 7	okulumuzun kütüphanesi çok güzel ama öğrenciler pek uğramıyor. yapılan küçük bir ankette öğrenciler kütüphanenin teneffüslerde kapalı olduğunu, yeni kitapların az olduğunu ve hangi kitapları okuyacaklarını bilemediklerini söyledi. “hangi kitabı okuyacağını bilememe” sorununa en uygun çözüm hangisidir?
 7	okulun kitap kulübüne katılım az. bir öğrenci yazısında “kulüp toplantıları ders çıkışında yapıldığı için servisle dönen öğrenciler katılamıyor.” diyor. bu tespite göre en uygun çözüm önerisi hangisidir?
 7	okulun önündeki yaya geçidinde sık sık tehlikeli durumlar yaşanıyor. bu problemi bilimsel olarak sorgulamak isteyen bir öğrencinin i̇lk yapması gereken nedir?
+7	olayları eskiden yeniye doğru sırala.
 7	organ bağışının boşaltım sistemi hastalıkları açısından önemi nedir?
 7	organı boşaltımdaki göreviyle eşleştir.
 7	orta dikme ile kenarortay arasındaki fark hangisidir?
 7	osmanlı bilim ve kültür insanlarını eserleriyle eşleştir.
+7	osmanlı devleti'nde ilk türk matbaası 18. yüzyılda kimin öncülüğünde kurulmuştur?
 7	osmanlı devleti'nde ilk türk matbaası hangi dönemde, kim tarafından kurulmuştur?
 7	osmanlı devleti'nde toprakların vergi gelirlerinin, asker yetiştirmeleri karşılığında sipahilere verilmesi sistemine ne ad verilir?
 7	osmanlı devleti'nin 18. yüzyıldan itibaren yenilik yapma ihtiyacı duymasının temel nedeni nedir?
 7	osmanlı devleti'nin anadolu'dan getirdiği türkmen aileleri rumeli'de yeni fethedilen bölgelere yerleştirmesi hangi politikadır?
+7	osmanlı devleti'nin anadolu'dan türkmen aileleri balkanlara yerleştirmesinin temel amacı nedir?
 7	osmanlı devleti'nin bir “cihan devleti” hâline gelmesinde aşağıdakilerden hangisinin payı yoktur?
 7	osmanlı devleti'nin fethettiği yerlerdeki halka adaletli ve hoşgörülü davranarak gönüllerini kazanma politikasına ne ad verilir?
+7	osmanlı devleti'nin fethettiği yerlerdeki halka hoşgörülü davranarak onların gönlünü kazanmaya yönelik politikasına ne ad verilir?
 7	osmanlı devleti'nin ilk anayasası olan kanun-i esasi'nin 1876'da ilanıyla hangi dönem başlamıştır?
 7	osmanlı hükümdarlarını dönemlerindeki gelişmeyle eşleştir.
+7	osmanlı kültür insanını eseriyle eşleştir.
 7	osmanlı politikalarını açıklamalarıyla eşleştir.
+7	osmanlı tarihinde 1718–1730 yılları arasında batı ile ilişkilerin arttığı, barışçı ve kültürel yeniliklerin öne çıktığı döneme ne ad verilir?
 7	osmanlı tarihindeki olayları oluş sırasına göre sırala.
 7	osmanlı yapılarını işlevleriyle eşleştir.
 7	osmanlı'da aynı meslekten esnafın bir araya gelerek oluşturduğu, üretimin kalitesini ve fiyatları denetleyen örgüte ne ad verilir?
@@ -9802,6 +10010,7 @@
 7	rahatsızlıkları türkçe anlamlarıyla eşleştir.
 7	rasyonel sayıları küçükten büyüğe sırala.
 7	read: last month deniz spent six hours a day on his phone. he felt tired and often had headaches. his doctor advised him to limit his screen time. now he plays basketball after school. why did deniz feel tired?
+7	read: “last month, duru felt tired all the time. she was spending five hours a day on her phone. then she decided to change her habits. now she goes cycling after school and turns off her phone at nine.” why did duru feel tired?
 7	rusya ile ukrayna arasındaki savaş sırasında, tahıl sevkiyatını sağlamaya yönelik karadeniz tahıl girişimi bm ve türkiye'nin arabuluculuğuyla i̇stanbul'da imzalandı. bu gelişme türkiye'nin hangi rolünü öne çıkarır?
 7	saat 3:30'u gösterirken akrep ile yelkovan arasındaki küçük açı kaç derecedir?
 7	sabah sıcaklığı −4 °c olan bir kentte öğlene kadar sıcaklık 9 °c artıyor, akşama kadar ise 7 °c düşüyor. akşam sıcaklık kaç °c olur?
@@ -9833,6 +10042,7 @@
 7	solunum sistemi sağlığı için aşağıdakilerden hangisi yapılmalıdır?
 7	solunum sisteminde gaz alışverişinin gerçekleştiği yapılar hangileridir?
 7	solunum sisteminin sağlığı için hangisi doğrudur?
+7	solunum sisteminin sağlığını korumak için hangisi yapılmalıdır?
 7	sosyal bilim dallarını inceledikleri konularla eşleştir.
 7	sosyal medyada bir arkadaşının paylaşımına katılmıyorsun. etkili iletişim açısından en doğru davranış hangisidir?
 7	sosyal medyada doğruluğu kontrol edilmemiş haberlerin hızla yayılması demokrasi için neden bir sorundur?
@@ -10084,6 +10294,7 @@
 7	“can: you were absent yesterday, weren't you? mert: yes. i had a fever, so i stayed at home.” konuşmaya göre hangisi doğrudur?
 7	“cappadocia is famous for its ---- rides at sunrise.”
 7	“cephede açlık ( ) soğuk ( ) yorgunluk vardı ama kimse yılmadı ( )” ayraçlarla gösterilen yerlere sırasıyla hangi işaretler gelmelidir?
+7	“cepheye giden yollar karla kapanmıştı ama umut, en derin karı bile eritecek kadar sıcaktı.” bu cümlede anlatılmak istenen nedir?
 7	“coğrafya” dersinin i̇ngilizcesi hangisidir?
 7	“culture” kelimesinin türkçesi nedir?
 7	“cutting down trees destroys the ---- of many animals.”
@@ -10147,6 +10358,7 @@
 7	“kerem hasn't lost a match for two months, ---- ?”
 7	“keşke o günleri anlatan bir müze ziyaret etsek. hep birlikte gidelim, sen de gelmelisin.” bu metinde aşağıdaki kiplerden hangisi kullanılmamıştır?
 7	“kitabı dikkatlice okudu.” cümlesindeki “dikkatlice” sözcüğü ne tür bir zarftır?
+7	“kitap okumak, kelime dağarcığını zenginleştirir. yapılan bir araştırmaya göre düzenli kitap okuyan öğrenciler, okumayanlara göre yazılı anlatımda daha başarılıdır.” bu metinde düşünceyi geliştirmek için hangi yola başvurulmuştur?
 7	“komşu” kelimesinin i̇ngilizcesi hangisidir?
 7	“kursun ilk gününde biraz tedirgindim ama öğretmenin güler yüzü beni hemen rahatlattı.” cümlesinde “tedirgin” sözcüğünün anlamı nedir?
 7	“kök” sözcüğü aşağıdaki cümlelerin hangisinde terim anlamıyla kullanılmıştır?
@@ -10250,6 +10462,7 @@
 7	“yağmur yağarsa maç ertelenir.” maç ertelenmediğine göre hangisi kesinlikle doğrudur?
 7	“yeni bir beceri öğrenirken ilk denemelerde başarısız olmak çok ----.” cümledeki boşluğa en uygun sözcük hangisidir?
 7	“yesterday i ___ ill, so i stayed at home.” boşluğa hangisi gelmelidir?
+7	“yesterday, i ____ a headache, so i ____ to bed early.” boşluklara sırasıyla hangisi gelir?
 7	“you ---- use your phone during the exam, but you ---- bring a water bottle.” boşluklara sırasıyla hangisi gelir?
 7	“you can ---- your project file to the class website.” boşluğa hangisi gelmelidir?
 7	“you can borrow books for free from the ----.”
@@ -10275,6 +10488,7 @@
 7	“örgü örmek” i̇ngilizcede hangisidir?
 7	“ülkemizde her yıl binlerce ağaç fidanı toprakla buluşuyor. siz de bu yıl bir fidan dikerek geleceğe nefes olun!” bu metinde hangi ikna tekniği kullanılmıştır?
 7	−2,5 + 3/4 işleminin sonucu kaçtır?
+7	−3(2a − 5) ifadesinin eşiti hangisidir?
 7	−3/4, −2/3, −0,7 ve −5/8 sayılarından en küçüğü hangisidir?
 7	−8 ile 5 arasında (−8 ve 5 hariç) kaç tane tam sayı vardır?
 7	● + ■ = 12, ■ + ▲ = 15, ● + ▲ = 13 ise ● + ■ + ▲ kaçtır?
@@ -10299,6 +10513,7 @@
 8	(−2)⁴ işleminin sonucu kaçtır?
 8	(−3)³ işleminin sonucu kaçtır?
 8	(−5)⁻² ifadesinin değeri hangisidir?
+8	(√12 · √27) ÷ √9 işleminin sonucu kaçtır?
 8	(√8 · √6) ÷ √3 işleminin sonucu kaçtır?
 8	0,00027 · 10⁷ = 27 · 10ⁿ olduğuna göre n kaçtır?
 8	0,0045 = 45 · 10ⁿ olduğuna göre n kaçtır?
@@ -10467,17 +10682,20 @@
 8	akraba evliliklerinde kalıtsal hastalıkların çocuklarda görülme olasılığı neden artar?
 8	akraba evliliği yapmayı düşünen kişilere aşağıdakilerden hangisi önerilir?
 8	akrep 1 saatte kaç derece döner?
+8	alanları 18 cm² ve 50 cm² olan iki kare yan yana konularak bir şekil oluşturuluyor. karelerin kenar uzunlukları toplamı a√2 cm ise a kaçtır?
 8	alanı (x² − 16) cm² olan bir dikdörtgenin bir kenarı (x + 4) cm'dir. diğer kenarı kaç cm'dir? (x > 4)
 8	alanı (x² − 6x + 9) cm² olan bir karenin bir kenar uzunluğunu gösteren ifade hangisidir? (x > 3)
 8	alanı 12√6 cm² olan bir dikdörtgenin bir kenarı 2√3 cm'dir. diğer kenarı kaç cm'dir?
 8	alanı 196 m² olan kare şeklindeki bir bahçenin çevresine 3 sıra tel çekilecektir. kaç metre tel gerekir?
 8	alanı 48 cm² olan bir dikdörtgenin kısa kenarı √12 cm'dir. uzun kenarı kaç cm'dir?
+8	alanı 72 cm² olan bir karenin bir kenar uzunluğu a√b biçiminde nasıl yazılır?
 8	alanı 72 cm² olan bir karenin çevresi kaç cm'dir?
 8	alanı 81 cm² olan bir karenin çevresi kaç cm'dir?
 8	ali'nin yaşı elif'in yaşının 3 katıdır. 4 yıl sonra ali'nin yaşı elif'in yaşının 2 katı olacaktır. ali şu an kaç yaşındadır?
 8	ali, buse, cem ve duru soldan sağa dört sandalyeye yan yana oturmuştur. buse en soldadır. cem, duru'nun hemen sağındadır. ali en sağda değildir. buna göre soldan üçüncü sandalyede kim oturmaktadır?
 8	ali, buse, cem ve duru soldan sağa dört sandalyeye yan yana oturmuştur. buse en soldadır. cem, duru'nun hemen sağındadır. ali en sağda değildir. kişileri soldan sağa oturuş sırasına göre diz.
 8	ali: “do you prefer tea or coffee?” – ece: “______”
+8	ali: “the phone is ringing!” ece: “don't worry, i ____ it.”
 8	almanya'nın berlin-bağdat demiryolu projesi en çok hangi devletin sömürge yollarını tehdit ettiği için tepki çekmiştir?
 8	altıgen dik piramidin kaç ayrıtı vardır?
 8	amasya genelgesi'ndeki “milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır.” kararı ilk kez neyi ortaya koymuştur?
@@ -10495,6 +10713,7 @@
 8	aralarında asal iki doğal sayının ekok'u için hangisi her zaman doğrudur?
 8	araç tamirhanelerinde otomobilleri kaldıran hidrolik sistemler hangi ilkeye dayanır?
 8	araçları, elektrik enerjisinin esas olarak dönüştüğü enerji türüyle eşleştir.
+8	araçların hidrolik fren sisteminde kullanılan ilke hangisidir?
 8	ardışık iki doğal sayı için hangisi her zaman doğrudur?
 8	ardışık iki tek doğal sayının çarpımı 143'tür. bu iki sayının toplamı kaçtır?
 8	ardışık üç doğal sayının toplamı 96'dır. bu sayıların en büyüğü kaçtır?
@@ -10577,6 +10796,7 @@
 8	ağırlığı 200 n olan bir yükü kaldırmak için gereken kuvvetleri küçükten büyüğe sırala. (sürtünme ve makara ağırlıkları önemsiz)
 8	ağırlığı 400 n olan ali, tahterevallinin desteğinden 1,5 m uzakta oturuyor. ağırlığı 300 n olan elif tahterevallinin dengede kalması için desteğe kaç m uzaklıkta oturmalıdır?
 8	ağırlığı 600 n olan bir dolabın zemine temas eden toplam yüzey alanı 2 m²'dir. dolabın zemine uyguladığı basınç kaç pascaldır?
+8	ağırlığı 600 n olan bir kutu, yere 2 m² yüzeyle temas ediyor. kutunun yere uyguladığı basınç kaç n/m² (pascal) olur?
 8	ağırlığı 80 n olan bir yük, tek bir hareketli makarayla dengede tutuluyor. makara ağırlığı ve sürtünme önemsiz olduğuna göre uygulanan kuvvet kaç n'dur?
 8	aşağıda verilenlerden hangisi tek bir üçgen çizmek için yeterli değildir?
 8	aşağıdaki araçlardan hangisi elektrik enerjisini esas olarak hareket enerjisine dönüştürür?
@@ -10586,6 +10806,7 @@
 8	aşağıdaki büyük harflerden hangisinin dikey bir doğruya göre yansıması kendisiyle aynı görünür?
 8	aşağıdaki canlılardan hangisi bir ayrıştırıcıdır?
 8	aşağıdaki cümlelerden hangisi bir paragrafın ana düşüncesi olmaya en uygundur?
+8	aşağıdaki cümlelerin hangisi nesnel bir yargı bildirir?
 8	aşağıdaki cümlelerin hangisinde amaç-sonuç ilişkisi vardır?
 8	aşağıdaki cümlelerin hangisinde fiilimsi vardır?
 8	aşağıdaki cümlelerin hangisinde kesme işaretinin kullanımı yanlıştır?
@@ -10691,6 +10912,7 @@
 8	balkan savaşları'nın osmanlı devleti açısından sonuçlarından biri hangisidir?
 8	barajların alt kısımlarının üst kısımlarına göre daha kalın yapılmasının nedeni nedir?
 8	barajların duvarları neden alt kısımda daha kalın yapılır?
+8	barajların duvarları neden alt kısımlarda daha kalın yapılır?
 8	basit makineler aşağıdakilerden hangisinden kazanç sağlamaz?
 8	basit makineleri sağladıkları özellikle eşleştir.
 8	basit makinelerin günlük hayattaki temel katkısı hangisidir?
@@ -10726,6 +10948,7 @@
 8	bir ailede 4 kız kardeş vardır ve her birinin 1 erkek kardeşi vardır. bu ailede toplam kaç çocuk vardır?
 8	bir ailenin aylık 5000 tl'lik harcamaları daire grafiğinde gösterilmiştir. ulaşım diliminin merkez açısı 108° olduğuna göre ulaşıma kaç tl harcanmıştır?
 8	bir ailenin aylık bütçesinin 1/6'sı ulaşıma ayrılmıştır. bütçe daire grafiğiyle gösterilirse ulaşım diliminin merkez açısı kaç derece olur?
+8	bir ankette öğrencilere boş zamanlarında en çok ne yaptıkları soruldu: %40'ı spor, %25'i kitap okuma, %20'si müzik, %15'i resim dedi. bu verilere göre hangisi kesinlikle söylenebilir?
 8	bir ankette öğrencilere “okula nasıl geliyorsunuz?” diye sorulmuş: yürüyerek %45, servisle %30, toplu taşımayla %20, bisikletle %5. bu bilgilere göre hangisi doğrudur?
 8	bir aracın deposunda 60 l yakıt vardır ve araç her 100 km'de 6 l yakıt harcamaktadır. depodaki yakıt miktarı y (l) ile gidilen yol x (km) arasındaki ilişki hangisidir?
 8	bir araştırmanın sonucunun genellenebilmesi için hangisi gereklidir?
@@ -10814,6 +11037,7 @@
 8	bir nükleotidin yapısında aşağıdakilerden hangisi bulunmaz?
 8	bir okul kantininde üç ayda satılan tost ve simit sayıları: eylül'de 120 tost, 80 simit; ekim'de 150 tost, 110 simit; kasım'da 140 tost, 160 simit. bu verilere göre hangisi doğrudur?
 8	bir okulda 120 kız ve 168 erkek öğrenci vardır. öğrenciler her grupta yalnızca kız ya da yalnızca erkek olacak ve tüm gruplarda eşit sayıda öğrenci bulunacak şekilde en az sayıda gruba ayrılacaktır. kaç grup oluşur?
+8	bir okulun kitap okuma etkinliğinde 8-a sınıfı ekimde 45, kasımda 60 kitap; 8-b sınıfı ekimde 50, kasımda 40 kitap okudu. bu verilerle çizilen ikili sütun grafiğine göre iki ayda toplam en çok kitap okuyan sınıf, diğerinden kaç kitap fazla okumuştur?
 8	bir okulun kitap okuma kampanyasında öğrenciler eylülde 120, ekimde 150, kasımda 210 kitap okudu. bu üç ayda bir ayda okunan ortalama kitap sayısı kaçtır?
 8	bir otobüste 12 yolcu var. i̇lk durakta 5 kişi inip 8 kişi biniyor, ikinci durakta 3 kişi inip 2 kişi biniyor. otobüste kaç yolcu kaldı?
 8	bir otoparkta ilk saat 40 tl, sonraki her saat 15 tl'dir. 130 tl'si olan biri aracını en fazla kaç saat park edebilir?
@@ -10902,6 +11126,7 @@
 8	bütün yüzleri boyanan bir küp, 27 eş küçük küpe kesiliyor. küçük küplerden kaç tanesinin hiç boyalı yüzü yoktur?
 8	bütün yüzleri boyanan bir küp, 27 eş küçük küpe kesiliyor. küçük küplerden kaç tanesinin tam 2 yüzü boyalıdır?
 8	bütün yüzleri boyanan bir küp, 27 eş küçük küpe kesiliyor. küçük küplerden kaç tanesinin tam 3 yüzü boyalıdır?
+8	büyük millet meclisi hangi tarihte ankara'da açılmıştır?
 8	büyük taarruz'dan sonra i̇zmir hangi tarihte düşman işgalinden kurtarılmıştır?
 8	büyük taarruz'un kazanıldığı, zafer bayramı olarak kutlanan tarih hangisidir?
 8	bıçağın keskin tarafıyla ekmeği daha kolay kesmemizin nedeni nedir?
@@ -10932,6 +11157,7 @@
 8	defne'nin 500 tl'si vardır. 60 tl'lik bir mısır ve tanesi 80 tl olan sinema biletlerinden alacaktır. en fazla kaç bilet alabilir?
 8	deney sonuçları hipotezi desteklemiyorsa bir bilim insanı ne yapmalıdır?
 8	deney sırasında elde edilen verileri kaydetmenin en uygun yolu hangisidir?
+8	deniz kenarında kapağı sıkıca kapatılan boş bir plastik şişe, yüksek bir dağın zirvesine çıkarılınca biraz şişkinleşiyor. bunun nedeni nedir?
 8	deniz seviyesinde saf su kaç °c'de kaynar?
 8	deniz seviyesinde −10 °c'deki saf buz, 110 °c'deki su buharı hâline gelene kadar ısıtılıyor. isınma grafiğinde kaç tane yatay (sıcaklığın sabit kaldığı) bölüm görülür?
 8	deniz seviyesinden yüksek bir dağın zirvesine tırmanan bir dağcının ölçtüğü açık hava basıncı için hangisi doğrudur?
@@ -10979,6 +11205,7 @@
 8	dünya'nın dönme ekseninin yörünge düzleminin dikine göre eğiklik açısı yaklaşık kaç derecedir?
 8	dünya'nın kütlesi yaklaşık 5,97·10²⁴ kg, ay'ın kütlesi yaklaşık 7,35·10²² kg'dır. dünya'nın kütlesi ay'ınkinin yaklaşık kaç katıdır?
 8	dünya, güneş'e en yakın konumuna ocak ayının başında gelir; bu dönemde kuzey yarım küre'de kış yaşanır. bu bilgi neyi gösterir?
+8	düzenli ordunun batı cephesi'nde kazandığı ilk zafer hangisidir?
 8	düzenli ordunun kazandığı ilk zafer hangisidir?
 8	düzgün çokgen tabanlı bir dik piramidin yan yüzleri hangi şekildedir?
 8	dış politikadaki gelişmeleri oluş sırasına göre diz.
@@ -11037,6 +11264,7 @@
 8	görünüşleri aynı 8 bilyeden biri diğerlerinden ağırdır. eşit kollu bir terazi ile ağır bilyeyi kesin olarak bulmak için en az kaç tartım gerekir?
 8	gümrü antlaşması'nın tbmm açısından önemlerinden biri hangisidir?
 8	güney cephesi'nde düzenli ordu değil, kuvâ-yı millîye birlikleri ve halk savaşmıştır. bu durum neyin göstergesidir?
+8	güney cephesi'nde düzenli ordu yerine halkın kurduğu kuvâ-yı millîye birlikleriyle mücadele edilmiştir. hangi şehrimiz bu mücadeledeki kahramanlığı nedeniyle “gazi” unvanı almıştır?
 8	güney cephesi'nde türk halkı hangi devletin işgaline karşı mücadele etmiştir?
 8	güney cephesi'ni kapatan, fransa ile imzalanan antlaşma hangisidir?
 8	güneş ışınları yıl boyunca öğle vakti yalnızca hangi iki enlem arasındaki yerlere dik gelebilir?
@@ -11073,6 +11301,7 @@
 8	hangi cümlede karşılaştırma vardır?
 8	hangi cümlede karşıtlık (tezat) sanatı vardır?
 8	hangi cümlede kesme işareti yanlış kullanılmıştır?
+8	hangi cümlede konuşturma (intak) sanatı vardır?
 8	hangi cümlede konuşturma sanatı kullanılmıştır?
 8	hangi cümlede nesne vardır?
 8	hangi cümlede nesnel bir anlatım vardır?
@@ -11250,6 +11479,7 @@
 8	kapağında yaşlı bir kadının köy evinin önünde yün eğirdiği bir resim bulunan, adı “ninemin masalları” olan bir kitabın konusu en çok hangisi olabilir?
 8	kar ayakkabıları ve kayaklar neden geniş tabanlı yapılır?
 8	kar ayakkabılarının tabanlarının geniş yapılmasının amacı nedir?
+8	kar ayakkabılarının tabanının geniş yapılmasının nedeni nedir?
 8	karbon döngüsünde atmosferdeki karbondioksiti azaltan temel olay hangisidir?
 8	kardeşim telefonla oyun oynarken saatlerin nasıl geçtiğini fark etmiyor. ödevlerini yetiştiremiyor ve geç saatte uyuyor. bu soruna yönelik en uygun ve uygulanabilir çözüm hangisidir?
 8	kare dik piramidin kaç yüzü vardır?
@@ -11341,6 +11571,7 @@
 8	manastır askerî i̇dadisinde mustafa kemal'in edebiyata ve güzel konuşmaya (hitabete) ilgi duymasında etkili olan arkadaşı kimdir?
 8	manda ve himaye fikrinin kesin olarak reddedildiği kongre hangisidir?
 8	masadaki keki dört arkadaştan yalnızca biri yedi. ali: “keki can yedi.” can: “keki deniz yedi.” ece: “keki ben yemedim.” deniz: “keki ben yemedim.” bu dört kişiden yalnızca biri yalan söylediğine göre keki kim yemiştir?
+8	match the cooking verbs with their meanings.
 8	mektup yazmak artık eskisi kadar yaygın değil. ama elle yazılmış bir mektup, her satırında yazanın emeğini ve duygusunu taşır. ekrandaki kısa mesajlar hızlıdır; mektuplar ise kalıcıdır. yazarın bu paragrafta vurguladığı düşünce hangisidir?
 8	melez (heterozigot) genotip için hangisi doğrudur?
 8	menemen olayı hangi yıl yaşanmıştır?
@@ -11352,7 +11583,9 @@
 8	miladi takvim türkiye'de hangi yıl kullanılmaya başlanmıştır?
 8	millet mekteplerinin açılması ve atatürk'ün yeni harfleri halka bizzat öğretmesi sonucunda atatürk'e verilen unvan hangisidir?
 8	millî cemiyetlerin ortak özelliği hangisidir?
+8	millî mücadele döneminde doğu cephesi'nde ermenilere karşı mücadele eden ve gümrü antlaşması'nı imzalayan komutan kimdir?
 8	millî mücadele döneminde yazılan şiir ve romanların incelenmesi bir tarihçiye en çok hangi konuda bilgi verir?
+8	millî mücadele dönemindeki olayları eskiden yeniye doğru sırala.
 8	millî mücadele haberlerini yurda ve dünyaya duyurmak için 6 nisan 1920'de kurulan haber ajansı hangisidir?
 8	millî mücadele kahramanlarını mücadele ettikleri şehirle eşleştir.
 8	millî mücadele sırasında 1921'de ankara'da toplanan eğitim kongresi hangisidir?
@@ -11361,6 +11594,7 @@
 8	millî mücadele'nin hazırlık dönemindeki gelişmeleri oluş sırasına göre diz.
 8	millî mücadele'yi konu alan “ateşten gömlek” romanının yazarı kimdir?
 8	misak-ı millî kararları hangi meclis tarafından kabul edilmiştir?
+8	misak-ı millî kararları ilk kez nerede kabul edilmiştir?
 8	misak-ı millî kararlarının kabul edilmesine tepki gösteren i̇tilaf devletleri hangi adımı atmıştır?
 8	misak-ı millî'de kapitülasyonların kabul edilmeyeceğinin belirtilmesi hangi ilkeyle doğrudan ilgilidir?
 8	misak-ı millî'ye göre kars, ardahan, batum ve batı trakya'nın geleceği nasıl belirlenecekti?
@@ -11439,6 +11673,7 @@
 8	oku: “bir şehrin kütüphaneleri, o şehrin hafızasıdır. raflarda bekleyen her kitap, yüzyıllar önce yaşamış bir insanın düşüncelerini bugüne taşır. kütüphaneye giren bir genç, yalnızca bilgiye değil, geçmişle kurulan bir bağa da ulaşır. bu yüzden kütüphaneleri korumak, ortak belleğimizi korumak demektir.” bu metnin ana düşüncesi aşağıdakilerden hangisidir?
 8	oku: “göç yolları üzerindeki sulak alanlar, kuşlar için birer dinlenme durağıdır. binlerce kilometre uçan leylekler, turnalar ve flamingolar bu alanlarda beslenip güç toplar. sulak alanlar kurutulduğunda kuşlar yollarına devam edecek enerjiyi bulamaz. bu yüzden sulak alanları korumak, kıtalar arasında yolculuk eden canlıları da korumak demektir.” bu metnin ana düşüncesi aşağıdakilerden hangisidir?
 8	oku: “kerem, bilim şenliği için hazırladığı rüzgâr türbini modelini üç kez baştan yaptı. i̇lk denemede kanatlar çok ağırdı; ikincisinde mil yerinden çıktı. üçüncü denemede kanatları plastik şişelerden kesip hafifletti ve mili sağlamlaştırdı. şenlik günü türbin, küçük bir lambayı yakmayı başardı.” bu metinden aşağıdakilerden hangisine ulaşılabilir?
+8	oku: “kütüphanenin en arka rafında unutulmuş bir kitap buldum. sayfaları sararmış, kapağı yıpranmıştı. fakat ilk sayfayı açtığımda, yıllar önce bir öğrencinin kenara düştüğü notlar beni karşıladı. o an kitabın yalnızca bir nesne değil, birçok okurun ortak hatırası olduğunu anladım.” bu metinde anlatıcının kitapla ilgili vardığı sonuç nedir?
 8	oku: “zeynep, köy okulunun kütüphanesini düzenlemeye karar verdiğinde raflarda yalnızca birkaç yıpranmış kitap vardı. bir ay boyunca kapı kapı dolaşıp kitap topladı, sınıf arkadaşlarıyla birlikte etiketler hazırladı. açılış günü, en arka sırada oturan küçük ahmet'in eline aldığı ilk kitabı bir solukta bitirmesi, zeynep'in bütün yorgunluğunu unutturdu.” bu metne göre aşağıdakilerden hangisi söylenemez?
 8	okuduğu bir haber yazısını eleştirel bir bakışla değerlendiren öğrenci hangi soruyu sormalıdır?
 8	okul kütüphanemizde pek çok kitap var; ancak öğrenciler hangi kitabın nerede olduğunu bulamadıkları için kütüphaneyi az kullanıyor. bu soruna en uygun çözüm hangisidir?
@@ -11448,6 +11683,7 @@
 8	olayları oluş sırasına göre sırala.
 8	olayları yıllarıyla eşleştir.
 8	olta kamışı hangi tür kaldıraçtır?
+8	on the phone: “can i speak to mrs. aydın, please?” – “sorry, she isn't here right now.” what can the caller say next?
 8	organ nakli bekleyen hastalar için biyoteknolojiden gelecekte beklenen gelişme hangisidir?
 8	orman yangınlarını önlemek için hangisi tavsiye edilmez?
 8	ormanların büyük ölçüde yok edilmesi karbon döngüsünü nasıl etkiler?
@@ -11475,6 +11711,7 @@
 8	ph değeri 7 olan bir çözelti hangi özelliktedir?
 8	ph değeri 7'den 0'a doğru azaldıkça çözeltinin özelliği nasıl değişir?
 8	pipetle meyve suyu içebilmemiz hangisiyle açıklanır?
+8	put the steps for making a cheese sandwich in the correct order.
 8	put the steps for making an omelette in the correct order.
 8	put the steps for making tea in the correct order.
 8	rasyonel sayılar ile irrasyonel sayıların birleşiminden oluşan sayı kümesine ne ad verilir?
@@ -11599,6 +11836,7 @@
 8	sevr antlaşması için “ölü doğmuş antlaşma” denmesinin nedeni hangisidir?
 8	sevr antlaşması'na göre boğazların yönetiminin uluslararası bir komisyona bırakılması türkiye'nin hangi hakkına aykırıdır?
 8	sevr antlaşması'nın hukuken geçersiz sayılmasının nedeni hangisidir?
+8	sevr antlaşması'nın hukuken geçersiz sayılmasının temel nedeni nedir?
 8	sevr antlaşması'nın türk milleti üzerindeki etkisi hangisi olmuştur?
 8	silindir şeklindeki kapaksız bir kovanın taban yarıçapı 10 cm, yüksekliği 30 cm'dir. kovanın dış yüzeyinin tamamı (yan yüz ve taban) boyanacaktır. kaç cm² boyanır? (π = 3)
 8	silindirin yan yüzünün açınımı olan dikdörtgenin bir kenarı silindirin yüksekliğidir. diğer kenarı neye eşittir?
@@ -11809,6 +12047,7 @@
 8	örüntüde sıradaki sayı kaçtır? 2, 6, 12, 20, 30, ?
 8	örüntüde sıradaki sayı kaçtır? 3, 9, 27, 81, ?
 8	örüntüde sıradaki sayı kaçtır? 7, 14, 28, 56, ?
+8	özdeş iki kaptan birine su, diğerine aynı yükseklikte zeytinyağı konuyor. zeytinyağının yoğunluğu sudan küçüktür. kap tabanlarına etki eden sıvı basınçları için hangisi doğrudur?
 8	özel girişimin yetersiz kaldığı alanlarda devletin fabrika kurması hangi ilkenin uygulamasıdır?
 8	özet çıkarırken hangisi yapılmamalıdır?
 8	öznel yargı için hangisi doğrudur?
@@ -11870,6 +12109,7 @@
 8	“bir işin olup olmayacağı belli olmadan ona hazırlanmaya başlamak” anlamına gelen deyim hangisidir?
 8	“bir sayının 2 katının 3 fazlası 15'ten küçüktür.” ifadesini gösteren eşitsizlik hangisidir?
 8	“bir sayının 3 katının 5 eksiği” ifadesinin cebirsel gösterimi hangisidir?
+8	“birlikten kuvvet doğar.” atasözünün anlamına en yakın cümle hangisidir?
 8	“blizzard” ne demektir?
 8	“bored” kelimesinin anlamı nedir?
 8	“bossy” kelimesinin anlamı nedir?
@@ -12036,6 +12276,7 @@
 8	“neil armstrong ______ on the moon in 1969.”
 8	“okudukça yeni şeyler öğreniyorum.” cümlesinde zarf-fiil hangi anlamı katmıştır?
 8	“okula giderken gördüğüm manzarayı anlatmak istiyorum.” cümlesinde kaç fiilimsi vardır?
+8	“okula koşarak geldi.” cümlesindeki fiilimsinin türü nedir?
 8	“okulumuzda yapılan ankete göre öğrencilerin yüzde altmışı her gün kitap okuyor.” bu cümlede hangi düşünceyi geliştirme yolu vardır?
 8	“okulumuzun bahçesi geçen hafta temizlendi. çöpler toplandı, çiçekler dikildi.” bu metinde edilgen fiillerin kullanılma amacı nedir?
 8	“online” kelimesinin anlamı nedir?
@@ -12149,6 +12390,7 @@
 8	√(√81) ifadesinin değeri kaçtır?
 8	√0,0016 ifadesinin değeri hangisidir?
 8	√0,09 + √0,25 işleminin sonucu hangisidir?
+8	√0,36 + √0,09 işleminin sonucu kaçtır?
 8	√0,49 ifadesinin değeri hangisidir?
 8	√0,49 ifadesinin değeri kaçtır?
 8	√0,49 işleminin sonucu kaçtır?
@@ -12162,6 +12404,7 @@
 8	√12 ile çarpıldığında sonucu doğal sayı yapan en küçük kareköklü ifade hangisidir?
 8	√12 · √3 işleminin sonucu kaçtır?
 8	√12 · √a çarpımının sonucu bir doğal sayıdır. a, 1'den büyük bir doğal sayı olduğuna göre a en az kaçtır?
+8	√12 · √n çarpımının sonucunun bir doğal sayı olması için n yerine yazılabilecek en küçük sayma sayısı kaçtır?
 8	√144 + √81 işleminin sonucu kaçtır?
 8	√18 ile çarpıldığında sonucu bir doğal sayı yapan sayı aşağıdakilerden hangisidir?
 8	√180 = a√b olduğuna göre (a ve b doğal sayı, b en küçük) a + b kaçtır?
@@ -12169,6 +12412,7 @@
 8	√2 · √6 · √3 işleminin sonucu kaçtır?
 8	√20 + √45 + √80 toplamı hangi iki ardışık doğal sayı arasındadır?
 8	√20 ile çarpıldığında sonucu bir doğal sayı yapan ifade hangisidir?
+8	√20, √49, √0,25 ve −3/4 sayılarından hangisi irrasyoneldir?
 8	√27 + √48 − √3 işleminin sonucu hangisidir?
 8	√3 · √12 işleminin sonucu kaçtır?
 8	√35, 6, 2√10 ve 3√5 sayılarını küçükten büyüğe doğru sırala.
@@ -12178,10 +12422,12 @@
 8	√48 ifadesinin a√b biçiminde (b en küçük) yazılışı hangisidir?
 8	√50 + √18 işleminin sonucu hangisidir?
 8	√50 + √18 − √8 işleminin sonucu hangisidir?
+8	√50 + √18 − √8 işleminin sonucu kaçtır?
 8	√50 hangi iki ardışık doğal sayı arasındadır?
 8	√50 − √18 işleminin sonucu hangisidir?
 8	√60 ÷ √5 işleminin sonucu hangisidir?
 8	√625 ifadesinin değeri kaçtır?
+8	√70 hangi iki ardışık doğal sayı arasındadır?
 8	√70 sayısı hangi iki ardışık doğal sayı arasındadır?
 8	√72 ifadesinin a√b biçiminde (b en küçük doğal sayı olacak şekilde) yazılışı hangisidir?
 8	√72 ifadesinin a√b biçiminde yazılışı hangisidir?
@@ -12250,13 +12496,16 @@ okul_oncesi	balonu çok fazla şişirirsek ne olur?
 okul_oncesi	balonu şişirdiğimizde balonun içi neyle dolar?
 okul_oncesi	bayrağımızda ayın yanında hangi şekil vardır?
 okul_oncesi	bayrağımızda hangi şekiller var?
+okul_oncesi	bayrağımızın renkleri hangileridir?
 okul_oncesi	bebek uyuyor. nasıl konuşuruz?
 okul_oncesi	bilmece: boynum çok uzundur, ağaçların en üstündeki yaprakları yerim. ben kimim?
 okul_oncesi	bilmece: dört ayağım var ama hiç yürümem. üstüme tabaklar konur, etrafımda yemek yenir. ben neyim?
+okul_oncesi	bilmece: gökten yağar beyaz beyaz, eline alsan üşürsün biraz. nedir?
 okul_oncesi	bilmece: kırmızıyım, yuvarlağım. ağaçta yetişirim. isırınca çıtır çıtır ederim. ben neyim?
 okul_oncesi	bilmece: sabah doğarım, akşam batarım, dünyayı ısıtır, aydınlatırım. ben neyim?
 okul_oncesi	bilmece: uzun bir hortumum, kocaman kulaklarım var. hortumumla su içerim. ben kimim?
 okul_oncesi	bir afişte şemsiye, yağmur damlaları ve lastik çizme resimleri var. bu afiş hangi havayı anlatıyor?
+okul_oncesi	bir buz küpünü sıcak odada tabağa koyduk. bir süre sonra tabakta ne görürüz?
 okul_oncesi	bir büyük kutu, bir de küçük kutu var. top bu iki kutudan birinin içinde. top büyük kutuda değil. top hangi kutuda?
 okul_oncesi	bir elimde 5 parmak var. 2 parmağımı kapattım. ✋ kaç parmak açık?
 okul_oncesi	bir elimizde kaç parmak vardır?
@@ -12286,6 +12535,7 @@ okul_oncesi	boncukları ipe dizmek için ne kullanırız?
 okul_oncesi	boya yapacağız. ne gerekir?
 okul_oncesi	boyadan sonra fırçayı ne yaparız?
 okul_oncesi	bu hayvanın adı ne?
+okul_oncesi	bu hikâyeyi olayların oluş sırasına göre diz.
 okul_oncesi	bu resimdeki çocuk nasıl hissediyor? 😄
 okul_oncesi	bu resimdeki çocuk nasıl hissediyor? 😢
 okul_oncesi	bu sayıları en küçükten en büyüğe diz.
@@ -12327,6 +12577,7 @@ okul_oncesi	dinle: “kedi minnoş topla oynadı.” minnoş ne ile oynadı?
 okul_oncesi	dinle: “kuzu bütün oyuncakları dağıttı, toplamadı.” kuzu ne yapmalıydı?
 okul_oncesi	dinle: “kuşun yuvası ağaçtan düştü.” kuş ne hisseder?
 okul_oncesi	dinle: “küçük ördek gölde yüzdü.” ördek nerede yüzdü?
+okul_oncesi	dinle: “mavi şapkalı ali kızağını alıp karlı tepeye çıktı.” ali'nin şapkası ne renkti?
 okul_oncesi	dinle: “mert, düşen arkadaşına elini uzattı.” mert nasıl davrandı?
 okul_oncesi	dinle: “sincap fındıklarını arkadaşıyla paylaştı.” sincap ne yaptı?
 okul_oncesi	dinle: “tavşan havucu yedi, sonra uyudu.” tavşan önce ne yaptı?
@@ -12337,18 +12588,22 @@ okul_oncesi	dişlerimizi fırçalarken yaptıklarımızı sıraya koy.
 okul_oncesi	dişlerimizi hiç fırçalamazsak ne olabilir?
 okul_oncesi	dişlerimizi ne zaman fırçalarız?
 okul_oncesi	dişlerini fırçalarken yaptıklarını sıraya koy.
+okul_oncesi	dondurma soğuktur. yeni demlenmiş çay ise nasıldır?
 okul_oncesi	doğum günü kutlamasını sıraya koy.
+okul_oncesi	duyu organını yaptığı işle eşleştir.
 okul_oncesi	dört ayağım var ama hiç yürümem. üstümde yemek yersin. ben neyim?
 okul_oncesi	dört ayağım var ama yürüyemem. yemek yerken tabakları üstüme koyarsın. ben neyim?
 okul_oncesi	dört ayağım var ama yürüyemem. üstümde yemek yersiniz. ben neyim?
 okul_oncesi	dört köşesi ve birbirine eşit dört kenarı olan şekil hangisidir?
 okul_oncesi	ela çok hızlı konuştu, kimse anlamadı. ela ne yapmalı?
+okul_oncesi	ela'nın 2 eldiveni var. annesi ona 2 eldiven daha aldı. ela'nın şimdi kaç eldiveni var? 🧤
 okul_oncesi	elif'in 2, can'ın 4 bilyesi var. eşit olmaları için elif'e kaç bilye gerekir?
 okul_oncesi	ellerimizi ne zaman sabunla yıkamalıyız?
 okul_oncesi	ellerimizi yıkadık. sonra musluğu ne yaparız?
 okul_oncesi	ellerimizi yıkarken yaptıklarımızı sıraya koy.
 okul_oncesi	elma, armut ve çilek… bunlar ne?
 okul_oncesi	en hafiften en ağıra sırala.
+okul_oncesi	evde sofra kuruluyor. nasıl yardım edebilirsin?
 okul_oncesi	evimi sırtımda taşırım, yavaş yavaş yürürüm. ben kimim?
 okul_oncesi	eşyayı evde kullandığımız yerle eşleştir.
 okul_oncesi	fidan dikmeyi sıraya koy.
@@ -12365,6 +12620,7 @@ okul_oncesi	geziye giden otobüste öğretmenimiz “emniyet kemerlerinizi takı
 okul_oncesi	giysiyi giyildiği yerle eşleştir.
 okul_oncesi	gökkuşağını ne zaman görebiliriz?
 okul_oncesi	gökyüzünde ay ve yıldızlar parlıyor, pijamalarımızı giyip yatağa giriyoruz. günün hangi zamanı?
+okul_oncesi	gökyüzünde ay ve yıldızları en kolay ne zaman görürüz?
 okul_oncesi	gökyüzündekileri adlarıyla eşleştir.
 okul_oncesi	gölgemizi ne zaman görürüz?
 okul_oncesi	gündüz gökyüzünde parlarım, her yeri ısıtırım. ben neyim?
@@ -12379,6 +12635,7 @@ okul_oncesi	hamur topunu avucumuzla bastırırsak ne olur?
 okul_oncesi	hangi hayvan kışın uzun bir uykuya dalar?
 okul_oncesi	hangi hayvanın yavrusu yumurtadan çıkar?
 okul_oncesi	hangi kelime “dal” ile kafiyelidir?
+okul_oncesi	hangi kelime “kedi” ile kafiyelidir, sonu ona benzer?
 okul_oncesi	hangi kelime “kedi” ile uyaklıdır?
 okul_oncesi	hangi kelime “çiçek” ile uyaklıdır?
 okul_oncesi	hangi kelimenin sonu “kedi” kelimesine benziyor?
@@ -12401,6 +12658,7 @@ okul_oncesi	hangi sayı 8'den hemen sonra gelir?
 okul_oncesi	hangi sayı 8'den hemen önce gelir?
 okul_oncesi	hangi sayı 9'dan hemen sonra gelir?
 okul_oncesi	hangi sayı 9'dan hemen önce gelir?
+okul_oncesi	hangi tabakta en çok kurabiye var?
 okul_oncesi	hangi tren en uzun?
 okul_oncesi	hangi şeklin 4 köşesi var?
 okul_oncesi	hangi şeklin köşesi yoktur?
@@ -12552,6 +12810,7 @@ okul_oncesi	hangisi parmak uçlarıyla yapılır?
 okul_oncesi	hangisi s sesiyle başlar?
 okul_oncesi	hangisi sebzedir?
 okul_oncesi	hangisi serttir?
+okul_oncesi	hangisi sicaktir?
 okul_oncesi	hangisi suda batar?
 okul_oncesi	hangisi suda yaşar?
 okul_oncesi	hangisi suyun içinde yaşar?
@@ -12583,6 +12842,7 @@ okul_oncesi	hangisinde “anne” yazıyor?
 okul_oncesi	hangisinde “ev” yazıyor?
 okul_oncesi	hangisinde “top” yazıyor?
 okul_oncesi	hangisine vurarak çalarız?
+okul_oncesi	hangisinin adı “k” sesiyle başlar?
 okul_oncesi	hangisinin bacağı yok?
 okul_oncesi	hangisinin boyu en uzun?
 okul_oncesi	hangisinin hiç köşesi yok?
@@ -12606,6 +12866,7 @@ okul_oncesi	hayvanları sesleriyle eşleştir.
 okul_oncesi	hayvanı i̇ngilizcesiyle eşleştir.
 okul_oncesi	hayvanı nasıl hareket ettiğiyle eşleştir.
 okul_oncesi	hayvanı sevdiği yiyecekle eşleştir.
+okul_oncesi	hayvanı vücudunu örten şeyle eşleştir.
 okul_oncesi	hayvanı yavrusuyla eşleştir.
 okul_oncesi	hayvanı yaşadığı yerle eşleştir.
 okul_oncesi	hayvanı çıkardığı sesle eşleştir.
@@ -12632,15 +12893,18 @@ okul_oncesi	kaplumbağanın yürüyüşüne hangi müzik uyar?
 okul_oncesi	kapı hangi şekle benzer?
 okul_oncesi	kar en çok hangi mevsimde yağar?
 okul_oncesi	kar hangi mevsimde yağar? ❄️
+okul_oncesi	kar yağıyor. dışarı çıkarken hangisini giyeriz?
 okul_oncesi	karanlık renkli, yağmurlu bir resme baktın. resim sana nasıl bir duygu verebilir?
 okul_oncesi	kardan adam yapıyoruz! yapılacakları sıraya koy.
 okul_oncesi	kardan adamın hikâyesini sıraya koy.
+okul_oncesi	kardan topları küçükten büyüğe doğru sırala.
 okul_oncesi	kardan yapılırım, burnum havuçtur. güneş çıkınca eririm. ben kimim?
 okul_oncesi	kare ile dikdörtgenin benzer yanı ne?
 okul_oncesi	karenin kaç kenarı vardır?
 okul_oncesi	karşıdan karşıya nereden geçeriz?
 okul_oncesi	kaydırak sırasında en önde lale, onun arkasında mert, en arkada deniz var. mert kaçıncı sırada?
 okul_oncesi	kaydırağa çıkmak için sıra var. ne yapmalıyız?
+okul_oncesi	kaydırağın önünde arkadaşların sırada bekliyor. ne yaparsın?
 okul_oncesi	kaç tane elma var? 🍎🍎🍎
 okul_oncesi	kaç tane var? say bakalım: ⚽⚽⚽⚽⚽
 okul_oncesi	kaç tane var? say bakalım: ⚽⚽⚽⚽⚽⚽⚽⚽⚽
@@ -12917,6 +13181,7 @@ okul_oncesi	kırmızı ile maviyi karıştırırsak hangi renk olur?
 okul_oncesi	kırmızı ile sarıyı karıştırırsak hangi renk olur?
 okul_oncesi	kırmızıyım, yuvarlağım, ağaçta büyürüm. beni ısırınca “kıtır” diye ses çıkarım. ben neyim?
 okul_oncesi	kışın hava çok soğuyunca gölün suyuna ne olur?
+okul_oncesi	kışın kuşlar zor yiyecek bulur. onlara nasıl yardım edebiliriz?
 okul_oncesi	lego parçalarıyla ev yapmak için ne yaparız?
 okul_oncesi	limonun ekşi olduğunu hangi organımızla anlarız?
 okul_oncesi	limonun ekşi tadını hangi organımızla alırız?
@@ -12925,6 +13190,7 @@ okul_oncesi	masada 4 tabak var, 3 çocuk yemek yiyecek. her çocuğa tabak yeter
 okul_oncesi	masalı beğendin. bunu nasıl söylersin?
 okul_oncesi	masalı iyi duymak için neye dikkat ederiz?
 okul_oncesi	merdivenin 5. basamağındasın. bir basamak daha çıkarsan kaçıncı basamakta olursun?
+okul_oncesi	merdivenin 7. basamağındasın. bir basamak aşağı inersen kaçıncı basamağa gelirsin? 🪜
 okul_oncesi	meslek sahibini kullandığı şeyle eşleştir.
 okul_oncesi	mevsimleri sırayla diz. i̇lkbahardan başla.
 okul_oncesi	meyvelerden hangisi “orange”?
@@ -12966,9 +13232,11 @@ okul_oncesi	oyun alanında koşarken ne yaparız?
 okul_oncesi	oyun bittiğinde oyuncakları ne yaparız?
 okul_oncesi	oyun hamurunu iki elimizin arasında yuvarlarsak ne olur?
 okul_oncesi	oyun hamurunu masada ileri geri yuvarlarsak ne olur?
+okul_oncesi	oyun oynarken arkadaşının çok yakınına sokulursan ne olur?
 okul_oncesi	oyuncak arabanın tekerleği çıktı. ne yaparız?
 okul_oncesi	oyuncaklarla oynadıktan sonra ne yaparız?
 okul_oncesi	oyundan sonra çok susadın. ne içersin?
+okul_oncesi	parkta piknik yaptık. boş meyve suyu kutusunu ne yaparız?
 okul_oncesi	parkta piknik yaptık. çöplerimizi ne yapmalıyız?
 okul_oncesi	parkta çiçekleri görünce ne yaparız?
 okul_oncesi	pembenin i̇ngilizcesi hangisi?
@@ -12983,6 +13251,7 @@ okul_oncesi	rengârenk çiçekli bir resme baktın ve gülümsedin. ne hissettin
 okul_oncesi	renkli daireyi i̇ngilizce adıyla eşleştir.
 okul_oncesi	resim yapma adımlarını sıraya koy.
 okul_oncesi	resim yapmak için hangisini kullanırız?
+okul_oncesi	resim yapmayı bitirince ne yaparız?
 okul_oncesi	resim çizmek için ne kullanırız?
 okul_oncesi	resimleri olayların oluş sırasına göre diz.
 okul_oncesi	resimli masal okumak istiyoruz. hangisini seçeriz?
@@ -13000,6 +13269,7 @@ okul_oncesi	resme bak: 🧒✏️🧱 çocuk duvara çiziyor. bu doğru mu?
 okul_oncesi	resme bak: 🧒🗑️🍌 çocuk muz kabuğunu çöpe atıyor. bu doğru mu?
 okul_oncesi	resmi adıyla eşleştir.
 okul_oncesi	resmi mevsimiyle eşleştir.
+okul_oncesi	roket kalkacak! sayıları büyükten küçüğe doğru sırala: 🚀
 okul_oncesi	roket kalkıyor! geri say: 10, 9, 8, ?
 okul_oncesi	roket kalkıyor! geri say: 5, 4, 3, ?
 okul_oncesi	roket kalkıyor! geri say: 7, 6, 5, ?
@@ -13052,6 +13322,7 @@ okul_oncesi	sırada can en önde, elif ortada, ali en arkada duruyor. en önde k
 okul_oncesi	sırada hangisi var? 🌞 🌙 🌞 🌙 🌞 ?
 okul_oncesi	sırada hangisi var? 🔺 🔺 🟢 🔺 🔺 🟢 🔺 🔺 ?
 okul_oncesi	sırada ne gelir? 🔴🔵🔴🔵🔴 …
+okul_oncesi	sırada ne var? ❄️ ⛄ ❄️ ⛄ ❄️ …
 okul_oncesi	sırada 🐶🐱🐰 duruyor. baştan ikinci hangisi?
 okul_oncesi	sıradaki hangisi? ⭐ ⭐ 🌙 ⭐ ⭐ 🌙 ⭐ ⭐ …
 okul_oncesi	sıradaki hangisi? 🍎 🍌 🍎 🍌 🍎 …
@@ -13075,6 +13346,7 @@ okul_oncesi	toprak testi neyle yapılır?
 okul_oncesi	topu sektirmek için ne yaparız?
 okul_oncesi	topu yakalamak için ne kullanırız?
 okul_oncesi	trafik ışığının rengini anlamıyla eşleştir.
+okul_oncesi	trende 🚂🚃🚃🚃 lokomotiften sonra gelen i̇lk vagon kaçıncı sıradadır? lokomotif birinci sıradadır.
 okul_oncesi	trende 🚂🟥🟦🟩 var. lokomotiften sonra üçüncü vagon ne renk?
 okul_oncesi	türk bayrağı hangi renklerden oluşur?
 okul_oncesi	türk bayrağının renkleri hangileri?
@@ -13182,8 +13454,10 @@ okul_oncesi	örüntüyü tamamla: 🦋🦋⚽🦋🦋⚽🦋🦋 ❓ sırada han
 okul_oncesi	örüntüyü tamamla: 🦋🦋🐟🦋🦋🐟🦋 ❓ sırada hangisi var?
 okul_oncesi	örüntüyü tamamla: 🦋🦋🔴🦋🦋🔴 ❓ sırada hangisi var?
 okul_oncesi	öğretmen masal okuyor. biz ne yaparız?
+okul_oncesi	öğretmenin sana yeni bir boya kalemi uzattı. ne dersin?
 okul_oncesi	üç kenarı ve üç köşesi olan şekil hangisi?
 okul_oncesi	üçgenin kaç köşesi vardır?
+okul_oncesi	üçgenin kaç köşesi vardır? 🔺
 okul_oncesi	şarkıda hangi hayvanın adı geçti? “ördek vak vak der, göle dalar.”
 okul_oncesi	şekli adıyla eşleştir.
 okul_oncesi	“a-ra-ba” derken kaç kez el çırparız? 👏
@@ -13231,6 +13505,7 @@ okul_oncesi	“hello” ne zaman söylenir?
 okul_oncesi	“horse” hangisi?
 okul_oncesi	“ka-lem” kelimesinde kaç hece var? el çırparak sayabilirsin.
 okul_oncesi	“kalem” kelimesi hangi sesle biter?
+okul_oncesi	“kar-dan a-dam” derken kaç kez el çırparız? 👏
 okul_oncesi	“ke-di” derken kaç kez el çırparız? 👏
 okul_oncesi	“kedi” kelimesi hangi sesle başlar?
 okul_oncesi	“kelebek” kelimesini el çırparak söyle. kaç kez el çırptın?
@@ -13274,6 +13549,7 @@ okul_oncesi	⚪ i̇ngilizcede hangisi?
 okul_oncesi	⚫ i̇ngilizcede hangisi?
 okul_oncesi	⚽⚽⚽⚽ yanına ⚽ gelirse kaç tane ⚽ olur?
 okul_oncesi	⚽⚽⚽⚽ yanına ⚽ gelirse toplam kaç tane olur?
+okul_oncesi	⛄⛄⛄⛄ bahçede kaç kardan adam var?
 okul_oncesi	✋ elin i̇ngilizcesi hangisi?
 okul_oncesi	⭐⭐⭐ ve ⭐⭐ kaç eder?
 okul_oncesi	⭐⭐⭐ ve ⭐⭐ — hepsi kaç tane?
